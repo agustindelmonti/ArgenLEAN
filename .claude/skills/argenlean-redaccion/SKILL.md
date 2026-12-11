@@ -78,4 +78,6 @@ Los tokens están en `site/common.css` y se documentan en `DESIGN.md`. Resumen:
 3. Buscá jerga que se haya filtrado:
    `grep -n -i "lean\|kernel\|teorema\|byte" site/dist/{index,constitucion,hallazgos,simuladores,grafo}.html` y revisá que cada aparición sea código, no texto visible.
 4. Pasá la lista de muletillas (sección 3) por cada texto nuevo.
-5. `node tools/test_simuladores.mjs` si tocaste simuladores.
+5. Detector de Impeccable sobre las páginas servidas (las plantillas sin armar dan falsos positivos):
+   `.claude/skills/impeccable/scripts/impeccable detect --json http://localhost:8765/<página>.html`. Tiene que dar vacío, salvo excepciones documentadas con `<!-- impeccable-disable regla: motivo -->`. El hook de `.claude/settings.json` lo corre solo al editar.
+6. `node tools/test_simuladores.mjs` si tocaste simuladores.

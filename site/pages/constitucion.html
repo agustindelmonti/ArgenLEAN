@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Constitución, artículo por artículo · ArgenLEAN</title>
 <meta name="description" content="El texto oficial de la Constitución Nacional (1994) para leer y buscar artículo por artículo, con lo que sigue vigente, lo agotado, lo repetido y las erratas marcados.">
+<!-- impeccable-disable repeating-stripes-gradient: cantos de hojas del libro, representan el grosor de páginas leídas y por leer -->
 <style>__CSS__</style>
 <style>main{max-width:1240px}
 .cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px;margin:0 0 22px}
@@ -28,8 +29,8 @@
 .nv-top select{width:auto}
 .nv-res{color:var(--tinta-2);font-size:.92rem;margin:0 0 12px}
 .hit{border-bottom:1px solid var(--linea);padding:14px 2px}
-.hit h4{margin:0 0 2px;font-size:1.02rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.hit h4 a{text-decoration:none}.hit h4 a:hover{text-decoration:underline}
-.hit .snip{font-family:var(--letra);font-size:1.02rem;margin:4px 0 0;color:var(--tinta);max-width:75ch}
+.hit h3{margin:0 0 2px;font-size:1.02rem;font-weight:650;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.hit h3 a{text-decoration:none}.hit h3 a:hover{text-decoration:underline}
+.hit .snip{font-family:var(--letra);font-size:1.02rem;margin:4px 0 0;color:var(--tinta);max-width:62ch}
 .hit .meta{font-size:.8rem;color:var(--tinta-2);font-weight:500}
 .hit.ir{border:1.5px solid var(--tinta);border-radius:var(--r);padding:12px 16px;margin-bottom:8px}
 
@@ -110,7 +111,7 @@ mark.m-busca{background:var(--sol);color:#13294B}
 .tapa-libro:hover .tapa-cara{transform:rotateY(-14deg)}
 .tapa-sol{position:absolute;top:50%;left:50%;width:64px;height:64px;translate:-50% -50%}.tapa-sol svg{width:100%;height:100%}
 .tapa-cara b{font:800 .95rem/1.1 var(--ui);font-stretch:115%;position:relative}
-.tapa-cara small{font:600 .68rem/1.3 var(--ui);letter-spacing:.04em;color:#13294B;position:relative}
+.tapa-cara small{font:600 .74rem/1.3 var(--ui);letter-spacing:.04em;color:#13294B;position:relative}
 @media (max-width:600px){.portadilla{grid-template-columns:120px minmax(0,1fr);gap:18px}.tapa-libro{width:120px}.tapa-cara b{font-size:.72rem}.tapa-cara small{display:none}.tapa-sol{width:44px;height:44px}.portadilla h2{font-size:1.2rem}}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -234,11 +235,11 @@ function abrirTapa(){const t=$('tapa');if(reduce.matches){location.hash='art-Pre
 function vistaLista(q){const fv=$('fv').value,qn=norm(q.trim());
  let L=C.filter(d=>pasa(d,fv));let H2=[];
  const directo=q.trim().match(/^(?:art(?:[íi]culo|\.)?\s*)?(\d{1,3})(?:\s*bis)?$/i)||q.trim().match(/^(?:transitoria|t)\s*(\d{1,2})$/i);
- let ir='';if(directo){const id=/^(transitoria|t)/i.test(q.trim())?'T'+directo[1]:directo[1]+(/bis/i.test(q)?'bis':'');if(byId[id])ir=`<div class="hit"><h4><a href="${href(id)}">Ir a ${esc(byId[id].title)} →</a></h4></div>`}
+ let ir='';if(directo){const id=/^(transitoria|t)/i.test(q.trim())?'T'+directo[1]:directo[1]+(/bis/i.test(q)?'bis':'');if(byId[id])ir=`<div class="hit"><h3><a href="${href(id)}">Ir a ${esc(byId[id].title)} →</a></h3></div>`}
  if(qn){L=L.map(d=>({d,h:hits(d,qn)})).filter(x=>x.h.length);const tot=L.reduce((a,x)=>a+x.h.length,0);
-  $('view').innerHTML=ir+`<p class="nv-res">${tot} coincidencia${tot===1?'':'s'} en ${L.length} disposicion${L.length===1?'':'es'}.</p>`+L.map(({d,h})=>`<div class="hit"><h4><a href="${href(d.id)}${'?q='+encodeURIComponent(q.trim())}" data-id="${d.id}">${esc(d.title)}</a> <span class="meta">· ${h.length} vez${h.length===1?'':'es'}</span></h4><div class="meta">${esc(d.seccion)}</div><div class="snip">${snippet(d,h[0],qn.length)}</div></div>`).join('');
+  $('view').innerHTML=ir+`<p class="nv-res">${tot} coincidencia${tot===1?'':'s'} en ${L.length} disposicion${L.length===1?'':'es'}.</p>`+L.map(({d,h})=>`<div class="hit"><h3><a href="${href(d.id)}${'?q='+encodeURIComponent(q.trim())}" data-id="${d.id}">${esc(d.title)}</a> <span class="meta">· ${h.length} vez${h.length===1?'':'es'}</span></h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${snippet(d,h[0],qn.length)}</div></div>`).join('');
  }else{
-  $('view').innerHTML=(fv?'':TAPA)+`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}. Elegí una en el índice, buscá una palabra o abrí el libro.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h4><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h4><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
+  $('view').innerHTML=(fv?'':TAPA)+`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}. Elegí una en el índice, buscá una palabra o abrí el libro.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h3><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
  side(null);const tp=$('tapa');if(tp){tp.onclick=abrirTapa;tp.closest('.portadilla').querySelector('.btn').onclick=e=>{e.preventDefault();abrirTapa()}}}
 
 function panel(d){const h=HX[d.id]||{},o=[];

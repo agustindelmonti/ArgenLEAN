@@ -29,11 +29,11 @@ h1,h2,h3,h4{font-family:var(--ui);color:var(--tinta);text-wrap:balance}
 h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.05;margin:.1em 0 .35em;font-weight:800;font-stretch:112%;letter-spacing:-.025em}
 h2{margin:2.8em 0 .5em;font-size:clamp(1.4rem,2.6vw,1.85rem);line-height:1.15;font-weight:750;font-stretch:108%;letter-spacing:-.015em}
 h3{margin:1.8em 0 .45em;font-size:1.12rem;line-height:1.3;font-weight:700}
-p{max-width:68ch;text-wrap:pretty}
+p{max-width:62ch;text-wrap:pretty}
 a{color:var(--celeste-osc);text-decoration-thickness:1px;text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--sol);outline-offset:2px;border-radius:3px}
 .mut{color:var(--tinta-2)}
-.entrada{font-size:1.15rem;line-height:1.55;color:var(--tinta-2);max-width:62ch;margin-top:0}
+.entrada{font-size:1.15rem;line-height:1.55;color:var(--tinta-2);max-width:56ch;margin-top:0}
 
 /* barra superior: franja celeste y marca con sol */
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--linea)}
@@ -57,8 +57,8 @@ nav a.tec.on{border-color:var(--tinta)}
 /* tarjetas planas (fichas) */
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;margin:24px 0;background:var(--linea);border:1px solid var(--linea);border-radius:var(--r-lg);overflow:hidden}
 .tile{background:var(--hoja);padding:18px 20px}.tile b{display:block;font-size:2rem;line-height:1.05;font-weight:800;font-stretch:112%;letter-spacing:-.02em}.tile span{color:var(--tinta-2);font-size:.9rem}
-.art{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--r-lg);padding:18px 22px;margin:12px 0}.art h4{margin:0 0 6px;font-size:1.02rem}.art .sec{font-size:.8rem;color:var(--tinta-2)}
-.art p{margin:.5em 0;max-width:none}
+.art{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--r-lg);padding:18px 22px;margin:12px 0}.art h4,.art h3{margin:0 0 6px;font-size:1.02rem}.art .sec{font-size:.8rem;color:var(--tinta-2)}
+.art p{margin:.5em 0;max-width:62ch}
 
 /* barra proporcional y leyenda */
 .bar{display:flex;height:16px;border-radius:3px;overflow:hidden;margin:12px 0 8px;background:var(--celeste-claro)}.bar div{height:100%}
@@ -67,7 +67,7 @@ nav a.tec.on{border-color:var(--tinta)}
 /* tablas */
 .tabla-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:.93rem;margin:12px 0}
-th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--linea)}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--linea)}td{max-width:46ch}
 th{color:var(--tinta-2);font-weight:650;font-size:.75rem;font-stretch:108%;text-transform:uppercase;letter-spacing:.06em;border-bottom:1.5px solid var(--tinta)}
 td.n{text-align:right;white-space:nowrap}
 tr:hover td{background:color-mix(in srgb,var(--celeste-claro) 50%,transparent)}

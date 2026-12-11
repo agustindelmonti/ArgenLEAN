@@ -18,11 +18,11 @@ main{max-width:1200px}
 .stage{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);position:relative;overflow:hidden;touch-action:none}
 .stage svg{display:block;width:100%;height:auto;user-select:none}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:18px 20px;position:sticky;top:80px;max-height:calc(100vh - 80px);overflow:auto}
-.panel h3{margin:0 0 2px}.panel .sec{font-size:.8rem;color:var(--mut)}
+.panel h2{margin:0 0 2px;font-size:1.2rem}.panel .sec{font-size:.8rem;color:var(--mut)}
 .panel .txt{font-family:var(--letra);font-size:.93rem;margin:10px 0;color:var(--fg)}
 .panel ul{list-style:none;padding:0;margin:6px 0 12px}.panel li{padding:6px 0;border-top:1px dashed var(--line);font-size:.9rem}.panel li:first-child{border-top:0}
 .panel .go{display:inline-block;margin-top:4px;font-weight:600}
-.panel h4{margin:14px 0 2px;font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+.panel h3{margin:14px 0 2px;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
 .vb{display:inline-block;font:700 .7rem/1.2 var(--ui);letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:3px;border:1.5px solid currentColor;white-space:nowrap}
 .tipo{font-size:.72rem;color:var(--mut);white-space:nowrap}
 .n{cursor:pointer}.n circle{stroke:var(--card);stroke-width:2}.n text{font-size:10px;font-weight:600;fill:var(--fg);pointer-events:none;paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round}
@@ -216,16 +216,16 @@ function select(id,push=true){
  sel=id;highlight();const n=N[id],v=VIG[n.vigencia];
  const t=body(id),cut=t.length>420?t.slice(0,420).replace(/\s\S*$/,'')+'…':t;
  const li=(e,otro,dir)=>`<li><a href="#art-${otro}" data-sel="${otro}">${art(otro)}${dir==='out'?inc(e):''}</a> <span class="tipo">· ${TIPO[e.tipo]}</span><br><span class="q">«${esc(e.frase)}»</span>${e.nota?`<br><span class="mut">${esc(e.nota)}</span>`:''}</li>`;
- $('panel').innerHTML=`<h3>${art(id)}</h3><div class="sec">${esc(n.seccion)}</div>
+ $('panel').innerHTML=`<h2>${art(id)}</h2><div class="sec">${esc(n.seccion)}</div>
  <p style="margin:8px 0"><span class="vb" style="color:${v[1]}">${v[0]}</span></p>${n.nota?`<p class="mut" style="font-size:.88rem;margin:4px 0">${esc(n.nota)}</p>`:''}
  <div class="txt">${esc(cut)}</div><a class="go" href="${artURL(id)}">Leer el artículo completo →</a>
- <h4>Remite a</h4>${n.outs.length?`<ul>${n.outs.map(e=>li(e,e.a,'out')).join('')}</ul>`:'<p class="mut" style="font-size:.9rem">No nombra a ninguna otra disposición.</p>'}
- <h4>Lo citan</h4>${n.ins.length?`<ul>${n.ins.map(e=>li(e,e.de,'in')).join('')}</ul>`:'<p class="mut" style="font-size:.9rem">Ninguna disposición lo nombra.</p>'}`;
+ <h3>Remite a</h3>${n.outs.length?`<ul>${n.outs.map(e=>li(e,e.a,'out')).join('')}</ul>`:'<p class="mut" style="font-size:.9rem">No nombra a ninguna otra disposición.</p>'}
+ <h3>Lo citan</h3>${n.ins.length?`<ul>${n.ins.map(e=>li(e,e.de,'in')).join('')}</ul>`:'<p class="mut" style="font-size:.9rem">Ninguna disposición lo nombra.</p>'}`;
  if(push)history.replaceState(null,'','#art-'+id);
  if(!nodeEls[id]&&vista==='red'&&!conAislados){conAislados=true;$('aislados').checked=true;render()}
 }
 function intro(){
- $('panel').innerHTML=`<h3>Tocá un punto</h3><p class="mut" style="font-size:.92rem">Vas a ver el texto, a qué artículos remite y cuáles lo citan, con la frase exacta. Doble click abre el artículo.</p>
+ $('panel').innerHTML=`<h2>Tocá un punto</h2><p class="mut" style="font-size:.92rem">Vas a ver el texto, a qué artículos remite y cuáles lo citan, con la frase exacta. Doble click abre el artículo.</p>
  <p style="font-size:.92rem">Para empezar: <a href="#art-114" data-sel="114">Art. 114</a> (Consejo de la Magistratura), <a href="#art-75" data-sel="75">Art. 75</a> (atribuciones del Congreso) o <a href="#art-T12" data-sel="T12">Transitoria 12</a>.</p>`;
 }
 $('panel').addEventListener('click',ev=>{const a=ev.target.closest('[data-sel]');if(a){ev.preventDefault();select(a.dataset.sel)}});

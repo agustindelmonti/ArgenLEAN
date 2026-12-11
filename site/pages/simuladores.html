@@ -23,7 +23,7 @@
 .seg button:last-child{border-right:0}
 @media (max-width:600px){.seg{display:flex;flex-direction:column;width:100%}.seg button{border-right:0;border-bottom:1px solid var(--linea);text-align:left}.seg button:last-child{border-bottom:0}}
 .seg button[aria-pressed=true]{background:var(--tinta);color:var(--papel)}
-.verdict{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--r);margin:16px 0 10px;font-weight:700;font-size:1.05rem;border:1.5px solid}
+.verdict{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:0;margin:16px 0 10px;font-weight:700;font-size:1.05rem;border:0;border-top:2.5px solid}
 .verdict .ico{width:26px;height:26px;flex:none}
 .verdict.ok{color:var(--lean,#1f7a4d);border-color:var(--lean,#1f7a4d);background:color-mix(in srgb,var(--lean,#1f7a4d) 8%,transparent)}
 .verdict.no{color:var(--dead,#b03a2e);border-color:var(--dead,#b03a2e);background:color-mix(in srgb,var(--dead,#b03a2e) 8%,transparent)}
@@ -36,12 +36,12 @@
 .why li.no::before{color:var(--lacre);--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
 .chamber{margin:10px 0 4px}
 .chamber .lbl{font-size:.85rem;color:var(--mut,#6b6b70);display:flex;justify-content:space-between}
-.cbar{position:relative;height:26px;border-radius:3px;overflow:visible;border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);margin:4px 0 18px}
+.cbar{position:relative;height:26px;border-radius:3px;overflow:visible;border:0;background:var(--soft,#f1eee7);margin:4px 0 18px}
 .cbar .fill{position:absolute;top:0;bottom:0;border-radius:5px 0 0 5px}
 .cbar .f-si{background:var(--lean,#1f7a4d)}
 .cbar .f-no{background:var(--dead,#b03a2e);opacity:.75}
 .cbar .mk{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--fg,#1d1d1f)}
-.cbar .mk i{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-style:normal;font-size:.7rem;color:var(--mut,#6b6b70);white-space:nowrap;margin-top:1px}
+.cbar .mk i{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-style:normal;font-size:.76rem;color:var(--tinta-2);background:var(--hoja);padding:0 3px;white-space:nowrap;margin-top:1px}
 .thm{margin-top:16px;font-size:.9rem;border-top:1px solid var(--linea);padding-top:14px}
 .thm .casos b{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2)}
 .thm .prueba{margin:10px 0 0;color:var(--tinta-2);font-size:.86rem}
@@ -66,8 +66,8 @@ table.maj td.r.ok{color:var(--lean,#1f7a4d)}table.maj td.r.no{color:var(--dead,#
 .toc a{font:600 .88rem var(--ui);text-decoration:none;border:1px solid var(--linea-2);border-radius:var(--r);padding:7px 12px;color:var(--tinta);background:var(--hoja)}
 .toc a:hover{border-color:var(--acc,#2b6cb0)}
 .flow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0;font-size:.88rem}
-.flow .st{border:1px solid var(--line,#e4e1da);border-radius:var(--r);padding:6px 10px;background:var(--soft,#f1eee7)}
-.flow .st.win{border-color:var(--lean,#1f7a4d);color:var(--lean,#1f7a4d);font-weight:600}
+.flow .st{border:0;border-radius:var(--r);padding:6px 10px;background:var(--soft,#f1eee7)}
+.flow .st.win{background:var(--tinta);color:var(--papel);font-weight:650}
 .flow .ar{color:var(--mut,#6b6b70)}
 .note{font-size:.85rem;color:var(--mut,#6b6b70)}
 </style>
