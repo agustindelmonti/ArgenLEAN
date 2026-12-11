@@ -15,3 +15,4 @@ import ArgenLEAN.Model.Tratados
 import ArgenLEAN.Model.EstadoSitio
 import ArgenLEAN.Const
 import ArgenLEAN.Hallazgos.Generado
+import ArgenLEAN.Hallazgos.Referencias

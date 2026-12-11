@@ -54,11 +54,15 @@
   "100": [
    "Argen.Hallazgos.redundancia2",
    "Argen.Hallazgos.redundancia3",
-   "Argen.Hallazgos.redundancia4"
+   "Argen.Hallazgos.redundancia4",
+   "Argen.Referencias.a100_a76",
+   "Argen.Referencias.a100_a99",
+   "Argen.Referencias.a100_a80"
   ],
   "101": [
    "Argen.Hallazgos.mayoria20",
-   "Argen.Hallazgos.mayoria21"
+   "Argen.Hallazgos.mayoria21",
+   "Argen.Referencias.a101_a71"
   ],
   "104": [
    "Argen.Hallazgos.redundancia2"
@@ -73,7 +77,12 @@
    "Argen.Hallazgos.mayoria22"
   ],
   "115": [
-   "Argen.Hallazgos.redundancia0"
+   "Argen.Hallazgos.redundancia0",
+   "Argen.Referencias.a115_a53",
+   "Argen.Referencias.a115_a114"
+  ],
+  "116": [
+   "Argen.Referencias.a116_a75"
   ],
   "118": [
    "Argen.Hallazgos.aparece0",
@@ -83,7 +92,8 @@
    "Argen.Hallazgos.aparece4"
   ],
   "123": [
-   "Argen.Hallazgos.errata1"
+   "Argen.Hallazgos.errata1",
+   "Argen.Referencias.a123_a5"
   ],
   "125": [
    "Argen.Hallazgos.redundancia5"
@@ -96,6 +106,9 @@
    "Argen.Hallazgos.muerto0",
    "Argen.Hallazgos.aparece3",
    "Argen.Hallazgos.aparece4"
+  ],
+  "17": [
+   "Argen.Referencias.a17_a4"
   ],
   "2": [
    "Argen.Hallazgos.cita16"
@@ -136,6 +149,9 @@
   "35": [
    "Argen.Hallazgos.aparece4"
   ],
+  "36": [
+   "Argen.Referencias.a36_a29"
+  ],
   "39": [
    "Argen.Hallazgos.mayoria1"
   ],
@@ -143,7 +159,8 @@
    "Argen.Hallazgos.mayoria2"
   ],
   "43": [
-   "Argen.Hallazgos.aparece1"
+   "Argen.Hallazgos.aparece1",
+   "Argen.Referencias.a43_a86"
   ],
   "45": [
    "Argen.Hallazgos.cita9",
@@ -186,10 +203,12 @@
   ],
   "59": [
    "Argen.Hallazgos.mayoria4",
+   "Argen.Referencias.a59_a53",
    "Argen.Senado.barrida_es_dos_tercios"
   ],
   "60": [
-   "Argen.Hallazgos.redundancia0"
+   "Argen.Hallazgos.redundancia0",
+   "Argen.Referencias.a60_a59"
   ],
   "61": [
    "Argen.Hallazgos.aparece1",
@@ -235,6 +254,9 @@
   ],
   "79": [
    "Argen.Hallazgos.mayoria12"
+  ],
+  "80": [
+   "Argen.Referencias.a80_a99"
   ],
   "81": [
    "Argen.Hallazgos.redundancia6",
@@ -314,6 +336,9 @@
    "Argen.Hallazgos.cita13",
    "Argen.Hallazgos.mayoria18",
    "Argen.Hallazgos.mayoria19",
+   "Argen.Referencias.a99_a23",
+   "Argen.Referencias.a99_a114",
+   "Argen.Referencias.a99_a53",
    "Argen.DNU.treinta_y_seis_senadores",
    "Argen.DNU.treinta_y_cinco_no",
    "Argen.DNU.diputados_umbral",
@@ -322,22 +347,63 @@
    "Argen.DNU.una_camara",
    "Argen.EstadoSitio.sin_techo"
   ],
+  "T10": [
+   "Argen.Referencias.t10_a90"
+  ],
   "T11": [
-   "Argen.Hallazgos.errata0"
+   "Argen.Hallazgos.errata0",
+   "Argen.Referencias.t11_a99_a99"
   ],
   "T12": [
    "Argen.Hallazgos.aparece4",
-   "Argen.Hallazgos.errata3"
+   "Argen.Hallazgos.errata3",
+   "Argen.Referencias.t12_a100_a101",
+   "Argen.Referencias.t12_a99_a100_a101"
+  ],
+  "T13": [
+   "Argen.Referencias.t13_a114"
+  ],
+  "T14": [
+   "Argen.Referencias.t14_a114",
+   "Argen.Referencias.t14_a115"
   ],
   "T15": [
    "Argen.Hallazgos.cita21",
-   "Argen.Hallazgos.errata2"
+   "Argen.Hallazgos.errata2",
+   "Argen.Referencias.t15_a129_a129",
+   "Argen.Referencias.t15_a114_a115"
   ],
   "T16": [
    "Argen.Hallazgos.errata_t16_sin_punto"
   ],
+  "T2": [
+   "Argen.Referencias.t2_a37_a37"
+  ],
+  "T3": [
+   "Argen.Referencias.t3_a39"
+  ],
+  "T4": [
+   "Argen.Referencias.t4_a62",
+   "Argen.Referencias.t4_a54"
+  ],
+  "T5": [
+   "Argen.Referencias.t5_a54",
+   "Argen.Referencias.t5_a56"
+  ],
   "T6": [
-   "Argen.Hallazgos.cita20"
+   "Argen.Hallazgos.cita20",
+   "Argen.Referencias.t6_a75",
+   "Argen.Referencias.t6_a75_2"
+  ],
+  "T7": [
+   "Argen.Referencias.t7_a129",
+   "Argen.Referencias.t7_a75"
+  ],
+  "T8": [
+   "Argen.Referencias.t8_a76"
+  ],
+  "T9": [
+   "Argen.Referencias.t9_a90"
   ]
  },
  "generales": [
@@ -502,6 +568,45 @@
   "Argen.Reeleccion.todas": "ArgenLEAN/Model/Reeleccion.lean#L24",
   "Argen.Reeleccion.tres_seguidos_prohibido": "ArgenLEAN/Model/Reeleccion.lean#L37",
   "Argen.Reeleccion.vice_cuenta": "ArgenLEAN/Model/Reeleccion.lean#L54",
+  "Argen.Referencias.a100_a76": "ArgenLEAN/Hallazgos/Referencias.lean#L121",
+  "Argen.Referencias.a100_a80": "ArgenLEAN/Hallazgos/Referencias.lean#L127",
+  "Argen.Referencias.a100_a99": "ArgenLEAN/Hallazgos/Referencias.lean#L124",
+  "Argen.Referencias.a101_a71": "ArgenLEAN/Hallazgos/Referencias.lean#L25",
+  "Argen.Referencias.a115_a114": "ArgenLEAN/Hallazgos/Referencias.lean#L31",
+  "Argen.Referencias.a115_a53": "ArgenLEAN/Hallazgos/Referencias.lean#L28",
+  "Argen.Referencias.a116_a75": "ArgenLEAN/Hallazgos/Referencias.lean#L34",
+  "Argen.Referencias.a123_a5": "ArgenLEAN/Hallazgos/Referencias.lean#L37",
+  "Argen.Referencias.a17_a4": "ArgenLEAN/Hallazgos/Referencias.lean#L16",
+  "Argen.Referencias.a36_a29": "ArgenLEAN/Hallazgos/Referencias.lean#L19",
+  "Argen.Referencias.a43_a86": "ArgenLEAN/Hallazgos/Referencias.lean#L130",
+  "Argen.Referencias.a59_a53": "ArgenLEAN/Hallazgos/Referencias.lean#L106",
+  "Argen.Referencias.a60_a59": "ArgenLEAN/Hallazgos/Referencias.lean#L109",
+  "Argen.Referencias.a80_a99": "ArgenLEAN/Hallazgos/Referencias.lean#L112",
+  "Argen.Referencias.a89_a55": "ArgenLEAN/Hallazgos/Referencias.lean#L103",
+  "Argen.Referencias.a99_a114": "ArgenLEAN/Hallazgos/Referencias.lean#L115",
+  "Argen.Referencias.a99_a23": "ArgenLEAN/Hallazgos/Referencias.lean#L22",
+  "Argen.Referencias.a99_a53": "ArgenLEAN/Hallazgos/Referencias.lean#L118",
+  "Argen.Referencias.t10_a90": "ArgenLEAN/Hallazgos/Referencias.lean#L76",
+  "Argen.Referencias.t11_a99_a99": "ArgenLEAN/Hallazgos/Referencias.lean#L79",
+  "Argen.Referencias.t12_a100_a101": "ArgenLEAN/Hallazgos/Referencias.lean#L82",
+  "Argen.Referencias.t12_a99_a100_a101": "ArgenLEAN/Hallazgos/Referencias.lean#L85",
+  "Argen.Referencias.t13_a114": "ArgenLEAN/Hallazgos/Referencias.lean#L88",
+  "Argen.Referencias.t14_a114": "ArgenLEAN/Hallazgos/Referencias.lean#L91",
+  "Argen.Referencias.t14_a115": "ArgenLEAN/Hallazgos/Referencias.lean#L94",
+  "Argen.Referencias.t15_a114_a115": "ArgenLEAN/Hallazgos/Referencias.lean#L100",
+  "Argen.Referencias.t15_a129_a129": "ArgenLEAN/Hallazgos/Referencias.lean#L97",
+  "Argen.Referencias.t2_a37_a37": "ArgenLEAN/Hallazgos/Referencias.lean#L40",
+  "Argen.Referencias.t3_a39": "ArgenLEAN/Hallazgos/Referencias.lean#L43",
+  "Argen.Referencias.t4_a54": "ArgenLEAN/Hallazgos/Referencias.lean#L49",
+  "Argen.Referencias.t4_a62": "ArgenLEAN/Hallazgos/Referencias.lean#L46",
+  "Argen.Referencias.t5_a54": "ArgenLEAN/Hallazgos/Referencias.lean#L52",
+  "Argen.Referencias.t5_a56": "ArgenLEAN/Hallazgos/Referencias.lean#L55",
+  "Argen.Referencias.t6_a75": "ArgenLEAN/Hallazgos/Referencias.lean#L58",
+  "Argen.Referencias.t6_a75_2": "ArgenLEAN/Hallazgos/Referencias.lean#L61",
+  "Argen.Referencias.t7_a129": "ArgenLEAN/Hallazgos/Referencias.lean#L64",
+  "Argen.Referencias.t7_a75": "ArgenLEAN/Hallazgos/Referencias.lean#L67",
+  "Argen.Referencias.t8_a76": "ArgenLEAN/Hallazgos/Referencias.lean#L70",
+  "Argen.Referencias.t9_a90": "ArgenLEAN/Hallazgos/Referencias.lean#L73",
   "Argen.Senado.bancas": "ArgenLEAN/Model/Senado.lean#L23",
   "Argen.Senado.barrida_es_dos_tercios": "ArgenLEAN/Model/Senado.lean#L28",
   "Argen.Senado.barrida_spec": "ArgenLEAN/Model/Senado.lean#L31",
@@ -3156,6 +3261,747 @@
    "seccion": null,
    "tipo": "theorem",
    "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L54"
+  },
+  "Argen.Referencias.a100_a76": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "100"
+   ],
+   "corto": "a100_a76",
+   "doc": "100 remite a 76 (implicita).",
+   "enunciado": "a100 says \"los decretos que ejercen facultades delegadas por el Congreso\"",
+   "explicacion": "Prueba que el art. 100 contiene, letra por letra, la frase «los decretos que ejercen facultades delegadas por el Congreso». 100 remite a 76 (implicita).",
+   "lean": "cite a100_a76 : a100 says \"los decretos que ejercen facultades delegadas por el Congreso\"",
+   "linea": 121,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a100_a76",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L121"
+  },
+  "Argen.Referencias.a100_a80": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "100"
+   ],
+   "corto": "a100_a80",
+   "doc": "100 remite a 80 (implicita).",
+   "enunciado": "a100 says \"los decretos que promulgan parcialmente leyes\"",
+   "explicacion": "Prueba que el art. 100 contiene, letra por letra, la frase «los decretos que promulgan parcialmente leyes». 100 remite a 80 (implicita).",
+   "lean": "cite a100_a80 : a100 says \"los decretos que promulgan parcialmente leyes\"",
+   "linea": 127,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a100_a80",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L127"
+  },
+  "Argen.Referencias.a100_a99": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "100"
+   ],
+   "corto": "a100_a99",
+   "doc": "100 remite a 99 (implicita).",
+   "enunciado": "a100 says \"los decretos de necesidad y urgencia\"",
+   "explicacion": "Prueba que el art. 100 contiene, letra por letra, la frase «los decretos de necesidad y urgencia». 100 remite a 99 (implicita).",
+   "lean": "cite a100_a99 : a100 says \"los decretos de necesidad y urgencia\"",
+   "linea": 124,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a100_a99",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L124"
+  },
+  "Argen.Referencias.a101_a71": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "101"
+   ],
+   "corto": "a101_a71",
+   "doc": "101 remite a 71 (cita).",
+   "enunciado": "a101 says \"Artículo 71\"",
+   "explicacion": "Prueba que el art. 101 contiene, letra por letra, la frase «Artículo 71». 101 remite a 71 (cita).",
+   "lean": "cite a101_a71 : a101 says \"Artículo 71\"",
+   "linea": 25,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a101_a71",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L25"
+  },
+  "Argen.Referencias.a115_a114": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "115"
+   ],
+   "corto": "a115_a114",
+   "doc": "115 remite a 114 (cita).",
+   "enunciado": "a115 says \"Artículo 114\"",
+   "explicacion": "Prueba que el art. 115 contiene, letra por letra, la frase «Artículo 114». 115 remite a 114 (cita).",
+   "lean": "cite a115_a114 : a115 says \"Artículo 114\"",
+   "linea": 31,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a115_a114",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L31"
+  },
+  "Argen.Referencias.a115_a53": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "115"
+   ],
+   "corto": "a115_a53",
+   "doc": "115 remite a 53 (cita).",
+   "enunciado": "a115 says \"Artículo 53\"",
+   "explicacion": "Prueba que el art. 115 contiene, letra por letra, la frase «Artículo 53». 115 remite a 53 (cita).",
+   "lean": "cite a115_a53 : a115 says \"Artículo 53\"",
+   "linea": 28,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a115_a53",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L28"
+  },
+  "Argen.Referencias.a116_a75": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "116"
+   ],
+   "corto": "a116_a75",
+   "doc": "116 remite a 75 (cita).",
+   "enunciado": "a116 says \"inc. 12 del Artículo 75\"",
+   "explicacion": "Prueba que el art. 116 contiene, letra por letra, la frase «inc. 12 del Artículo 75». 116 remite a 75 (cita).",
+   "lean": "cite a116_a75 : a116 says \"inc. 12 del Artículo 75\"",
+   "linea": 34,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a116_a75",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L34"
+  },
+  "Argen.Referencias.a123_a5": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "123"
+   ],
+   "corto": "a123_a5",
+   "doc": "123 remite a 5 (cita).",
+   "enunciado": "a123 says \"Artículo 5°\"",
+   "explicacion": "Prueba que el art. 123 contiene, letra por letra, la frase «Artículo 5°». 123 remite a 5 (cita).",
+   "lean": "cite a123_a5 : a123 says \"Artículo 5°\"",
+   "linea": 37,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a123_a5",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L37"
+  },
+  "Argen.Referencias.a17_a4": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "17"
+   ],
+   "corto": "a17_a4",
+   "doc": "17 remite a 4 (cita).",
+   "enunciado": "a17 says \"Artículo 4º\"",
+   "explicacion": "Prueba que el art. 17 contiene, letra por letra, la frase «Artículo 4º». 17 remite a 4 (cita).",
+   "lean": "cite a17_a4 : a17 says \"Artículo 4º\"",
+   "linea": 16,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a17_a4",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L16"
+  },
+  "Argen.Referencias.a36_a29": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "36"
+   ],
+   "corto": "a36_a29",
+   "doc": "36 remite a 29 (cita).",
+   "enunciado": "a36 says \"Artículo 29\"",
+   "explicacion": "Prueba que el art. 36 contiene, letra por letra, la frase «Artículo 29». 36 remite a 29 (cita).",
+   "lean": "cite a36_a29 : a36 says \"Artículo 29\"",
+   "linea": 19,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a36_a29",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L19"
+  },
+  "Argen.Referencias.a43_a86": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "43"
+   ],
+   "corto": "a43_a86",
+   "doc": "43 remite a 86 (implicita).",
+   "enunciado": "a43 says \"el defensor del pueblo\"",
+   "explicacion": "Prueba que el art. 43 contiene, letra por letra, la frase «el defensor del pueblo». 43 remite a 86 (implicita).",
+   "lean": "cite a43_a86 : a43 says \"el defensor del pueblo\"",
+   "linea": 130,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a43_a86",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L130"
+  },
+  "Argen.Referencias.a59_a53": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "59"
+   ],
+   "corto": "a59_a53",
+   "doc": "59 remite a 53 (implicita).",
+   "enunciado": "a59 says \"a los acusados por la Cámara de Diputados\"",
+   "explicacion": "Prueba que el art. 59 contiene, letra por letra, la frase «a los acusados por la Cámara de Diputados». 59 remite a 53 (implicita).",
+   "lean": "cite a59_a53 : a59 says \"a los acusados por la Cámara de Diputados\"",
+   "linea": 106,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a59_a53",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L106"
+  },
+  "Argen.Referencias.a60_a59": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "60"
+   ],
+   "corto": "a60_a59",
+   "doc": "60 remite a 59 (implicita).",
+   "enunciado": "a60 says \"Su fallo no tendrá más efecto que destituir al acusado\"",
+   "explicacion": "Prueba que el art. 60 contiene, letra por letra, la frase «Su fallo no tendrá más efecto que destituir al acusado». 60 remite a 59 (implicita).",
+   "lean": "cite a60_a59 : a60 says \"Su fallo no tendrá más efecto que destituir al acusado\"",
+   "linea": 109,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a60_a59",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L109"
+  },
+  "Argen.Referencias.a80_a99": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "80"
+   ],
+   "corto": "a80_a99",
+   "doc": "80 remite a 99 (implicita).",
+   "enunciado": "a80 says \"el procedimiento previsto para los decretos de necesidad y urgencia\"",
+   "explicacion": "Prueba que el art. 80 contiene, letra por letra, la frase «el procedimiento previsto para los decretos de necesidad y urgencia». 80 remite a 99 (implicita).",
+   "lean": "cite a80_a99 : a80 says \"el procedimiento previsto para los decretos de necesidad y urgencia\"",
+   "linea": 112,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a80_a99",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L112"
+  },
+  "Argen.Referencias.a89_a55": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "89"
+   ],
+   "corto": "a89_a55",
+   "doc": "89 remite a 55 (implicita).",
+   "enunciado": "a89 says \"las demás calidades exigidas para ser elegido senador\"",
+   "explicacion": "Prueba que el art. 89 contiene, letra por letra, la frase «las demás calidades exigidas para ser elegido senador». 89 remite a 55 (implicita).",
+   "lean": "cite a89_a55 : a89 says \"las demás calidades exigidas para ser elegido senador\"",
+   "linea": 103,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a89_a55",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L103"
+  },
+  "Argen.Referencias.a99_a114": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "a99_a114",
+   "doc": "99 remite a 114 (implicita).",
+   "enunciado": "a99 says \"propuesta vinculante en terna del Consejo de la Magistratura\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «propuesta vinculante en terna del Consejo de la Magistratura». 99 remite a 114 (implicita).",
+   "lean": "cite a99_a114 : a99 says \"propuesta vinculante en terna del Consejo de la Magistratura\"",
+   "linea": 115,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a99_a114",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L115"
+  },
+  "Argen.Referencias.a99_a23": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "a99_a23",
+   "doc": "99 remite a 23 (cita).",
+   "enunciado": "a99 says \"Artículo 23\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «Artículo 23». 99 remite a 23 (cita).",
+   "lean": "cite a99_a23 : a99 says \"Artículo 23\"",
+   "linea": 22,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a99_a23",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L22"
+  },
+  "Argen.Referencias.a99_a53": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "a99_a53",
+   "doc": "99 remite a 53 (implicita).",
+   "enunciado": "a99 says \"excepto en los casos de acusación por la Cámara de Diputados\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «excepto en los casos de acusación por la Cámara de Diputados». 99 remite a 53 (implicita).",
+   "lean": "cite a99_a53 : a99 says \"excepto en los casos de acusación por la Cámara de Diputados\"",
+   "linea": 118,
+   "modelo": null,
+   "nombre": "Argen.Referencias.a99_a53",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L118"
+  },
+  "Argen.Referencias.t10_a90": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T10"
+   ],
+   "corto": "t10_a90",
+   "doc": "T10 remite a 90 (corresponde).",
+   "enunciado": "t10 says \"Artículo 90\"",
+   "explicacion": "Prueba que la disposición transitoria 10 contiene, letra por letra, la frase «Artículo 90». T10 remite a 90 (corresponde).",
+   "lean": "cite t10_a90 : t10 says \"Artículo 90\"",
+   "linea": 76,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t10_a90",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L76"
+  },
+  "Argen.Referencias.t11_a99_a99": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T11"
+   ],
+   "corto": "t11_a99_a99",
+   "doc": "T11 remite as 99, 99 (cita).",
+   "enunciado": "t11 says \"Artículo 99 inc. 4\"",
+   "explicacion": "Prueba que la disposición transitoria 11 contiene, letra por letra, la frase «Artículo 99 inc. 4». T11 remite as 99, 99 (cita).",
+   "lean": "cite t11_a99_a99 : t11 says \"Artículo 99 inc. 4\"",
+   "linea": 79,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t11_a99_a99",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L79"
+  },
+  "Argen.Referencias.t12_a100_a101": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T12"
+   ],
+   "corto": "t12_a100_a101",
+   "doc": "T12 remite as 100, 101 (cita).",
+   "enunciado": "t12 says \"arts. 100 y 101\"",
+   "explicacion": "Prueba que la disposición transitoria 12 contiene, letra por letra, la frase «arts. 100 y 101». T12 remite as 100, 101 (cita).",
+   "lean": "cite t12_a100_a101 : t12 says \"arts. 100 y 101\"",
+   "linea": 82,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t12_a100_a101",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L82"
+  },
+  "Argen.Referencias.t12_a99_a100_a101": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T12"
+   ],
+   "corto": "t12_a99_a100_a101",
+   "doc": "T12 remite as 99, 100, 101 (corresponde).",
+   "enunciado": "t12 says \"arts. 99 inc. 7, 100 y 101\"",
+   "explicacion": "Prueba que la disposición transitoria 12 contiene, letra por letra, la frase «arts. 99 inc. 7, 100 y 101». T12 remite as 99, 100, 101 (corresponde).",
+   "lean": "cite t12_a99_a100_a101 : t12 says \"arts. 99 inc. 7, 100 y 101\"",
+   "linea": 85,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t12_a99_a100_a101",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L85"
+  },
+  "Argen.Referencias.t13_a114": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T13"
+   ],
+   "corto": "t13_a114",
+   "doc": "T13 remite a 114 (corresponde).",
+   "enunciado": "t13 says \"Artículo 114\"",
+   "explicacion": "Prueba que la disposición transitoria 13 contiene, letra por letra, la frase «Artículo 114». T13 remite a 114 (corresponde).",
+   "lean": "cite t13_a114 : t13 says \"Artículo 114\"",
+   "linea": 88,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t13_a114",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L88"
+  },
+  "Argen.Referencias.t14_a114": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T14"
+   ],
+   "corto": "t14_a114",
+   "doc": "T14 remite a 114 (cita).",
+   "enunciado": "t14 says \"inc. 5 del Artículo 114\"",
+   "explicacion": "Prueba que la disposición transitoria 14 contiene, letra por letra, la frase «inc. 5 del Artículo 114». T14 remite a 114 (cita).",
+   "lean": "cite t14_a114 : t14 says \"inc. 5 del Artículo 114\"",
+   "linea": 91,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t14_a114",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L91"
+  },
+  "Argen.Referencias.t14_a115": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T14"
+   ],
+   "corto": "t14_a115",
+   "doc": "T14 remite a 115 (corresponde).",
+   "enunciado": "t14 says \"Artículo 115\"",
+   "explicacion": "Prueba que la disposición transitoria 14 contiene, letra por letra, la frase «Artículo 115». T14 remite a 115 (corresponde).",
+   "lean": "cite t14_a115 : t14 says \"Artículo 115\"",
+   "linea": 94,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t14_a115",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L94"
+  },
+  "Argen.Referencias.t15_a114_a115": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T15"
+   ],
+   "corto": "t15_a114_a115",
+   "doc": "T15 remite as 114, 115 (cita).",
+   "enunciado": "t15 says \"arts. 114 y 115\"",
+   "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «arts. 114 y 115». T15 remite as 114, 115 (cita).",
+   "lean": "cite t15_a114_a115 : t15 says \"arts. 114 y 115\"",
+   "linea": 100,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t15_a114_a115",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L100"
+  },
+  "Argen.Referencias.t15_a129_a129": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T15"
+   ],
+   "corto": "t15_a129_a129",
+   "doc": "T15 remite as 129, 129 (cita).",
+   "enunciado": "t15 says \"Artículo 129\"",
+   "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «Artículo 129». T15 remite as 129, 129 (cita).",
+   "lean": "cite t15_a129_a129 : t15 says \"Artículo 129\"",
+   "linea": 97,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t15_a129_a129",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L97"
+  },
+  "Argen.Referencias.t2_a37_a37": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T2"
+   ],
+   "corto": "t2_a37_a37",
+   "doc": "T2 remite as 37, 37 (cita).",
+   "enunciado": "t2 says \"Artículo 37\"",
+   "explicacion": "Prueba que la disposición transitoria 2 contiene, letra por letra, la frase «Artículo 37». T2 remite as 37, 37 (cita).",
+   "lean": "cite t2_a37_a37 : t2 says \"Artículo 37\"",
+   "linea": 40,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t2_a37_a37",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L40"
+  },
+  "Argen.Referencias.t3_a39": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T3"
+   ],
+   "corto": "t3_a39",
+   "doc": "T3 remite a 39 (corresponde).",
+   "enunciado": "t3 says \"Artículo 39\"",
+   "explicacion": "Prueba que la disposición transitoria 3 contiene, letra por letra, la frase «Artículo 39». T3 remite a 39 (corresponde).",
+   "lean": "cite t3_a39 : t3 says \"Artículo 39\"",
+   "linea": 43,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t3_a39",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L43"
+  },
+  "Argen.Referencias.t4_a54": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T4"
+   ],
+   "corto": "t4_a54",
+   "doc": "T4 remite a 54 (corresponde).",
+   "enunciado": "t4 says \"Artículo 54\"",
+   "explicacion": "Prueba que la disposición transitoria 4 contiene, letra por letra, la frase «Artículo 54». T4 remite a 54 (corresponde).",
+   "lean": "cite t4_a54 : t4 says \"Artículo 54\"",
+   "linea": 49,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t4_a54",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L49"
+  },
+  "Argen.Referencias.t4_a62": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T4"
+   ],
+   "corto": "t4_a62",
+   "doc": "T4 remite a 62 (cita).",
+   "enunciado": "t4 says \"Artículo 62\"",
+   "explicacion": "Prueba que la disposición transitoria 4 contiene, letra por letra, la frase «Artículo 62». T4 remite a 62 (cita).",
+   "lean": "cite t4_a62 : t4 says \"Artículo 62\"",
+   "linea": 46,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t4_a62",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L46"
+  },
+  "Argen.Referencias.t5_a54": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T5"
+   ],
+   "corto": "t5_a54",
+   "doc": "T5 remite a 54 (cita).",
+   "enunciado": "t5 says \"Artículo 54\"",
+   "explicacion": "Prueba que la disposición transitoria 5 contiene, letra por letra, la frase «Artículo 54». T5 remite a 54 (cita).",
+   "lean": "cite t5_a54 : t5 says \"Artículo 54\"",
+   "linea": 52,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t5_a54",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L52"
+  },
+  "Argen.Referencias.t5_a56": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T5"
+   ],
+   "corto": "t5_a56",
+   "doc": "T5 remite a 56 (corresponde).",
+   "enunciado": "t5 says \"Artículo 56\"",
+   "explicacion": "Prueba que la disposición transitoria 5 contiene, letra por letra, la frase «Artículo 56». T5 remite a 56 (corresponde).",
+   "lean": "cite t5_a56 : t5 says \"Artículo 56\"",
+   "linea": 55,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t5_a56",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L55"
+  },
+  "Argen.Referencias.t6_a75": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T6"
+   ],
+   "corto": "t6_a75",
+   "doc": "T6 remite a 75 (cita).",
+   "enunciado": "t6 says \"inc. 2 del Artículo 75\"",
+   "explicacion": "Prueba que la disposición transitoria 6 contiene, letra por letra, la frase «inc. 2 del Artículo 75». T6 remite a 75 (cita).",
+   "lean": "cite t6_a75 : t6 says \"inc. 2 del Artículo 75\"",
+   "linea": 58,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t6_a75",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L58"
+  },
+  "Argen.Referencias.t6_a75_2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T6"
+   ],
+   "corto": "t6_a75_2",
+   "doc": "T6 remite a 75 (corresponde).",
+   "enunciado": "t6 says \"Artículo 75 inc. 2\"",
+   "explicacion": "Prueba que la disposición transitoria 6 contiene, letra por letra, la frase «Artículo 75 inc. 2». T6 remite a 75 (corresponde).",
+   "lean": "cite t6_a75_2 : t6 says \"Artículo 75 inc. 2\"",
+   "linea": 61,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t6_a75_2",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L61"
+  },
+  "Argen.Referencias.t7_a129": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T7"
+   ],
+   "corto": "t7_a129",
+   "doc": "T7 remite a 129 (cita).",
+   "enunciado": "t7 says \"Artículo 129\"",
+   "explicacion": "Prueba que la disposición transitoria 7 contiene, letra por letra, la frase «Artículo 129». T7 remite a 129 (cita).",
+   "lean": "cite t7_a129 : t7 says \"Artículo 129\"",
+   "linea": 64,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t7_a129",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L64"
+  },
+  "Argen.Referencias.t7_a75": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T7"
+   ],
+   "corto": "t7_a75",
+   "doc": "T7 remite a 75 (corresponde).",
+   "enunciado": "t7 says \"Artículo 75 inc. 30\"",
+   "explicacion": "Prueba que la disposición transitoria 7 contiene, letra por letra, la frase «Artículo 75 inc. 30». T7 remite a 75 (corresponde).",
+   "lean": "cite t7_a75 : t7 says \"Artículo 75 inc. 30\"",
+   "linea": 67,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t7_a75",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L67"
+  },
+  "Argen.Referencias.t8_a76": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T8"
+   ],
+   "corto": "t8_a76",
+   "doc": "T8 remite a 76 (corresponde).",
+   "enunciado": "t8 says \"Artículo 76\"",
+   "explicacion": "Prueba que la disposición transitoria 8 contiene, letra por letra, la frase «Artículo 76». T8 remite a 76 (corresponde).",
+   "lean": "cite t8_a76 : t8 says \"Artículo 76\"",
+   "linea": 70,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t8_a76",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L70"
+  },
+  "Argen.Referencias.t9_a90": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Referencias.lean",
+   "articulos": [
+    "T9"
+   ],
+   "corto": "t9_a90",
+   "doc": "T9 remite a 90 (corresponde).",
+   "enunciado": "t9 says \"Artículo 90\"",
+   "explicacion": "Prueba que la disposición transitoria 9 contiene, letra por letra, la frase «Artículo 90». T9 remite a 90 (corresponde).",
+   "lean": "cite t9_a90 : t9 says \"Artículo 90\"",
+   "linea": 73,
+   "modelo": null,
+   "nombre": "Argen.Referencias.t9_a90",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": null,
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Referencias.lean#L73"
   },
   "Argen.Senado.barrida_es_dos_tercios": {
    "alcance": "concreto",

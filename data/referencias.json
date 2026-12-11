@@ -1,0 +1,1539 @@
+{
+ "nodos": [
+  {
+   "id": "Preambulo",
+   "titulo": "Preámbulo",
+   "parte": "preambulo",
+   "seccion": "Preámbulo",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "1",
+   "titulo": "Artículo 1",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "2",
+   "titulo": "Artículo 2",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "3",
+   "titulo": "Artículo 3",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "4",
+   "titulo": "Artículo 4",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "5",
+   "titulo": "Artículo 5",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "6",
+   "titulo": "Artículo 6",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "7",
+   "titulo": "Artículo 7",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "8",
+   "titulo": "Artículo 8",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "9",
+   "titulo": "Artículo 9",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "10",
+   "titulo": "Artículo 10",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "11",
+   "titulo": "Artículo 11",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "12",
+   "titulo": "Artículo 12",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "13",
+   "titulo": "Artículo 13",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "14",
+   "titulo": "Artículo 14",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "14bis",
+   "titulo": "Artículo 14 bis",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "15",
+   "titulo": "Artículo 15",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "parcial",
+   "nota": "Libera a los esclavos que existían al jurarse la Constitución (1853) y manda indemnizar a sus dueños."
+  },
+  {
+   "id": "16",
+   "titulo": "Artículo 16",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "17",
+   "titulo": "Artículo 17",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "18",
+   "titulo": "Artículo 18",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "19",
+   "titulo": "Artículo 19",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "20",
+   "titulo": "Artículo 20",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "21",
+   "titulo": "Artículo 21",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "22",
+   "titulo": "Artículo 22",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "23",
+   "titulo": "Artículo 23",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "24",
+   "titulo": "Artículo 24",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "25",
+   "titulo": "Artículo 25",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "26",
+   "titulo": "Artículo 26",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "27",
+   "titulo": "Artículo 27",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "28",
+   "titulo": "Artículo 28",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "29",
+   "titulo": "Artículo 29",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "30",
+   "titulo": "Artículo 30",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "31",
+   "titulo": "Artículo 31",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "32",
+   "titulo": "Artículo 32",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "33",
+   "titulo": "Artículo 33",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "34",
+   "titulo": "Artículo 34",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "35",
+   "titulo": "Artículo 35",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "36",
+   "titulo": "Artículo 36",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "37",
+   "titulo": "Artículo 37",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "38",
+   "titulo": "Artículo 38",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "39",
+   "titulo": "Artículo 39",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "40",
+   "titulo": "Artículo 40",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "41",
+   "titulo": "Artículo 41",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "42",
+   "titulo": "Artículo 42",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "43",
+   "titulo": "Artículo 43",
+   "parte": "primera",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "44",
+   "titulo": "Artículo 44",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Primero · Sección Primera: Del Poder Legislativo",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "45",
+   "titulo": "Artículo 45",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "46",
+   "titulo": "Artículo 46",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "agotada",
+   "nota": "Reparte los diputados de la primera Legislatura (1854) entre las 14 provincias de entonces."
+  },
+  {
+   "id": "47",
+   "titulo": "Artículo 47",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "parcial",
+   "nota": "Manda hacer un censo para la segunda Legislatura, que se reunió en 1856."
+  },
+  {
+   "id": "48",
+   "titulo": "Artículo 48",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "49",
+   "titulo": "Artículo 49",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "parcial",
+   "nota": "Regla de una sola vez para la primera elección de diputados."
+  },
+  {
+   "id": "50",
+   "titulo": "Artículo 50",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "parcial",
+   "nota": "Sorteo de los diputados de la primera Legislatura que salen en el primer bienio."
+  },
+  {
+   "id": "51",
+   "titulo": "Artículo 51",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "52",
+   "titulo": "Artículo 52",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "53",
+   "titulo": "Artículo 53",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "54",
+   "titulo": "Artículo 54",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "55",
+   "titulo": "Artículo 55",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "parcial",
+   "nota": "Exige a senadores (y por el art. 89 al presidente) una renta en pesos fuertes, moneda extinguida en 1881. Es inaplicable y nunca se exige."
+  },
+  {
+   "id": "56",
+   "titulo": "Artículo 56",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "57",
+   "titulo": "Artículo 57",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "58",
+   "titulo": "Artículo 58",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "59",
+   "titulo": "Artículo 59",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "60",
+   "titulo": "Artículo 60",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "61",
+   "titulo": "Artículo 61",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "62",
+   "titulo": "Artículo 62",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "63",
+   "titulo": "Artículo 63",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "64",
+   "titulo": "Artículo 64",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "65",
+   "titulo": "Artículo 65",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "66",
+   "titulo": "Artículo 66",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "67",
+   "titulo": "Artículo 67",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "68",
+   "titulo": "Artículo 68",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "69",
+   "titulo": "Artículo 69",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "70",
+   "titulo": "Artículo 70",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "71",
+   "titulo": "Artículo 71",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "72",
+   "titulo": "Artículo 72",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "73",
+   "titulo": "Artículo 73",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "74",
+   "titulo": "Artículo 74",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "75",
+   "titulo": "Artículo 75",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Cuarto: Atribuciones del Congreso",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "76",
+   "titulo": "Artículo 76",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Cuarto: Atribuciones del Congreso",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "77",
+   "titulo": "Artículo 77",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "78",
+   "titulo": "Artículo 78",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "79",
+   "titulo": "Artículo 79",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "80",
+   "titulo": "Artículo 80",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "81",
+   "titulo": "Artículo 81",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "82",
+   "titulo": "Artículo 82",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "83",
+   "titulo": "Artículo 83",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "84",
+   "titulo": "Artículo 84",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "85",
+   "titulo": "Artículo 85",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Sexto: De la Auditoría General de la Nación",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "86",
+   "titulo": "Artículo 86",
+   "parte": "segunda",
+   "seccion": "Poder Legislativo · Capítulo Séptimo: Del Defensor del Pueblo",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "87",
+   "titulo": "Artículo 87",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "88",
+   "titulo": "Artículo 88",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "89",
+   "titulo": "Artículo 89",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "90",
+   "titulo": "Artículo 90",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "91",
+   "titulo": "Artículo 91",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "92",
+   "titulo": "Artículo 92",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "93",
+   "titulo": "Artículo 93",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "94",
+   "titulo": "Artículo 94",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "95",
+   "titulo": "Artículo 95",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "96",
+   "titulo": "Artículo 96",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "97",
+   "titulo": "Artículo 97",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "98",
+   "titulo": "Artículo 98",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "99",
+   "titulo": "Artículo 99",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Tercero: Atribuciones del Poder Ejecutivo",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "100",
+   "titulo": "Artículo 100",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "101",
+   "titulo": "Artículo 101",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "102",
+   "titulo": "Artículo 102",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "103",
+   "titulo": "Artículo 103",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "104",
+   "titulo": "Artículo 104",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "105",
+   "titulo": "Artículo 105",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "106",
+   "titulo": "Artículo 106",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "107",
+   "titulo": "Artículo 107",
+   "parte": "segunda",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "108",
+   "titulo": "Artículo 108",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "109",
+   "titulo": "Artículo 109",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "110",
+   "titulo": "Artículo 110",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "111",
+   "titulo": "Artículo 111",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "112",
+   "titulo": "Artículo 112",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "parcial",
+   "nota": "Juramento de los primeros jueces de la Corte Suprema, que se instaló en 1863."
+  },
+  {
+   "id": "113",
+   "titulo": "Artículo 113",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "114",
+   "titulo": "Artículo 114",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "115",
+   "titulo": "Artículo 115",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "116",
+   "titulo": "Artículo 116",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "117",
+   "titulo": "Artículo 117",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "118",
+   "titulo": "Artículo 118",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "119",
+   "titulo": "Artículo 119",
+   "parte": "segunda",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "120",
+   "titulo": "Artículo 120",
+   "parte": "segunda",
+   "seccion": "Sección Cuarta: Del Ministerio Público",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "121",
+   "titulo": "Artículo 121",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "122",
+   "titulo": "Artículo 122",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "123",
+   "titulo": "Artículo 123",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "124",
+   "titulo": "Artículo 124",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "125",
+   "titulo": "Artículo 125",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "126",
+   "titulo": "Artículo 126",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "127",
+   "titulo": "Artículo 127",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "128",
+   "titulo": "Artículo 128",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "129",
+   "titulo": "Artículo 129",
+   "parte": "segunda",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "vigencia": "vigente",
+   "nota": ""
+  },
+  {
+   "id": "T1",
+   "titulo": "Disposición transitoria Primera",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "vigente",
+   "nota": "Malvinas: objetivo permanente."
+  },
+  {
+   "id": "T2",
+   "titulo": "Disposición transitoria Segunda",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "vigente",
+   "nota": "Piso para las acciones positivas del art. 37."
+  },
+  {
+   "id": "T3",
+   "titulo": "Disposición transitoria Tercera",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Ley de iniciativa popular en 18 meses (hasta febrero de 1996). La Ley 24.747 se sancionó en noviembre de 1996: nueve meses tarde."
+  },
+  {
+   "id": "T4",
+   "titulo": "Disposición transitoria Cuarta",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Elección indirecta de senadores 1995-1998; mandatos hasta el 9/12/2001."
+  },
+  {
+   "id": "T5",
+   "titulo": "Disposición transitoria Quinta",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Elección de todo el Senado en 2001 y sorteo de los bienios."
+  },
+  {
+   "id": "T6",
+   "titulo": "Disposición transitoria Sexta",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "incumplida",
+   "nota": "Régimen de coparticipación antes del fin de 1996. Nunca se sancionó: el plazo venció hace 30 años y la cláusula de congelamiento sigue rigiendo."
+  },
+  {
+   "id": "T7",
+   "titulo": "Disposición transitoria Séptima",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "vigente",
+   "nota": "Atribuciones del Congreso en la Ciudad mientras sea capital."
+  },
+  {
+   "id": "T8",
+   "titulo": "Disposición transitoria Octava",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Caducidad de la legislación delegada preexistente a los cinco años (1999), prorrogada por leyes hasta 2010."
+  },
+  {
+   "id": "T9",
+   "titulo": "Disposición transitoria Novena",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "El mandato de Menem en 1994 cuenta como primer período."
+  },
+  {
+   "id": "T10",
+   "titulo": "Disposición transitoria Décima",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "El mandato que empezó el 8/7/1995 termina el 10/12/1999."
+  },
+  {
+   "id": "T11",
+   "titulo": "Disposición transitoria Undécimo",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Límite de edad de los jueces (art. 99 inc. 4) desde 1999."
+  },
+  {
+   "id": "T12",
+   "titulo": "Disposición transitoria Duodécima",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Jefe de gabinete desde el 8/7/1995."
+  },
+  {
+   "id": "T13",
+   "titulo": "Disposición transitoria Decimotercera",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Designación de jueces por el Consejo de la Magistratura a los 360 días."
+  },
+  {
+   "id": "T14",
+   "titulo": "Disposición transitoria Decimocuarta",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Causas de juicio político en trámite al instalarse el Consejo (1998)."
+  },
+  {
+   "id": "T15",
+   "titulo": "Disposición transitoria Decimoquinta",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Transición de la Ciudad de Buenos Aires. Pedía elegir jefe de Gobierno en 1995: se eligió el 30/6/1996. La ley del art. 129 debía salir en 270 días (mayo de 1995): la Ley 24.588 es de noviembre de 1995."
+  },
+  {
+   "id": "T16",
+   "titulo": "Disposición transitoria Decimosexta",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "Vigencia y jura del 24 de agosto de 1994."
+  },
+  {
+   "id": "T17",
+   "titulo": "Disposición transitoria Decimoséptima",
+   "parte": "transitoria",
+   "seccion": "Disposiciones transitorias",
+   "vigencia": "agotada",
+   "nota": "El texto ordenado reemplaza al anterior: se agotó al publicarse."
+  }
+ ],
+ "aristas": [
+  {
+   "de": "17",
+   "a": "4",
+   "inciso": null,
+   "frase": "Artículo 4º",
+   "tipo": "cita"
+  },
+  {
+   "de": "36",
+   "a": "29",
+   "inciso": null,
+   "frase": "Artículo 29",
+   "tipo": "cita"
+  },
+  {
+   "de": "99",
+   "a": "23",
+   "inciso": null,
+   "frase": "Artículo 23",
+   "tipo": "cita"
+  },
+  {
+   "de": "101",
+   "a": "71",
+   "inciso": null,
+   "frase": "Artículo 71",
+   "tipo": "cita"
+  },
+  {
+   "de": "115",
+   "a": "53",
+   "inciso": null,
+   "frase": "Artículo 53",
+   "tipo": "cita"
+  },
+  {
+   "de": "115",
+   "a": "114",
+   "inciso": null,
+   "frase": "Artículo 114",
+   "tipo": "cita"
+  },
+  {
+   "de": "116",
+   "a": "75",
+   "inciso": "12",
+   "frase": "inc. 12 del Artículo 75",
+   "tipo": "cita"
+  },
+  {
+   "de": "123",
+   "a": "5",
+   "inciso": null,
+   "frase": "Artículo 5°",
+   "tipo": "cita"
+  },
+  {
+   "de": "T2",
+   "a": "37",
+   "inciso": null,
+   "frase": "Artículo 37",
+   "tipo": "cita"
+  },
+  {
+   "de": "T2",
+   "a": "37",
+   "inciso": null,
+   "frase": "Artículo 37",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T3",
+   "a": "39",
+   "inciso": null,
+   "frase": "Artículo 39",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T4",
+   "a": "62",
+   "inciso": null,
+   "frase": "Artículo 62",
+   "tipo": "cita"
+  },
+  {
+   "de": "T4",
+   "a": "54",
+   "inciso": null,
+   "frase": "Artículo 54",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T5",
+   "a": "54",
+   "inciso": null,
+   "frase": "Artículo 54",
+   "tipo": "cita"
+  },
+  {
+   "de": "T5",
+   "a": "56",
+   "inciso": null,
+   "frase": "Artículo 56",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T6",
+   "a": "75",
+   "inciso": "2",
+   "frase": "inc. 2 del Artículo 75",
+   "tipo": "cita"
+  },
+  {
+   "de": "T6",
+   "a": "75",
+   "inciso": "2",
+   "frase": "Artículo 75 inc. 2",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T7",
+   "a": "129",
+   "inciso": null,
+   "frase": "Artículo 129",
+   "tipo": "cita"
+  },
+  {
+   "de": "T7",
+   "a": "75",
+   "inciso": "30",
+   "frase": "Artículo 75 inc. 30",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T8",
+   "a": "76",
+   "inciso": null,
+   "frase": "Artículo 76",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T9",
+   "a": "90",
+   "inciso": null,
+   "frase": "Artículo 90",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T10",
+   "a": "90",
+   "inciso": null,
+   "frase": "Artículo 90",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T11",
+   "a": "99",
+   "inciso": "4",
+   "frase": "Artículo 99 inc. 4",
+   "tipo": "cita"
+  },
+  {
+   "de": "T11",
+   "a": "99",
+   "inciso": "4",
+   "frase": "Artículo 99 inc. 4",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T12",
+   "a": "100",
+   "inciso": null,
+   "frase": "arts. 100 y 101",
+   "tipo": "cita"
+  },
+  {
+   "de": "T12",
+   "a": "101",
+   "inciso": null,
+   "frase": "arts. 100 y 101",
+   "tipo": "cita"
+  },
+  {
+   "de": "T12",
+   "a": "99",
+   "inciso": "7",
+   "frase": "arts. 99 inc. 7, 100 y 101",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T12",
+   "a": "100",
+   "inciso": null,
+   "frase": "arts. 99 inc. 7, 100 y 101",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T12",
+   "a": "101",
+   "inciso": null,
+   "frase": "arts. 99 inc. 7, 100 y 101",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T13",
+   "a": "114",
+   "inciso": null,
+   "frase": "Artículo 114",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T14",
+   "a": "114",
+   "inciso": "5",
+   "frase": "inc. 5 del Artículo 114",
+   "tipo": "cita"
+  },
+  {
+   "de": "T14",
+   "a": "115",
+   "inciso": null,
+   "frase": "Artículo 115",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "T15",
+   "a": "129",
+   "inciso": null,
+   "frase": "Artículo 129",
+   "tipo": "cita"
+  },
+  {
+   "de": "T15",
+   "a": "114",
+   "inciso": null,
+   "frase": "arts. 114 y 115",
+   "tipo": "cita"
+  },
+  {
+   "de": "T15",
+   "a": "115",
+   "inciso": null,
+   "frase": "arts. 114 y 115",
+   "tipo": "cita"
+  },
+  {
+   "de": "T15",
+   "a": "129",
+   "inciso": null,
+   "frase": "Artículo 129",
+   "tipo": "corresponde"
+  },
+  {
+   "de": "89",
+   "a": "55",
+   "inciso": null,
+   "frase": "las demás calidades exigidas para ser elegido senador",
+   "tipo": "implicita",
+   "nota": "Los requisitos de presidente incluyen los de senador, con la renta en pesos fuertes."
+  },
+  {
+   "de": "59",
+   "a": "53",
+   "inciso": null,
+   "frase": "a los acusados por la Cámara de Diputados",
+   "tipo": "implicita",
+   "nota": "El Senado juzga a quienes acusa Diputados en juicio político."
+  },
+  {
+   "de": "60",
+   "a": "59",
+   "inciso": null,
+   "frase": "Su fallo no tendrá más efecto que destituir al acusado",
+   "tipo": "implicita",
+   "nota": "«Su fallo» es el del Senado en el juicio político."
+  },
+  {
+   "de": "80",
+   "a": "99",
+   "inciso": "3",
+   "frase": "el procedimiento previsto para los decretos de necesidad y urgencia",
+   "tipo": "implicita",
+   "nota": "La promulgación parcial sigue el trámite de los DNU."
+  },
+  {
+   "de": "99",
+   "a": "114",
+   "inciso": null,
+   "frase": "propuesta vinculante en terna del Consejo de la Magistratura",
+   "tipo": "implicita",
+   "nota": "El presidente nombra jueces inferiores a propuesta del Consejo."
+  },
+  {
+   "de": "99",
+   "a": "53",
+   "inciso": null,
+   "frase": "excepto en los casos de acusación por la Cámara de Diputados",
+   "tipo": "implicita",
+   "nota": "No hay indulto para quien fue acusado en juicio político."
+  },
+  {
+   "de": "100",
+   "a": "76",
+   "inciso": null,
+   "frase": "los decretos que ejercen facultades delegadas por el Congreso",
+   "tipo": "implicita",
+   "nota": "El jefe de gabinete refrenda los decretos delegados."
+  },
+  {
+   "de": "100",
+   "a": "99",
+   "inciso": "3",
+   "frase": "los decretos de necesidad y urgencia",
+   "tipo": "implicita",
+   "nota": "El jefe de gabinete refrenda los DNU."
+  },
+  {
+   "de": "100",
+   "a": "80",
+   "inciso": null,
+   "frase": "los decretos que promulgan parcialmente leyes",
+   "tipo": "implicita",
+   "nota": "El jefe de gabinete refrenda la promulgación parcial."
+  },
+  {
+   "de": "43",
+   "a": "86",
+   "inciso": null,
+   "frase": "el defensor del pueblo",
+   "tipo": "implicita",
+   "nota": "El amparo colectivo lo puede interponer el Defensor del Pueblo."
+  }
+ ],
+ "stats": {
+  "aristas": 46,
+  "citas": 20,
+  "corresponde": 16,
+  "implicitas": 10,
+  "conectados": 45,
+  "aislados": 103,
+  "mas_citado": {
+   "id": "114",
+   "por": [
+    "115",
+    "99",
+    "T14",
+    "T15"
+   ]
+  }
+ }
+}

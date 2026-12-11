@@ -20,6 +20,7 @@ data = {"hallazgos": rd("hallazgos.json"), "estadisticas": rd("estadisticas.json
         "constitucion": rd("constitucion.json"), "manifest": rd("MANIFEST.json"),
         "teoremas": len(re.findall(r"^#print axioms", audit, re.M)),
         "modelos": [{"titulo": t, "texto": x, "archivo": a} for t, x, a in MODELOS]}
+data["referencias"] = rd("referencias.json")  # grafo de remisiones (tools/referencias.py)
 # Páginas del sitio: (slug, etiqueta en la barra). Cada una vive en
 # site/pages/<slug>.html y sale a site/dist/<slug>.html. Las que todavía no
 # tienen archivo se omiten (ni se generan ni aparecen en la barra).
