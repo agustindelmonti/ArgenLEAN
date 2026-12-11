@@ -102,6 +102,7 @@ mark.m-busca{background:var(--sol);color:#13294B}
  .lctl button{max-width:none;justify-content:center}
 }
 .notas-m{display:none}
+#view{overflow-anchor:none}
 .portadilla{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:center;padding:8px 0 28px;margin-bottom:8px;border-bottom:1px solid var(--linea)}
 .portadilla h2{margin:0 0 .3em;font-size:1.5rem}.portadilla p{margin:0 0 16px;color:var(--tinta-2)}
 .tapa-libro{position:relative;width:200px;aspect-ratio:.72;border:0;padding:0;background:var(--hoja);border-radius:4px 10px 10px 4px;cursor:pointer;perspective:900px;box-shadow:0 1px 0 var(--linea-2),3px 3px 0 -1px var(--hoja),3px 3px 0 0 var(--linea-2),0 22px 30px -16px rgb(19 41 75/.55)}
@@ -322,7 +323,7 @@ function vistaArticulo(id,q,dir){const d=byId[id];if(!d)return vistaLista('');
  const eg=$('engrafo');eg.hidden=!(D.paginas||[]).includes('grafo');eg.href='grafo.html#art-'+encodeURIComponent(d.id);
  const vb=$('volver');vb.hidden=!q;vb.href='#q='+encodeURIComponent(q||'');
  document.title=d.title+' · Constitución Nacional · ArgenLEAN';
- side(d.id);const on=$('side').querySelector('a.on');on&&on.scrollIntoView({block:'nearest'});
+ side(d.id);const sd=$('side'),on=sd.querySelector('a.on');if(on&&!angosto.matches){const r=on.getBoundingClientRect(),rs=sd.getBoundingClientRect();if(r.top<rs.top||r.bottom>rs.bottom)sd.scrollTop+=r.top-rs.top-sd.clientHeight/2}
  const first=$('view').querySelector('.spread .m-busca');first&&first.scrollIntoView({block:'center'})}
 
 // ---------- ruteo por hash ----------
@@ -332,8 +333,9 @@ function ruta(){const h=decodeURIComponent(location.hash.slice(1));
  let m=h.match(/^art-([^?]+)(?:\?q=(.*))?$/);
  if(m){const antes=cur&&byId[cur]?byId[cur].i:null;cur=m[1];const ahora=byId[cur]?byId[cur].i:null;$('q').value=m[2]||'';
  const dir=antes==null||ahora==null||antes===ahora?0:Math.sign(ahora-antes);
+ const L0=$('view').querySelector('.libro'),arriba=dir&&L0&&L0.getBoundingClientRect().top<0;
  vistaArticulo(cur,m[2]||'',dir);if(!m[2]&&!dir)window.scrollTo({top:0});
- else if(dir){const L=$('view').querySelector('.libro');if(L&&L.getBoundingClientRect().top<0)L.scrollIntoView({behavior:reduce.matches?'auto':'smooth'})}return}
+ if(arriba)$('view').querySelector('.libro').scrollIntoView({behavior:'auto'});return}
  cur=null;m=h.match(/^q=(.*)$/);if(m){$('q').value=m[1]}
  m=h.match(/^f=(.*)$/);if(m){$('fv').value=m[1]}
  document.title='La Constitución, artículo por artículo · ArgenLEAN';vistaLista($('q').value)}
