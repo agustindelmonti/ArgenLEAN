@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simuladores · ArgenLEAN</title>
+<meta name="description" content="Mové bancas y votos y mirá si alcanza: reforma constitucional, veto, formación de leyes, DNU, reelección, quórum, Senado y balotaje, con la misma regla que verifica Lean.">
+<style>__CSS__</style>
+<style>
+.sim-intro{max-width:72ch}
+.sim{background:var(--card,#fff);border:1px solid var(--line,#e4e1da);border-radius:12px;padding:20px 22px;margin:28px 0;scroll-margin-top:64px}
+.sim h2{margin:0 0 .2em;border:0;padding:0;font-size:1.35rem}
+.sim .cita{font-size:.85rem;color:var(--mut,#6b6b70);margin:0 0 12px}
+.sim .cita a{color:inherit}
+.sim .lede{margin:.2em 0 1em}
+.ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px 22px;margin:14px 0}
+.ctrl label{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;color:var(--mut,#6b6b70)}
+.ctrl input[type=number]{width:6.5em;font:inherit;font-variant-numeric:tabular-nums;padding:2px 6px;border:1px solid var(--line,#e4e1da);border-radius:6px;background:var(--bg,#fbfaf7);color:var(--fg,#1d1d1f);text-align:right}
+.ctrl input[type=range]{width:100%;accent-color:var(--acc,#2b6cb0)}
+.seg{display:inline-flex;border:1px solid var(--line,#e4e1da);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg button{font:inherit;font-size:.88rem;border:0;background:transparent;color:var(--fg,#1d1d1f);padding:6px 12px;cursor:pointer;border-right:1px solid var(--line,#e4e1da)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--acc,#2b6cb0);color:#fff}
+.verdict{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;margin:14px 0 8px;font-weight:600;border:1px solid}
+.verdict .ico{font-size:1.4rem;line-height:1}
+.verdict.ok{color:var(--lean,#1f7a4d);border-color:var(--lean,#1f7a4d);background:color-mix(in srgb,var(--lean,#1f7a4d) 8%,transparent)}
+.verdict.no{color:var(--dead,#b03a2e);border-color:var(--dead,#b03a2e);background:color-mix(in srgb,var(--dead,#b03a2e) 8%,transparent)}
+.verdict.mid{color:var(--read,#9a6b00);border-color:var(--read,#9a6b00);background:color-mix(in srgb,var(--read,#9a6b00) 8%,transparent)}
+.verdict span.sub{display:block;font-weight:400;color:var(--fg,#1d1d1f);font-size:.92rem}
+.why{font-size:.93rem;margin:6px 0}
+.why li{margin:2px 0}
+.chamber{margin:10px 0 4px}
+.chamber .lbl{font-size:.85rem;color:var(--mut,#6b6b70);display:flex;justify-content:space-between}
+.cbar{position:relative;height:26px;border-radius:6px;overflow:visible;border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);margin:4px 0 18px}
+.cbar .fill{position:absolute;top:0;bottom:0;border-radius:5px 0 0 5px}
+.cbar .f-si{background:var(--lean,#1f7a4d)}
+.cbar .f-no{background:var(--dead,#b03a2e);opacity:.75}
+.cbar .mk{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--fg,#1d1d1f)}
+.cbar .mk i{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-style:normal;font-size:.7rem;color:var(--mut,#6b6b70);white-space:nowrap;margin-top:1px}
+.thm{margin-top:12px;font-size:.88rem;border-top:1px dashed var(--line,#e4e1da);padding-top:10px}
+.thm b{color:var(--lean,#1f7a4d)}
+.thm .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font:inherit;font-size:.82rem;border:1px solid var(--line,#e4e1da);background:var(--bg,#fbfaf7);color:var(--fg,#1d1d1f);border-radius:999px;padding:3px 10px;cursor:pointer}
+.chip:hover{border-color:var(--acc,#2b6cb0)}
+.thm a.lean{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem}
+.cells{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}
+.cell{width:58px;height:58px;border-radius:8px;border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);color:var(--mut,#6b6b70);font:inherit;font-size:.72rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+.cell b{font-size:1rem}
+.cell.on{background:var(--acc,#2b6cb0);color:#fff;border-color:var(--acc,#2b6cb0)}
+.cell.bad{outline:3px solid var(--dead,#b03a2e);outline-offset:1px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.kv div{background:var(--soft,#f1eee7);border-radius:8px;padding:10px 12px}
+.kv b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1.15}
+.kv span{font-size:.82rem;color:var(--mut,#6b6b70)}
+table.maj td.r{white-space:nowrap;font-weight:600}
+table.maj td.r.ok{color:var(--lean,#1f7a4d)}table.maj td.r.no{color:var(--dead,#b03a2e)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.toc a{font-size:.88rem;text-decoration:none;border:1px solid var(--line,#e4e1da);border-radius:999px;padding:4px 12px;color:var(--fg,#1d1d1f);background:var(--card,#fff)}
+.toc a:hover{border-color:var(--acc,#2b6cb0)}
+.flow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0;font-size:.88rem}
+.flow .st{border:1px solid var(--line,#e4e1da);border-radius:8px;padding:6px 10px;background:var(--soft,#f1eee7)}
+.flow .st.win{border-color:var(--lean,#1f7a4d);color:var(--lean,#1f7a4d);font-weight:600}
+.flow .ar{color:var(--mut,#6b6b70)}
+.note{font-size:.85rem;color:var(--mut,#6b6b70)}
+</style>
+</head>
+<body>
+__NAV__
+<main>
+<p class="mut" style="margin-top:0">Simuladores · la misma regla que verifica el kernel de Lean</p>
+<h1>¿Alcanza?</h1>
+<p class="sim-intro">Mové bancas y votos y mirá qué pasa. Cada simulador aplica exactamente la regla del modelo en Lean que está linkeado abajo (los mismos números enteros, las mismas comparaciones), y los botones «Probado» cargan los casos que el kernel verificó. Son modelos de la <b>letra</b> de la Constitución: no incluyen reglamentos de las Cámaras ni jurisprudencia.</p>
+<nav class="toc" aria-label="Simuladores">
+<a href="#mayorias">Reforma (art. 30)</a><a href="#veto">Veto (art. 83)</a><a href="#leyes">Formación de leyes (art. 81)</a><a href="#dnu">DNU</a><a href="#reeleccion">Reelección (art. 90)</a><a href="#quorum">Quórum y mayorías</a><a href="#senado">Senado (art. 54)</a><a href="#diputados">Diputados (art. 45)</a><a href="#balotaje">Balotaje (arts. 97-98)</a>
+</nav>
+
+<section class="sim" id="mayorias">
+<h2>Reforma constitucional: ¿cuántos votos son «dos terceras partes»?</h2>
+<p class="cita"><a href="constitucion.html#art-30">Art. 30</a>: «La necesidad de reforma debe ser declarada por el Congreso con el voto de dos terceras partes, al menos, de sus miembros».</p>
+<p class="lede">El texto no dice si son dos tercios de los <i>presentes</i>, de la <i>totalidad</i> de cada Cámara o del Congreso reunido como un solo cuerpo. Elegí una lectura y cargá los votos.</p>
+<div class="seg" data-seg="m30">
+<button data-v="totalidad">Totalidad de cada Cámara</button><button data-v="presentes">Presentes (con quórum)</button><button data-v="congresoUnido">Congreso reunido (329)</button>
+</div>
+<div class="ctrls" data-ctrls="m30"></div>
+<div id="m30-out"></div>
+<div class="thm" data-thm="m30"></div>
+</section>
+
+<section class="sim" id="veto">
+<h2>Veto: ¿puede el Congreso insistir?</h2>
+<p class="cita"><a href="constitucion.html#art-83">Art. 83</a>: el proyecto vetado vuelve a la Cámara de origen; si ambas Cámaras lo confirman «por mayoría de dos tercios de votos», es ley. <a href="constitucion.html#art-64">Art. 64</a>: ninguna Cámara sesiona sin la mayoría absoluta de sus miembros.</p>
+<p class="lede">Dos tercios de <i>votos</i>, no de miembros: el resultado depende de cuántos se sientan.</p>
+<div class="ctrls" data-ctrls="veto"></div>
+<div id="veto-out"></div>
+<div class="thm" data-thm="veto"></div>
+</section>
+
+<section class="sim" id="leyes">
+<h2>Formación de leyes: ¿qué texto gana?</h2>
+<p class="cita"><a href="constitucion.html#art-81">Art. 81</a>: si la Cámara revisora corrige el proyecto, indica si lo hizo por mayoría absoluta o por dos tercios de los presentes. La de origen puede aceptar los cambios o insistir en su texto con la misma mayoría. No puede introducir nuevos cambios.</p>
+<div class="ctrls">
+<div class="ctrl"><label>Cámara de origen</label><div class="seg" data-seg="ley-origen"><button data-v="dip">Diputados</button><button data-v="sen">Senado</button></div></div>
+<div class="ctrl"><label>La revisora…</label><div class="seg" data-seg="ley-rev"><button data-v="sin">aprueba sin cambios</button><button data-v="absoluta">corrige por mayoría absoluta</button><button data-v="dosTercios">corrige por dos tercios</button></div></div>
+</div>
+<div class="ctrls" data-ctrls="ley"></div>
+<div id="ley-out"></div>
+<div class="thm" data-thm="ley"></div>
+</section>
+
+<section class="sim" id="dnu">
+<h2>DNU: ¿cuántos legisladores sostienen un decreto?</h2>
+<p class="cita"><a href="constitucion.html#art-99">Art. 99 inc. 3</a> remite a una ley especial; la <b>Ley 26.122</b> (art. 24) exige que lo rechacen <i>ambas</i> Cámaras. El silencio no lo deroga, aunque el <a href="constitucion.html#art-82">art. 82</a> excluye «en todos los casos, la sanción tácita o ficta».</p>
+<p class="lede">Elegí la regla de rechazo y el tamaño del bloque que defiende el decreto. El bloque puede votar en contra del rechazo o retirarse para negar quórum; en ambos casos el resto necesita la mayoría absoluta de la Cámara.</p>
+<div class="seg" data-seg="dnu-regla"><button data-v="ambas">Ley 26.122: rechazo de ambas Cámaras</button><button data-v="una">Reforma: basta el rechazo de una</button></div>
+<div class="ctrls" data-ctrls="dnu"></div>
+<div id="dnu-out"></div>
+<div class="thm" data-thm="dnu"></div>
+</section>
+
+<section class="sim" id="reeleccion">
+<h2>Reelección: armá una carrera presidencial</h2>
+<p class="cita"><a href="constitucion.html#art-90">Art. 90</a>: presidente y vice «podrán ser reelegidos o sucederse recíprocamente por un solo período consecutivo», y después necesitan «el intervalo de un período».</p>
+<p class="lede">Tocá cada período de cuatro años para marcar si la persona ejerce la presidencia o la vicepresidencia. La regla prohíbe tres períodos seguidos, y nada más: no hay tope total.</p>
+<div class="cells" id="re-cells"></div>
+<div class="chips" style="display:flex;gap:6px;flex-wrap:wrap"><button class="chip" data-re="patron">Dos y descanso (óptimo)</button><button class="chip" data-re="todo">Todos los períodos</button><button class="chip" data-re="nada">Limpiar</button></div>
+<div id="re-out"></div>
+<div class="thm" data-thm="re"></div>
+</section>
+
+<section class="sim" id="quorum">
+<h2>Quórum y mayorías: ¿qué se puede votar con estos números?</h2>
+<p class="cita"><a href="constitucion.html#art-64">Art. 64</a>: quórum con la mayoría absoluta de los miembros. Además del quórum, la Constitución pide cuatro mayorías distintas según el tema.</p>
+<div class="seg" data-seg="q-cam"><button data-v="dip">Diputados (257)</button><button data-v="sen">Senado (72)</button></div>
+<div class="ctrls" data-ctrls="q"></div>
+<div id="q-out"></div>
+<div class="thm" data-thm="q"></div>
+</section>
+
+<section class="sim" id="senado">
+<h2>Senado: un tercio de los votos, dos tercios de las bancas</h2>
+<p class="cita"><a href="constitucion.html#art-54">Art. 54</a>: tres senadores por provincia y por la Ciudad de Buenos Aires, «correspondiendo dos bancas al partido político que obtenga el mayor número de votos, y la restante al partido político que le siga en número de votos».</p>
+<p class="lede">Cargá los votos de tres partidos en un distrito, y cuántos de los 24 distritos gana y en cuántos sale segundo el partido A.</p>
+<div class="ctrls" data-ctrls="sen"></div>
+<div id="sen-out"></div>
+<div class="thm" data-thm="sen"></div>
+</section>
+
+<section class="sim" id="diputados">
+<h2>Diputados: ¿cuántos pide la letra?</h2>
+<p class="cita"><a href="constitucion.html#art-45">Art. 45</a>: «uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos». El Congreso puede aumentar la base después de cada censo, pero no disminuirla.</p>
+<div class="ctrls" data-ctrls="dip"></div>
+<div id="dip-out"></div>
+<div class="thm" data-thm="dip"></div>
+</section>
+
+<section class="sim" id="balotaje">
+<h2>Balotaje: ¿hay segunda vuelta?</h2>
+<p class="cita"><a href="constitucion.html#art-97">Art. 97</a>: gana quien obtiene más del 45 % de los votos afirmativos válidamente emitidos. <a href="constitucion.html#art-98">Art. 98</a>: o el 40 % por lo menos con una diferencia mayor de diez puntos. Los votos en blanco no cuentan.</p>
+<div class="ctrls" data-ctrls="bal"></div>
+<div id="bal-out"></div>
+<div class="thm" data-thm="bal"></div>
+</section>
+
+<p class="note">Los porcentajes y las reglas se calculan con enteros, igual que en Lean (por ejemplo, dos tercios de <i>n</i> es ⌈2n/3⌉ y mayoría absoluta es ⌊n/2⌋ + 1). Si algo de lo que ves acá contradice un teorema, es un error del simulador: <a href="https://github.com/agustindelmonti/argenlean/issues">avisanos</a>.</p>
+</main>
+
+<script id="data" type="application/json">__DATA__</script>
+<script id="reglas">
+/* Reglas: traducción literal de ArgenLEAN/Model/*.lean. Sin estado ni DOM.
+   tools/test_simuladores.mjs verifica que reproducen cada teorema. */
+const R = (() => {
+  const fl = Math.floor;
+  // Model/Mayorias.lean
+  const diputados = 257, senadores = 72, congreso = diputados + senadores;
+  const atLeast = (n, p, q) => fl((n * p + q - 1) / q);
+  const absoluta = n => fl(n / 2) + 1;
+  const quorum = (n, presentes) => presentes >= absoluta(n);
+  // Art. 30, inductive Lectura
+  const art30 = (lectura, dp, dv, sp, sv) => {
+    switch (lectura) {
+      case "totalidad": return dv >= atLeast(diputados, 2, 3) && sv >= atLeast(senadores, 2, 3);
+      case "presentes": return quorum(diputados, dp) && quorum(senadores, sp) &&
+        dv >= atLeast(dp, 2, 3) && sv >= atLeast(sp, 2, 3);
+      case "congresoUnido": return dv + sv >= atLeast(congreso, 2, 3);
+    }
+  };
+  const minDip = l => ({ totalidad: atLeast(diputados, 2, 3), presentes: atLeast(absoluta(diputados), 2, 3), congresoUnido: 0 })[l];
+  // Model/Veto.lean
+  const insistencia = p => atLeast(p, 2, 3);
+  const vetoCamara = (n, p, v) => quorum(n, p) && v >= insistencia(p);
+  const veto = (dp, dv, sp, sv) => vetoCamara(diputados, dp, dv) && vetoCamara(senadores, sp, sv);
+  // Model/Leyes.lean
+  const alcanza = (m, v, p) => m === "absoluta" ? 2 * v > p : 3 * v >= 2 * p;
+  const resultado = (m, v, p) => alcanza(m, v, p) ? "origen" : "revisora";
+  const intervenciones = cambia => cambia ? 3 : 2;
+  // Model/DNU.lean
+  const puedeRechazar = (n, b) => Math.max(0, n - b) >= absoluta(n);  // resta de Nat
+  const subsiste = (regla, bDip, bSen) => regla === "ambas"
+    ? !(puedeRechazar(diputados, bDip) && puedeRechazar(senadores, bSen))
+    : !(puedeRechazar(diputados, bDip) || puedeRechazar(senadores, bSen));
+  // Model/Reeleccion.lean
+  const legal = c => { for (let i = 0; i + 2 < c.length; i++) if (c[i] && c[i + 1] && c[i + 2]) return false; return true; };
+  const primeraIlegal = c => { for (let i = 0; i + 2 < c.length; i++) if (c[i] && c[i + 1] && c[i + 2]) return i; return -1; };
+  const periodos = c => c.filter(Boolean).length;
+  const patron = n => { const r = []; for (let k = n - 1; k >= 0; k--) r.push(k % 3 !== 2); return r; };
+  const maximo = n => { let m = 0; for (let x = 0; x < 1 << n; x++) { const c = []; for (let i = 0; i < n; i++) c.push(!!(x >> i & 1)); if (legal(c)) m = Math.max(m, periodos(c)); } return m; };
+  // Model/Senado.lean
+  const distritos = 24;
+  const bancas = (p, s) => 2 * p + s;
+  const reparto3 = (a, b, c) =>
+    (a >= b && a >= c) ? [2, b >= c ? 1 : 0, b >= c ? 0 : 1]
+    : (b >= c) ? [a >= c ? 1 : 0, 2, a >= c ? 0 : 1]
+    : [a >= b ? 1 : 0, a >= b ? 0 : 1, 2];
+  // Model/Diputados.lean (con base paramétrica; Lean fija base = 33000, fracción = 16500)
+  const segunLetra = (h, base = 33000, fraccion = 16500) => fl(h / base) + (h % base >= fraccion ? 1 : 0);
+  const poblacion2022 = 46044703;
+  // Model/Ballotage.lean
+  const ganaArt97 = (a, v) => 100 * a > 45 * v;
+  const ganaArt98 = (a, b, v) => 100 * a >= 40 * v && 100 * Math.max(0, a - b) > 10 * v;
+  const primeraVuelta = (a, b, v) => ganaArt97(a, v) || ganaArt98(a, b, v);
+  const historial = [[1995, 4994, 2930, false], [1999, 4837, 3827, false], [2003, 2445, 2225, true], [2007, 4529, 2304, false],
+    [2011, 5411, 1681, false], [2015, 3708, 3415, true], [2019, 4824, 4028, false], [2023, 3678, 2999, true]];
+  return { diputados, senadores, congreso, atLeast, absoluta, quorum, art30, minDip, insistencia, vetoCamara, veto,
+    alcanza, resultado, intervenciones, puedeRechazar, subsiste, legal, primeraIlegal, periodos, patron, maximo,
+    distritos, bancas, reparto3, segunLetra, poblacion2022, ganaArt97, ganaArt98, primeraVuelta, historial };
+})();
+</script>
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+let D = {};
+try { D = JSON.parse($("data").textContent); } catch (e) {}
+const LOC = (D.lean && D.lean.loc) || D.lean_loc || {};
+const REPO = "https://github.com/agustindelmonti/argenlean/blob/main/";
+const fmt = n => n.toLocaleString("es-AR");
+const pct = (a, b) => b ? (100 * a / b).toLocaleString("es-AR", { maximumFractionDigits: 1 }) + " %" : "–";
+const S = {};  // estado
+
+/* ---------- controles ---------- */
+function ctrl(group, key, label, min, max, val, step = 1) {
+  S[key] = val;
+  const box = document.querySelector(`[data-ctrls="${group}"]`);
+  const d = document.createElement("div"); d.className = "ctrl";
+  d.innerHTML = `<label for="${key}-n"><span>${label}</span><input type="number" id="${key}-n" min="${min}" max="${max}" step="${step}" value="${val}"></label>
+    <input type="range" id="${key}-r" min="${min}" max="${max}" step="${step}" value="${val}" aria-label="${label}">`;
+  box.appendChild(d);
+  const n = d.querySelector("input[type=number]"), r = d.querySelector("input[type=range]");
+  const set = v => { v = Math.min(+r.max, Math.max(+r.min, Number(v) || 0)); S[key] = v; n.value = v; r.value = v; render(); };
+  n.addEventListener("input", () => set(n.value)); r.addEventListener("input", () => set(r.value));
+  CT[key] = { set: v => { r.max = max; n.max = max; v = Math.min(max, Math.max(min, v)); S[key] = v; n.value = v; r.value = v; }, setMax: m => { r.max = m; n.max = m; if (S[key] > m) CT[key].set(m); } };
+}
+const CT = {};
+function seg(name, val) {
+  S[name] = val;
+  const el = document.querySelector(`[data-seg="${name}"]`);
+  const sync = () => el.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === S[name]));
+  el.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; S[name] = b.dataset.v; sync(); render(); });
+  sync(); SG[name] = sync;
+}
+const SG = {};
+function load(vals) { for (const [k, v] of Object.entries(vals)) { if (k in SG) { S[k] = v; SG[k](); } else if (CT[k]) CT[k].set(v); else S[k] = Array.isArray(v) ? v.slice() : v; } render(); }
+
+/* ---------- piezas visuales ---------- */
+const verdict = (cls, title, sub) => `<div class="verdict ${cls}" role="status"><span class="ico">${cls === "ok" ? "✓" : cls === "no" ? "✗" : "≈"}</span><div>${title}${sub ? `<span class="sub">${sub}</span>` : ""}</div></div>`;
+function bar(name, n, si, no, marks) {
+  const w = x => (100 * Math.min(x, n) / n) + "%";
+  return `<div class="chamber"><div class="lbl"><span>${name}</span><span>${fmt(si)} sí · ${fmt(no)} no · ${fmt(n - si - no)} ausentes</span></div>
+  <div class="cbar"><div class="fill f-si" style="left:0;width:${w(si)}"></div><div class="fill f-no" style="left:${w(si)};width:${w(no)};border-radius:0"></div>
+  ${marks.map(([x, t]) => `<div class="mk" style="left:calc(${w(x)} - 1px)" title="${t}"><i>${t}</i></div>`).join("")}</div></div>`;
+}
+const li = (ok, txt) => `<li>${ok ? "✓" : "✗"} ${txt}</li>`;
+function thm(group, intro, refs, presets) {
+  const el = document.querySelector(`[data-thm="${group}"]`);
+  const link = r => { const loc = LOC[r]; const short = r.replace(/^Argen\./, "");
+    const file = loc || `ArgenLEAN/Model/${short.split(".")[0]}.lean`;
+    return `<a class="lean" href="${REPO}${file.replace("#", "#")}" target="_blank" rel="noopener">${short}</a>`; };
+  el.innerHTML = `<div>${intro} ${refs.map(link).join(", ")}</div>` +
+    (presets.length ? `<div class="chips">${presets.map((p, i) => `<button class="chip" data-i="${i}" title="Cargar este caso">${p[0]}</button>`).join("")}</div>` : "");
+  el.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => load(presets[+b.dataset.i][1])));
+}
+
+/* ---------- 1. Art. 30 ---------- */
+seg("m30", "totalidad");
+ctrl("m30", "m30dp", "Diputados presentes", 0, 257, 257);
+ctrl("m30", "m30dv", "Diputados a favor", 0, 257, 172);
+ctrl("m30", "m30sp", "Senadores presentes", 0, 72, 72);
+ctrl("m30", "m30sv", "Senadores a favor", 0, 72, 48);
+thm("m30", "<b>Probado en Lean:</b>", ["Argen.Mayorias.presentes_mitad", "Argen.Mayorias.diputados_solos_alcanzan", "Argen.Mayorias.dos_tercios_congreso"], [
+  ["Presentes: alcanzan 86 diputados", { m30: "presentes", m30dp: 129, m30dv: 86, m30sp: 37, m30sv: 25 }],
+  ["Totalidad: hacen falta 172 y 48", { m30: "totalidad", m30dp: 257, m30dv: 172, m30sp: 72, m30sv: 48 }],
+  ["Congreso reunido: diputados solos, 220", { m30: "congresoUnido", m30dp: 257, m30dv: 220, m30sp: 0, m30sv: 0 }],
+  ["Mismos votos, tres respuestas", { m30dp: 200, m30dv: 150, m30sp: 60, m30sv: 45 }],
+]);
+function rM30() {
+  CT.m30dv.setMax(S.m30dp); CT.m30sv.setMax(S.m30sp);
+  const { m30: l, m30dp: dp, m30dv: dv, m30sp: sp, m30sv: sv } = S;
+  const ok = R.art30(l, dp, dv, sp, sv);
+  const all = ["totalidad", "presentes", "congresoUnido"].map(x => [x, R.art30(x, dp, dv, sp, sv)]);
+  const name = { totalidad: "totalidad", presentes: "presentes", congresoUnido: "Congreso reunido" };
+  let why = "", mD, mS;
+  if (l === "totalidad") { mD = [[172, "172 = 2/3 de 257"]]; mS = [[48, "48 = 2/3 de 72"]];
+    why = li(dv >= 172, `Diputados: ${dv} de 172 necesarios (2/3 de los 257 miembros)`) + li(sv >= 48, `Senado: ${sv} de 48 necesarios (2/3 de los 72 miembros)`); }
+  else if (l === "presentes") { const nd = R.atLeast(dp, 2, 3), ns = R.atLeast(sp, 2, 3); mD = [[129, "quórum 129"], [nd, `2/3: ${nd}`]]; mS = [[37, "quórum 37"], [ns, `2/3: ${ns}`]];
+    why = li(R.quorum(257, dp), `Quórum en Diputados: ${dp} presentes de 129`) + li(dv >= nd, `Diputados: ${dv} a favor de ${nd} (2/3 de ${dp} presentes)`) +
+      li(R.quorum(72, sp), `Quórum en el Senado: ${sp} presentes de 37`) + li(sv >= ns, `Senado: ${sv} a favor de ${ns} (2/3 de ${sp} presentes)`); }
+  else { mD = [[220, "220 de 329"]]; mS = [];
+    why = li(dv + sv >= 220, `Congreso reunido: ${dv} + ${sv} = ${dv + sv} de 220 (2/3 de 329). Los diputados solos pueden alcanzarlo.`); }
+  $("m30-out").innerHTML = verdict(ok ? "ok" : "no", ok ? "Se declara la necesidad de reforma" : "No alcanza para declarar la reforma",
+      `Con estos mismos votos: ${all.map(([x, v]) => `${name[x]} ${v ? "✓" : "✗"}`).join(" · ")}`) +
+    bar("Diputados (257)", 257, dv, dp - dv, mD) + bar("Senado (72)", 72, sv, sp - sv, mS) + `<ul class="why">${why}</ul>`;
+}
+
+/* ---------- 2. Veto ---------- */
+ctrl("veto", "vdp", "Diputados presentes", 0, 257, 129);
+ctrl("veto", "vdv", "Diputados que insisten", 0, 257, 86);
+ctrl("veto", "vsp", "Senadores presentes", 0, 72, 37);
+ctrl("veto", "vsv", "Senadores que insisten", 0, 72, 25);
+thm("veto", "<b>Probado en Lean:</b>", ["Argen.Veto.quorum_justo_dip", "Argen.Veto.quorum_justo_sen", "Argen.Veto.bloqueo", "Argen.Veto.mismo_numero"], [
+  ["Quórum justo: 86 y 25 insisten", { vdp: 129, vdv: 86, vsp: 37, vsv: 25 }],
+  ["Cámaras completas: 86 y 25 bloquean", { vdp: 257, vdv: 171, vsp: 72, vsv: 47 }],
+  ["Cámaras completas: hacen falta 172 y 48", { vdp: 257, vdv: 172, vsp: 72, vsv: 48 }],
+  ["86 a favor, 43 en contra", { vdp: 129, vdv: 86, vsp: 72, vsv: 48 }],
+]);
+function rVeto() {
+  CT.vdv.setMax(S.vdp); CT.vsv.setMax(S.vsp);
+  const { vdp: dp, vdv: dv, vsp: sp, vsv: sv } = S, nd = R.insistencia(dp), ns = R.insistencia(sp);
+  const ok = R.veto(dp, dv, sp, sv);
+  const bloqD = dp - nd + 1, bloqS = sp - ns + 1;
+  $("veto-out").innerHTML = verdict(ok ? "ok" : "no", ok ? "El Congreso supera el veto: es ley" : "El veto se sostiene",
+      `Con ${dp} diputados presentes, ${dp >= 129 ? `${bloqD} votos en contra alcanzan para bloquear` : "no hay sesión"}; en el Senado, ${sp >= 37 ? `${bloqS}` : "no hay sesión"}.`) +
+    bar("Diputados (257)", 257, dv, dp - dv, [[129, "quórum 129"], [nd, `2/3: ${nd}`]]) +
+    bar("Senado (72)", 72, sv, sp - sv, [[37, "quórum 37"], [ns, `2/3: ${ns}`]]) +
+    `<ul class="why">${li(R.quorum(257, dp), `Quórum en Diputados (${dp} de 129)`)}${li(dv >= nd, `Diputados: ${dv} de ${nd} (2/3 de ${dp} votos)`)}${li(R.quorum(72, sp), `Quórum en el Senado (${sp} de 37)`)}${li(sv >= ns, `Senado: ${sv} de ${ns} (2/3 de ${sp} votos)`)}</ul>`;
+}
+
+/* ---------- 3. Formación de leyes ---------- */
+seg("ley-origen", "sen"); seg("ley-rev", "dosTercios");
+ctrl("ley", "lp", "Presentes en la Cámara de origen", 0, 257, 72);
+ctrl("ley", "lv", "Votan por insistir en el texto original", 0, 257, 48);
+thm("ley", "<b>Probado en Lean:</b>", ["Argen.Leyes.origen_prevalece", "Argen.Leyes.dos_tercios_siempre_bastan", "Argen.Leyes.a_lo_sumo_tres", "Argen.Leyes.empate_gana_origen", "Argen.Leyes.sin_dos_tercios_gana_revisora"], [
+  ["Senado de origen, 48 de 72: gana origen", { "ley-origen": "sen", "ley-rev": "dosTercios", lp: 72, lv: 48 }],
+  ["47 de 72: gana la revisora", { "ley-origen": "sen", "ley-rev": "dosTercios", lp: 72, lv: 47 }],
+  ["Revisora por mayoría absoluta", { "ley-origen": "dip", "ley-rev": "absoluta", lp: 257, lv: 129 }],
+]);
+function rLey() {
+  const n = S["ley-origen"] === "dip" ? 257 : 72, cam = S["ley-origen"] === "dip" ? "Diputados" : "el Senado", Cam = cam[0].toUpperCase() + cam.slice(1), rev = S["ley-origen"] === "dip" ? "el Senado" : "Diputados";
+  CT.lp.setMax(n); CT.lv.setMax(S.lp);
+  const m = S["ley-rev"], p = S.lp, v = S.lv;
+  const lc = S["ley-rev"] === "sin" ? null : m;
+  const nec = lc === "absoluta" ? Math.floor(p / 2) + 1 : lc ? R.atLeast(p, 2, 3) : 0;
+  let out;
+  if (!lc) out = `<div class="flow"><span class="st">1 · ${Cam} aprueba</span><span class="ar">→</span><span class="st win">2 · ${rev} aprueba sin cambios: pasa al Ejecutivo</span></div>` +
+    verdict("ok", `Sanción en ${R.intervenciones(false)} intervenciones`, "No hay tercera vuelta: la revisora no corrigió nada.");
+  else {
+    const q = R.quorum(n, p), res = R.resultado(m, v, p);
+    const win = q ? res : null;
+    out = `<div class="flow"><span class="st">1 · ${Cam} aprueba</span><span class="ar">→</span><span class="st">2 · ${rev} corrige por ${m === "absoluta" ? "mayoría absoluta" : "dos tercios"}</span><span class="ar">→</span><span class="st ${win ? "win" : ""}">3 · ${Cam} decide: ${win === "origen" ? "impone su texto" : win === "revisora" ? "queda el texto de la revisora" : "sin quórum"}</span></div>` +
+      (q ? verdict(res === "origen" ? "ok" : "mid", res === "origen" ? `Gana la Cámara de origen (${cam})` : `Gana el texto de la revisora (${rev})`,
+        `Para insistir hace falta ${m === "absoluta" ? "más de la mitad" : "dos tercios"} de los ${p} presentes: ${nec} votos. Hubo ${v}. Nunca hay cuarta intervención.`)
+        : verdict("no", "Sin quórum la Cámara no puede votar", `Art. 64: hacen falta ${R.absoluta(n)} presentes.`)) +
+      bar(`Cámara de origen (${n})`, n, v, p - v, [[R.absoluta(n), `quórum ${R.absoluta(n)}`], [nec, `necesario: ${nec}`]]);
+  }
+  $("ley-out").innerHTML = out;
+}
+
+/* ---------- 4. DNU ---------- */
+seg("dnu-regla", "ambas");
+ctrl("dnu", "bDip", "Diputados del bloque que defiende el DNU", 0, 257, 0);
+ctrl("dnu", "bSen", "Senadores del bloque que defiende el DNU", 0, 72, 36);
+thm("dnu", "<b>Probado en Lean:</b>", ["Argen.DNU.treinta_y_seis_senadores", "Argen.DNU.treinta_y_cinco_no", "Argen.DNU.diputados_umbral", "Argen.DNU.una_camara", "Argen.DNU.ley_vs_dnu"], [
+  ["36 senadores bastan", { "dnu-regla": "ambas", bDip: 0, bSen: 36 }],
+  ["35 no alcanzan", { "dnu-regla": "ambas", bDip: 0, bSen: 35 }],
+  ["129 diputados bastan", { "dnu-regla": "ambas", bDip: 129, bSen: 0 }],
+  ["Una Cámara: hacen falta 129 y 36", { "dnu-regla": "una", bDip: 129, bSen: 36 }],
+]);
+function rDnu() {
+  const r = S["dnu-regla"], b1 = S.bDip, b2 = S.bSen, ok = R.subsiste(r, b1, b2);
+  const rd = R.puedeRechazar(257, b1), rs = R.puedeRechazar(72, b2), tot = b1 + b2;
+  $("dnu-out").innerHTML = verdict(ok ? "mid" : "ok", ok ? "El DNU sigue vigente" : "El Congreso puede derogar el DNU",
+      ok ? `Lo sostienen ${fmt(tot)} legisladores: ${pct(tot, 329)} del Congreso. Para sancionar una ley hacen falta 129 diputados y 37 senadores (166).`
+         : `El bloque es demasiado chico: ${r === "ambas" ? "ambas Cámaras" : "alguna Cámara"} puede reunir la mayoría absoluta para rechazarlo.`) +
+    bar("Diputados (257)", 257, b1, 0, [[257 - 129 + 1, "bloque que impide el rechazo: 129"]]) +
+    bar("Senado (72)", 72, b2, 0, [[72 - 37 + 1, "36"]]) +
+    `<ul class="why">${li(!rd, `Diputados ${rd ? "puede" : "no puede"} rechazarlo: quedan ${257 - b1} fuera del bloque, hacen falta 129`)}${li(!rs, `El Senado ${rs ? "puede" : "no puede"} rechazarlo: quedan ${72 - b2} fuera del bloque, hacen falta 37`)}</ul>` +
+    `<p class="note">Con la regla de ${r === "ambas" ? "ambas Cámaras, al decreto le alcanza con bloquear <b>una</b>" : "una sola Cámara, el decreto necesita bloquear <b>las dos</b>"}. La barra verde es el bloque que lo defiende.</p>`;
+}
+
+/* ---------- 5. Reelección ---------- */
+const N = 10; S.re = Array(N).fill(false);
+const cells = $("re-cells");
+for (let i = 0; i < N; i++) { const b = document.createElement("button"); b.className = "cell"; b.type = "button";
+  b.innerHTML = `<b>${i + 1}</b>${1995 + 4 * i}`; b.setAttribute("aria-label", `Período ${i + 1}`);
+  b.addEventListener("click", () => { S.re[i] = !S.re[i]; render(); }); cells.appendChild(b); }
+document.querySelectorAll("[data-re]").forEach(b => b.addEventListener("click", () => {
+  const k = b.dataset.re; S.re = k === "patron" ? R.patron(N) : Array(N).fill(k === "todo"); render(); }));
+thm("re", "<b>Probado en Lean:</b>", ["Argen.Reeleccion.tres_seguidos_prohibido", "Argen.Reeleccion.dos_y_vuelve", "Argen.Reeleccion.diez_periodos_siete", "Argen.Reeleccion.cota_exhaustiva", "Argen.Reeleccion.patron_optimo"], [
+  ["Presidente, vice, presidente", { re: [true, true, true, false, false, false, false, false, false, false] }],
+  ["Dos, descanso, dos", { re: [true, true, false, true, true, false, false, false, false, false] }],
+]);
+function rRe() {
+  const c = S.re, ok = R.legal(c), bad = R.primeraIlegal(c), k = R.periodos(c), mx = N - Math.floor(N / 3);
+  [...cells.children].forEach((el, i) => { el.classList.toggle("on", c[i]); el.classList.toggle("bad", bad >= 0 && i >= bad && i < bad + 3); el.setAttribute("aria-pressed", c[i]); });
+  $("re-out").innerHTML = verdict(ok ? "ok" : "no", ok ? "Carrera permitida por el art. 90" : `Prohibido: tres períodos seguidos (${bad + 1}, ${bad + 2} y ${bad + 3})`,
+      ok ? (k === mx ? `Es el máximo posible: ${k} de ${N} períodos, ${4 * k} años en 40.` : `${k} períodos (${4 * k} años). El máximo legal en ${N} períodos es ${mx}.`)
+         : "Ser vice cuenta igual que ser presidente: «sucederse recíprocamente».") +
+    `<div class="kv"><div><b>${k}</b><span>períodos ejercidos</span></div><div><b>${mx}</b><span>máximo legal en ${N} (n − n/3)</span></div><div><b>${4 * mx}</b><span>años sobre 40 sin violar la regla</span></div></div>`;
+}
+S.re = R.patron(N);
+
+/* ---------- 6. Quórum y mayorías ---------- */
+seg("q-cam", "dip");
+ctrl("q", "qp", "Presentes", 0, 257, 140);
+ctrl("q", "qv", "Votos a favor", 0, 257, 95);
+thm("q", "<b>Probado en Lean:</b>", ["Argen.Mayorias.quorum_dip", "Argen.Mayorias.quorum_sen", "Argen.Mayorias.dos_tercios_dip", "Argen.Mayorias.dos_tercios_sen", "Argen.Tratados.ley_comun", "Argen.Tratados.trinquete"], [
+  ["Ley con quórum justo: 65 diputados", { "q-cam": "dip", qp: 129, qv: 65 }],
+  ["Ley con quórum justo: 19 senadores", { "q-cam": "sen", qp: 37, qv: 19 }],
+  ["Jerarquía constitucional: 172", { "q-cam": "dip", qp: 257, qv: 172 }],
+]);
+function rQ() {
+  const n = S["q-cam"] === "dip" ? 257 : 72; CT.qp.setMax(n); CT.qv.setMax(S.qp);
+  const p = S.qp, v = S.qv, q = R.quorum(n, p);
+  const rows = [
+    ["Mayoría absoluta de los presentes", 2 * v > p, Math.floor(p / 2) + 1, "Leyes comunes; aceptar cambios de la revisora (art. 81)", "81"],
+    ["Dos tercios de los presentes o de los votos", 3 * v >= 2 * p, R.atLeast(p, 2, 3), "Insistir contra un veto (art. 83), acusar en juicio político (art. 53), condenar (art. 59), acuerdo a jueces de la Corte (art. 99 inc. 4), Defensor del Pueblo (art. 86)", "83"],
+    ["Mayoría absoluta de la totalidad", v >= R.absoluta(n), R.absoluta(n), "Ley de DNU (art. 99 inc. 3), Consejo de la Magistratura (art. 114), iniciativa y consulta popular (arts. 39 y 40), coparticipación (art. 75 inc. 2), régimen electoral (art. 77), moción de censura (art. 101)", "99"],
+    ["Dos tercios de la totalidad", v >= R.atLeast(n, 2, 3), R.atLeast(n, 2, 3), "Jerarquía constitucional y denuncia de tratados de derechos humanos (art. 75 inc. 22)", "75"],
+  ];
+  $("q-out").innerHTML = verdict(q ? "ok" : "no", q ? `Hay quórum: ${p} de ${R.absoluta(n)} necesarios` : `Sin quórum: faltan ${R.absoluta(n) - p} para sesionar`, q ? "" : "Sin quórum no se vota nada, sea cual sea la mayoría.") +
+    bar(S["q-cam"] === "dip" ? "Diputados (257)" : "Senado (72)", n, v, p - v, [[R.absoluta(n), `quórum ${R.absoluta(n)}`], [R.atLeast(n, 2, 3), `2/3 total ${R.atLeast(n, 2, 3)}`]]) +
+    `<table class="maj"><thead><tr><th>Mayoría</th><th class="n">Necesarios</th><th>¿Alcanza?</th><th>Dónde la pide la Constitución</th></tr></thead><tbody>${rows.map(([t, ok, nec, uso]) => {
+      const r = q && ok; return `<tr><td>${t}</td><td class="n">${nec}</td><td class="r ${r ? "ok" : "no"}">${r ? "✓ sí" : "✗ no"}</td><td>${uso}</td></tr>`; }).join("")}</tbody></table>`;
+}
+
+/* ---------- 7. Senado ---------- */
+ctrl("sen", "sa", "Partido A, % de votos en el distrito", 0, 100, 34);
+ctrl("sen", "sb", "Partido B, %", 0, 100, 33);
+ctrl("sen", "sc", "Partido C, %", 0, 100, 33);
+ctrl("sen", "sp", "Distritos donde A sale primero", 0, 24, 24);
+ctrl("sen", "ss", "Distritos donde A sale segundo", 0, 24, 0);
+thm("sen", "<b>Probado en Lean:</b>", ["Argen.Senado.barrida_es_dos_tercios", "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas", "Argen.Senado.tercero_sin_bancas", "Argen.Senado.minorias_no_bloquean_sin_ausencias"], [
+  ["34 / 33 / 33 en los 24 distritos", { sa: 34, sb: 33, sc: 33, sp: 24, ss: 0 }],
+  ["Primero en 13, segundo en 11", { sa: 40, sb: 35, sc: 25, sp: 13, ss: 11 }],
+]);
+function rSen() {
+  CT.ss.setMax(24 - S.sp);
+  const [ra, rb, rc] = R.reparto3(S.sa, S.sb, S.sc), b = R.bancas(S.sp, S.ss);
+  const nivel = b >= 48 ? ["ok", "Dos tercios propios: 48 o más"] : b >= 37 ? ["mid", "Mayoría absoluta del Senado, sin dos tercios"] : b >= 25 ? ["mid", "Minoría de bloqueo: puede impedir decisiones de dos tercios"] : ["no", "Menos de 25: no bloquea nada solo"];
+  $("sen-out").innerHTML = `<div class="kv"><div><b>${ra}</b><span>bancas de A en el distrito (${S.sa} %)</span></div><div><b>${rb}</b><span>bancas de B (${S.sb} %)</span></div><div><b>${rc}</b><span>bancas de C (${S.sc} %)</span></div></div>` +
+    verdict(nivel[0], `A suma ${b} de 72 senadores`, `${nivel[1]}. ${b === 48 ? "Exactamente el umbral de veto, juicio político y acuerdo para la Corte." : ""}`) +
+    bar("Senado (72)", 72, b, 0, [[25, "bloqueo 25"], [37, "mayoría 37"], [48, "2/3: 48"]]);
+}
+
+/* ---------- 8. Diputados ---------- */
+ctrl("dip", "dh", "Habitantes (censo 2022: 46.044.703)", 1000000, 60000000, R.poblacion2022, 1);
+ctrl("dip", "db", "Habitantes por diputado (base del art. 45)", 33000, 250000, 33000, 500);
+thm("dip", "<b>Probado en Lean</b> (con base 33 000):", ["Argen.Diputados.letra_total", "Argen.Diputados.fraccion_real", "Argen.Diputados.habitantes_por_banca", "Argen.Diputados.base_implicita"], [
+  ["Censo 2022, base de la letra", { dh: R.poblacion2022, db: 33000 }],
+  ["¿Qué base daría 257?", { dh: R.poblacion2022, db: 179000 }],
+]);
+function rDip() {
+  const h = S.dh, base = S.db, n = R.segunLetra(h, base, Math.floor(base / 2));
+  $("dip-out").innerHTML = `<div class="kv"><div><b>${fmt(n)}</b><span>diputados según la letra</span></div><div><b>257</b><span>bancas reales desde 1983</span></div><div><b>${fmt(Math.floor(h / 257))}</b><span>habitantes por banca hoy</span></div></div>` +
+    verdict(n === 257 ? "ok" : n > 257 ? "no" : "mid", n > 257 ? `La letra pide ${fmt(n - 257)} diputados más que los que hay` : n === 257 ? "Con esta base, la letra da exactamente 257" : `Con esta base sobrarían ${257 - n} bancas`,
+      base === 33000 ? "Las 257 bancas se fijaron en 1983 sobre el censo de 1980 y ninguna ley posterior al censo actualizó la representación." : "El art. 45 permite aumentar la base por ley después de cada censo; nunca se hizo.");
+}
+
+/* ---------- 9. Balotaje ---------- */
+ctrl("bal", "ba", "Primera fórmula (votos)", 0, 10000, 4500);
+ctrl("bal", "bb", "Segunda fórmula (votos)", 0, 10000, 3400);
+ctrl("bal", "bo", "Otras fórmulas (votos)", 0, 10000, 2100);
+ctrl("bal", "bw", "Votos en blanco", 0, 10000, 0);
+thm("bal", "<b>Probado en Lean:</b>", ["Argen.Ballotage.cuarenta_y_cinco_justo", "Argen.Ballotage.cuarenta_diez_justos", "Argen.Ballotage.mas_votos_no_basta", "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos", "Argen.Ballotage.historial_consistente"], [
+  ["45 % justo", { ba: 4500, bb: 4400, bo: 1100, bw: 0 }],
+  ["45,01 %", { ba: 4501, bb: 4400, bo: 1099, bw: 0 }],
+  ["40 % y diez puntos justos", { ba: 4000, bb: 3000, bo: 3000, bw: 0 }],
+  ["Gana con 38 % de los emitidos", { ba: 380, bb: 260, bo: 200, bw: 160 }],
+  ...R.historial.map(([y, a, b]) => [String(y), { ba: a, bb: b, bo: 10000 - a - b, bw: 0 }]),
+]);
+function rBal() {
+  const a = S.ba, b = S.bb, v = a + b + S.bo, em = v + S.bw;
+  const g97 = R.ganaArt97(a, v), g98 = R.ganaArt98(a, b, v), ok = R.primeraVuelta(a, b, v);
+  const warn = b > a ? `<p class="note">La segunda fórmula tiene más votos que la primera: el modelo supone que «primera» es la más votada.</p>` : "";
+  $("bal-out").innerHTML = verdict(ok ? "ok" : "mid", ok ? `Gana en primera vuelta (${g97 ? "art. 97" : "art. 98"})` : "Hay segunda vuelta",
+      `Sobre afirmativos: ${pct(a, v)} contra ${pct(b, v)} (diferencia ${v ? (100 * (a - b) / v).toLocaleString("es-AR", { maximumFractionDigits: 2 }) : 0} puntos). Sobre emitidos con blancos: ${pct(a, em)}.`) +
+    `<ul class="why">${li(g97, `Art. 97: más del 45 % (${pct(a, v)})`)}${li(g98, `Art. 98: 40 % o más (${pct(a, v)}) y más de diez puntos de ventaja`)}</ul>` + warn;
+}
+
+/* ---------- render ---------- */
+function render() { rM30(); rVeto(); rLey(); rDnu(); rRe(); rQ(); rSen(); rDip(); rBal(); }
+render();
+})();
+</script>
+</body>
+</html>
