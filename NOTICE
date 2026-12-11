@@ -1,0 +1,14 @@
+ArgenLEAN
+Copyright 2026 ArgenLEAN Contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Texto constitucional: Constitución de la Nación Argentina (texto oficial,
+Ley 24.430, BO 10-01-1995), dominio público. Fuente: InfoLEG,
+https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm
+ArgenLEAN no es una publicación oficial.
+
+Atribución de arquitectura: el kernel base-256 (ArgenLEAN/Kernel/Text.lean,
+Syntax.lean, partes de Search.lean y Cite.lean) se adapta de chiLEAN
+(https://github.com/maria-rcks/chiLEAN, Apache 2.0), que a su vez sigue
+Leanvidhan (https://github.com/Kuberwastaken/leanvidhan, Apache 2.0).
