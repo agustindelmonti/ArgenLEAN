@@ -52,3 +52,9 @@ for slug, _ in present:
     (dist / f"{slug}.html").write_text(html)
     print(dist / f"{slug}.html", len(html.encode()), "bytes")
 print(len(present), "páginas,", data["teoremas"], "teoremas")
+# Modo estudiante: script y teoremas de Lean, que cualquier página carga con
+# <script src="estudiante.js"> y un contenedor data-lean-for="<id>".
+import shutil
+for f in (SITE / "estudiante.js", ROOT / "data" / "lean.json"):
+    if f.exists():
+        shutil.copy(f, dist / f.name)
