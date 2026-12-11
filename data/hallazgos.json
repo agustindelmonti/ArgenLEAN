@@ -87,7 +87,7 @@
    {
     "id": "T6",
     "estado": "incumplida",
-    "nota": "Régimen de coparticipación antes del fin de 1996. Nunca se sancionó: el plazo venció hace 30 años y la cláusula de congelamiento sigue rigiendo.",
+    "nota": "Régimen de coparticipación antes del fin de 1996. Nunca se sancionó: el plazo venció hace 30 años y la cláusula de congelamiento sigue rigiendo. No se cuenta como texto que ya no rige: el mandato sigue pendiente.",
     "bytes": 823
    },
    {
@@ -157,8 +157,8 @@
     "bytes": 130
    }
   ],
-  "bytes_transitorias": 7127,
-  "por_mil": 106
+  "bytes_transitorias": 6304,
+  "por_mil": 96
  },
  "redundancias": [
   {
@@ -446,7 +446,7 @@
    "id": "123",
    "dice": "Artículo 5° ",
    "deberia": "Artículo 5º ",
-   "nota": "Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA) que usan los 130 encabezados."
+   "nota": "Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA), que es el que usan la remisión del art. 17 («Artículo 4º») y los encabezados de los arts. 1 a 9."
   },
   {
    "id": "T15",
@@ -459,6 +459,12 @@
    "dice": "el 8 de julio de 1995 hasta esa fecha",
    "deberia": "el 8 de julio de 1995; hasta esa fecha",
    "nota": "Falta puntuación entre dos oraciones."
+  },
+  {
+   "id": "75",
+   "dice": "la totalidad da los miembros",
+   "deberia": "la totalidad de los miembros",
+   "nota": "Inc. 24, denuncia de tratados de integración: «da» en lugar de «de». Las otras seis veces el art. 75 dice «de los miembros»."
   },
   {
    "id": "T16",
@@ -606,6 +612,5 @@
    "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara",
    "base": "totalidad"
   }
- ],
- "redacciones_distintas": 18
+ ]
 }

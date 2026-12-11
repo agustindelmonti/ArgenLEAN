@@ -21,6 +21,7 @@ t("dos_tercios_congreso", R.atLeast(R.congreso, 2, 3) === 220);
 t("dos_tercios_dip_spec", range(400).every(v => (2 * 257 <= 3 * v) === (172 <= v)));
 t("dos_tercios_sen_spec", range(400).every(v => (2 * 72 <= 3 * v) === (48 <= v)));
 t("presentes_mitad", R.minDip("presentes") === 86 && R.minDip("totalidad") === 172);
+t("congreso_unido_min", R.minDip("congresoUnido") === 148 && 148 + R.senadores === R.atLeast(R.congreso, 2, 3));
 t("diputados_solos_alcanzan", R.atLeast(R.congreso, 2, 3) <= R.diputados);
 t("art30 totalidad", R.art30("totalidad", 257, 172, 72, 48) && !R.art30("totalidad", 257, 171, 72, 48));
 t("art30 presentes", R.art30("presentes", 129, 86, 37, 25) && !R.art30("presentes", 128, 86, 37, 25));

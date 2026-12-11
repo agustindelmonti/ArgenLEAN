@@ -24,7 +24,10 @@ inductive Regla where
   deriving Repr, DecidableEq
 
 /-- Una Cámara de `n` miembros rechaza el DNU si hay quórum y mayoría absoluta de
-    presentes por el rechazo. `b` es el bloque oficialista, que puede ausentarse. -/
+    presentes por el rechazo. `b` es el bloque oficialista, que puede ausentarse.
+    Supuestos: todos los que no son del bloque votan por el rechazo, y nadie se
+    abstiene. El modelo no tiene tiempo: dice si el DNU puede caer, no por cuánto
+    tiempo sigue. La regla de la Ley 26.122 está escrita a mano. -/
 def puedeRechazar (n b : Nat) : Bool :=
   -- sin el bloque, los demás forman quórum solos y votan; con el bloque presente
   -- necesitan más de la mitad de n. Ambas condiciones coinciden: n - b ≥ n/2 + 1.

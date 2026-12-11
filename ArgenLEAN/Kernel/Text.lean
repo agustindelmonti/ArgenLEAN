@@ -3,9 +3,10 @@
 
 Cada disposición de la Constitución Nacional se guarda como un único natural: sus
 UTF-8 bytes read in base 256, first byte least significant. Lean's kernel
-performs arbitrary-precision arithmetic natively, so splicing an amendment into
-an article or checking a verbatim quotation reduces to division, remainder, and
-equality — regardless of whether the bytes encode ASCII or Spanish UTF-8
+performs arbitrary-precision arithmetic natively, so checking a verbatim
+quotation (or, in the future, splicing an amendment into an article; `splice` is
+kept from chiLEAN but no amendment history is modelled yet) reduces to division,
+remainder, and equality — regardless of whether the bytes encode ASCII or Spanish UTF-8
 characters (`á`, `é`, `í`, `ó`, `ú`, `ñ`, `°`, `º`).
 
 Nothing about this arithmetic is taken on trust: `dec` decodes a number back

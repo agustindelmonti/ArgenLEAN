@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ArgenLEAN · La Constitución Nacional, revisada letra por letra</title>
-<meta name="description" content="La Constitución argentina puesta a prueba: el 10,6 % ya no rige, la letra pide 1395 diputados, 36 senadores sostienen un DNU y hay 5 erratas en el texto oficial. Cada dato, comprobado.">
+<meta name="description" content="La Constitución argentina revisada letra por letra: casi el 10 % ya no rige, la base de 1853 daría 1395 diputados, 36 senadores pueden sostener un DNU y el texto publicado tiene erratas. Cada cita y cada cuenta, comprobadas.">
 <script>/* Los enlaces viejos a datos (index.html#kpi-…) ahora viven en hallazgos.html. */
 if(/^#kpi-/.test(location.hash))location.replace('hallazgos.html'+location.hash)</script>
 <style>__CSS__
@@ -106,7 +106,7 @@ __NAV__
 <header class="portada">
  <div class="portada-txt">
   <h1>La&nbsp;Constitución, revisada <em>letra por letra</em>.</h1>
-  <p class="entrada">ArgenLEAN revisa la Constitución Nacional con una computadora: cada cita se compara con el texto oficial y cada cuenta se demuestra. Así aparecen cosas que en una lectura normal pasan de largo.</p>
+  <p class="entrada">ArgenLEAN revisa la Constitución Nacional con una computadora: cada cita se compara con el texto oficial que publica InfoLEG y cada cuenta se comprueba. Las lecturas son nuestras. Así aparecen cosas que en una lectura normal pasan de largo.</p>
   <div class="acciones">
    <a class="btn" href="constitucion.html">Leer la Constitución</a>
    <a class="btn sec" href="hallazgos.html">Ver qué encontramos</a>
@@ -122,7 +122,7 @@ __NAV__
  <div class="num" id="pct"></div>
  <div>
   <h2 id="t-muerto">del texto ya no rige nada</h2>
-  <p>Una de cada diez letras habla de cosas que ya pasaron o que ya no pueden pasar: los esclavos de 1853, la primera Legislatura, una renta en una moneda que desapareció en 1881 y <span id="nag"></span> de las 17 disposiciones transitorias de 1994. <a href="hallazgos.html#muerto">Ver cuáles</a>.</p>
+  <p>Según nuestra lectura, casi una de cada diez letras habla de cosas que ya pasaron o que ya no pueden pasar: los esclavos de 1853, la primera Legislatura, una renta en una moneda que desapareció en 1881 y <span id="nag"></span> de las 17 disposiciones transitorias de 1994. <a href="hallazgos.html#muerto">Ver cuáles</a>.</p>
  </div>
  <div class="barra" id="deadbar"></div>
 </section>
@@ -164,9 +164,9 @@ const T=H.total_bytes,fb=H.muerto.bytes_fragmentos,tb=H.muerto.bytes_transitoria
 $('deadbar').innerHTML=`<div class="bar" role="img" aria-label="${f1(fb)} % del articulado de 1853 y ${f1(tb)} % de transitorias agotadas"><div style="width:${fb/T*100}%;background:var(--lacre)"></div><div style="width:${tb/T*100}%;background:var(--sol)"></div></div>
 <div class="legend"><span><i style="background:var(--lacre)"></i>Artículos de 1853 que ya no rigen: ${f1(fb)} %</span><span><i style="background:var(--sol)"></i>Transitorias de 1994 agotadas: ${f1(tb)} %</span><span><i style="background:var(--celeste-claro)"></i>El resto, vigente</span></div>`;
 const R=[
- ['1395','diputados',`El artículo 45 pide un diputado cada 33 000 habitantes. Con el censo 2022 da 1395. Hay 257.`,'hallazgos.html#kpi-diputados'],
- ['36','senadores',`Alcanzan para que un decreto de necesidad y urgencia siga vigente aunque todos los diputados voten en contra.`,'hallazgos.html#kpi-dnu'],
- [String(H.redacciones_distintas),'formas de decirlo',`La Constitución pide mayorías especiales ${H.mayorias.length} veces y las escribe de ${H.redacciones_distintas} maneras distintas. En tres casos no aclara si cuentan los presentes o todos.`,'hallazgos.html#kpi-mayorias'],
+ ['1395','diputados',`Con la base del artículo 45 (uno cada 33 000 habitantes) y el censo 2022 serían 1395. La base se aumentó en 1983 y quedó congelada: hay 257.`,'hallazgos.html#kpi-diputados'],
+ ['36','senadores',`Con la regla de la Ley 26.122, alcanzan para que un decreto de necesidad y urgencia siga vigente aunque todos los diputados voten en contra.`,'hallazgos.html#kpi-dnu'],
+ ['3','mayorías ambiguas',`Para reformar la Constitución, remover al jefe de gabinete y crear la Auditoría, la letra pide mayorías de «miembros» sin aclarar si cuentan los presentes o todos.`,'hallazgos.html#kpi-mayorias'],
  [String(H.erratas.length),'erratas',`«Undécimo» donde las demás transitorias dicen «Primera», «Segunda»; un signo de grado en lugar de un ordinal; oraciones sin punto final.`,'hallazgos.html#kpi-erratas'],
 ];
 $('renglones').innerHTML=R.map(([n,u,t,h])=>`<li><div class="n">${n}<small>${u}</small></div><p>${esc(t)}</p><a class="ir" href="${h}">Ver la prueba</a></li>`).join('');

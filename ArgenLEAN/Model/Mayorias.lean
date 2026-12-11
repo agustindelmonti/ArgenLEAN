@@ -1,9 +1,11 @@
 /-!
 # Mayorías y umbrales del Congreso (sin texto: aritmética pura)
 
-Composición: 257 diputados, 72 senadores (art. 54: tres por provincia y por la
-Ciudad de Buenos Aires). Quórum: mayoría absoluta de sus miembros (art. 64).
-Sin compilar todavía: escrito sin toolchain disponible.
+Composición: 257 diputados (fijados por la Ley 22.847 de 1983, no por la
+Constitución) y 72 senadores (art. 54: tres por provincia y por la Ciudad de
+Buenos Aires). Quórum: mayoría absoluta de sus miembros (art. 64).
+
+Estos números están escritos a mano: el modelo todavía no se deriva del texto.
 -/
 
 namespace Argen.Mayorias
@@ -44,9 +46,14 @@ inductive Lectura where
 def minDip : Lectura → Nat
   | .totalidad => atLeast diputados 2 3
   | .presentes => atLeast (absoluta diputados) 2 3
-  | .congresoUnido => 0  -- los senadores pueden faltar si alcanzan los diputados
+  | .congresoUnido => atLeast congreso 2 3 - senadores  -- aun con los 72 senadores a favor
 
 theorem presentes_mitad : minDip .presentes = 86 ∧ minDip .totalidad = 172 := by decide
+
+/-- Bajo la lectura "Congreso unido" hacen falta al menos 148 diputados: con los
+    72 senadores a favor se llega justo a 220. -/
+theorem congreso_unido_min : minDip .congresoUnido = 148 ∧ 148 + senadores = atLeast congreso 2 3 := by
+  decide
 
 /-- Bajo la lectura "Congreso unido", la Cámara de Diputados sola alcanza los 2/3:
     podría declararse la necesidad de reforma sin un solo voto del Senado. -/

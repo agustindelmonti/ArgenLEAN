@@ -52,7 +52,7 @@ nav a.tec.on{border-color:var(--tinta)}
 /* sellos: verificado / interpretación / estados */
 .badge,.sello{display:inline-flex;align-items:center;gap:5px;font:700 .7rem/1.2 var(--ui);font-stretch:108%;letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border:1.5px solid currentColor;border-radius:3px;white-space:nowrap;vertical-align:.1em}
 .badge::before,.sello::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
-.b-lean,.s-verif{color:var(--celeste-osc)}.b-read,.s-interp{color:var(--sol-osc)}.b-dead{color:var(--lacre)}.b-viva{color:var(--celeste-osc)}.b-inc{color:var(--sol-osc)}
+.b-lean,.s-verif{color:var(--celeste-osc)}.b-sup{color:var(--tinta-2);border-style:dashed}.b-read,.s-interp{color:var(--sol-osc)}.b-dead{color:var(--lacre)}.b-viva{color:var(--celeste-osc)}.b-inc{color:var(--sol-osc)}
 
 /* tarjetas planas (fichas) */
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;margin:24px 0;background:var(--linea);border:1px solid var(--linea);border-radius:var(--r-lg);overflow:hidden}

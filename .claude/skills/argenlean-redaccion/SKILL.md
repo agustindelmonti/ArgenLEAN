@@ -45,8 +45,9 @@ Fuera de las páginas técnicas, estas palabras no aparecen:
 | No | Sí |
 |---|---|
 | Lean, Lean 4, kernel | «una computadora lo comprueba», «comprobado» |
-| teorema, prueba formal | «demostración», «está demostrado» |
+| teorema, prueba formal | «demostración», «está demostrado» (solo si la frase publicada es el enunciado del teorema) |
 | verificado por Lean / insignia «Lean» | sello **Comprobado** |
+| resultado de un modelo con datos o supuestos externos | sello **Cuenta con supuestos** |
 | «Leído» | sello **Interpretación** |
 | compilar, build, código, repo | «si algo no cierra, no se publica» |
 | bytes, UTF-8, base 256 | «letra por letra», «caracteres» |
@@ -75,7 +76,13 @@ Revisá cada texto contra esta lista y reescribí lo que aparezca:
 ## 5. Reglas de contenido
 
 - **Citas exactas.** La letra de la Constitución va entre comillas latinas «», en Alegreya, tal cual el texto oficial (con sus erratas). Nunca se parafrasea dentro de comillas.
-- **Comprobado vs. interpretación.** Si una afirmación depende de una lectura jurídica o histórica, lleva el sello Interpretación. No se inventan datos: todo número sale de `data/*.json` o de un teorema.
+- **Tres sellos, sin redondear para arriba.**
+  - **Comprobado**: solo si lo que dice la línea es, tal cual, el enunciado de un teorema (una cita, una ausencia, una aparición exhaustiva, una suma).
+  - **Cuenta con supuestos**: la cuenta está demostrada, pero dentro de un modelo que usa datos que no salen del texto (una ley como la 26.122, un censo, las 257 bancas) o supone cómo vota cada uno.
+  - **Interpretación**: depende de una lectura jurídica o histórica, o de una selección nuestra.
+  Nunca «demostrado» ni «comprobado» para listas curadas (qué es derecho muerto, qué es una repetición o una errata, qué mayorías hay) ni para conteos que se hacen en Python. Si un dato depende de un supuesto, el supuesto va en una línea junto al dato: eso no es explicar el método.
+- **No se inventan datos:** todo número sale de `data/*.json` o de un teorema.
+- **Texto oficial:** decimos «el texto que publica InfoLEG», no «el texto oficial» a secas, cuando hablamos de erratas; no lo cotejamos con el Boletín Oficial.
 - **Artículos.** «Art. 45» en listas y enlaces; «el artículo 45» en prosa. Transitorias: «Transitoria 6». Siempre linkeados a `constitucion.html#art-<id>`.
 - **Números.** Formato es-AR: 46 044 703 con espacio fino o `toLocaleString('es-AR')`, decimales con coma (10,6 %), espacio antes de %.
 - **Botones y enlaces** dicen la acción con verbo y objeto: «Leer la Constitución», «Copiar enlace», «Ver la prueba». Nunca «Click acá» ni «Más».
@@ -88,7 +95,7 @@ Los tokens están en `site/common.css` y se documentan en `DESIGN.md`. Resumen:
 - **Materia:** papel (`--papel`), tinta (`--tinta`), celeste de la bandera (`--celeste`, `--celeste-osc` para texto y enlaces), sol (`--sol`, `--sol-osc` para texto), lacre (`--lacre`) para lo que ya no rige. Nada de hex sueltos en las páginas: siempre variables.
 - **Significados fijos:** celeste oscuro = vigente / comprobado / alcanza; lacre = ya no rige / no alcanza; sol = interpretación / incumplida / resaltado de búsqueda. No reutilizar un color para otra cosa.
 - **Tipografía:** Archivo (Omnibus-Type, Buenos Aires) para interfaz y títulos, con el eje de ancho (`font-stretch` 108–125 %) en los títulos grandes; Alegreya (Huerta Tipográfica) solo para la letra de la Constitución y las citas. Monoespaciada solo para código, en las páginas técnicas.
-- **Componentes:** `.btn` / `.btn.sec`, `.badge.b-lean` (Comprobado) y `.badge.b-read` (Interpretación), `.chip`, `.tiles`, tablas con encabezado subrayado en tinta, el libro (`.libro`, en `constitucion.html`) y la calcomanía del sol (`__SOL__`, dibujada en `tools/sol.py`).
+- **Componentes:** `.btn` / `.btn.sec`, `.badge.b-lean` (Comprobado), `.badge.b-sup` (Cuenta con supuestos) y `.badge.b-read` (Interpretación), `.chip`, `.tiles`, tablas con encabezado subrayado en tinta, el libro (`.libro`, en `constitucion.html`) y la calcomanía del sol (`__SOL__`, dibujada en `tools/sol.py`).
 - **Formas:** radios chicos (`--r` 6px, `--r-lg` 10px), sin píldoras de 999px, sin sombras de color ni gradientes de texto, sin tarjetas dentro de tarjetas, sin barras de color en un solo costado de una caja.
 - **Movimiento:** un momento por página (la calcomanía que se pega, la hoja que gira), con `--salida` como curva, y siempre respetando `prefers-reduced-motion`.
 - **Accesibilidad:** contraste 4,5:1 en texto, foco visible (`:focus-visible` en sol), enlaces que se entienden fuera de contexto, `aria-label` en controles sin texto.

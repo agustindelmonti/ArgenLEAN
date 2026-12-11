@@ -6,6 +6,11 @@ contiene, `lake build` falla).
 Nivel de verificación de cada hallazgo:
   "Lean": el kernel prueba lo que se afirma sobre el texto (citas, ausencias, conteos).
   "Leído": la cita la verifica Lean; la lectura jurídica/histórica no.
+
+Qué NO prueba Lean acá: las listas de abajo (qué es derecho muerto, qué es una
+redundancia, qué es una errata, qué mayorías hay) son una selección nuestra,
+hecha leyendo el texto. Lean comprueba que cada cita está en el texto de InfoLEG
+y hace las sumas; la clasificación no.
 """
 import json, pathlib
 
@@ -35,7 +40,7 @@ TRANSITORIAS = [
     ("T3", "agotada", "Ley de iniciativa popular en 18 meses (hasta febrero de 1996). La Ley 24.747 se sancionó en noviembre de 1996: nueve meses tarde."),
     ("T4", "agotada", "Elección indirecta de senadores 1995-1998; mandatos hasta el 9/12/2001."),
     ("T5", "agotada", "Elección de todo el Senado en 2001 y sorteo de los bienios."),
-    ("T6", "incumplida", "Régimen de coparticipación antes del fin de 1996. Nunca se sancionó: el plazo venció hace 30 años y la cláusula de congelamiento sigue rigiendo."),
+    ("T6", "incumplida", "Régimen de coparticipación antes del fin de 1996. Nunca se sancionó: el plazo venció hace 30 años y la cláusula de congelamiento sigue rigiendo. No se cuenta como texto que ya no rige: el mandato sigue pendiente."),
     ("T7", "vigente", "Atribuciones del Congreso en la Ciudad mientras sea capital."),
     ("T8", "agotada", "Caducidad de la legislación delegada preexistente a los cinco años (1999), prorrogada por leyes hasta 2010."),
     ("T9", "agotada", "El mandato de Menem en 1994 cuenta como primer período."),
@@ -137,12 +142,17 @@ MAYORIAS = [
     ("114", "Ley del Consejo de la Magistratura", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "totalidad"),
 ]
 
-# Erratas tipográficas verificadas byte a byte.
+# Posibles erratas en el texto de InfoLEG (no cotejado con el Boletín Oficial).
+# (id, dice, debería, nota, contraste opcional: (id, frase que muestra la forma usual)).
 ERRATAS = [
-    ("T11", "Undécimo.", "Undécima.", "Las otras 16 transitorias usan el femenino (Primera, Segunda...). La undécima dice 'Undécimo'."),
-    ("123", "Artículo 5° ", "Artículo 5º ", "Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA) que usan los 130 encabezados."),
-    ("T15", "de esta Constitución\nHasta tanto", "de esta Constitución.\nHasta tanto", "Falta el punto final del tercer párrafo."),
-    ("T12", "el 8 de julio de 1995 hasta esa fecha", "el 8 de julio de 1995; hasta esa fecha", "Falta puntuación entre dos oraciones."),
+    ("T11", "Undécimo.", "Undécima.", "Las otras 16 transitorias usan el femenino (Primera, Segunda...). La undécima dice 'Undécimo'.",
+     ("T12", "Duodécima.")),
+    ("123", "Artículo 5° ", "Artículo 5º ", "Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA), que es el que usan la remisión del art. 17 («Artículo 4º») y los encabezados de los arts. 1 a 9.",
+     ("17", "Artículo 4º")),
+    ("T15", "de esta Constitución\nHasta tanto", "de esta Constitución.\nHasta tanto", "Falta el punto final del tercer párrafo.", None),
+    ("T12", "el 8 de julio de 1995 hasta esa fecha", "el 8 de julio de 1995; hasta esa fecha", "Falta puntuación entre dos oraciones.", None),
+    ("75", "la totalidad da los miembros", "la totalidad de los miembros", "Inc. 24, denuncia de tratados de integración: «da» en lugar de «de». Las otras seis veces el art. 75 dice «de los miembros».",
+     ("75", "la totalidad de los miembros")),
 ]
 
 
@@ -181,14 +191,19 @@ def main():
     L.append(f"theorem bytes_fragmentos : (fragmentosMuertos.map (·.2.len)).sum = {bm} := by decide +kernel\n")
     # transitorias
     L.append("/-! ## Disposiciones transitorias agotadas -/\n")
-    ag = [t for t, e, _ in TRANSITORIAS if e != "vigente"]
+    ag = [t for t, e, _ in TRANSITORIAS if e == "agotada"]
     L.append("def transitoriasAgotadas : List Article := [" + ", ".join(ident(t) for t in ag) + "]\n")
     bt = sum(len(docs[t]["text"].encode()) for t in ag)
     L.append(f"theorem bytes_transitorias : (transitoriasAgotadas.map (·.text.len)).sum = {bt} := by decide +kernel\n")
     L.append(f"theorem total_texto : (constitution.map (·.text.len)).sum = {total} := total_bytes\n")
     pct = (bm + bt) * 1000 // total
-    L.append(f"/-- Derecho muerto: {(bm + bt) / total * 100:.1f} % de los bytes del texto. -/")
-    L.append(f"theorem por_mil_muerto : ({bm} + {bt}) * 1000 / {total} = {pct} := by decide\n")
+    L.append(f"/-- Fragmentos que ya no rigen más transitorias agotadas: {pct // 10},{pct % 10} % de los bytes del texto")
+    L.append("    (por mil, truncado). Usa las sumas de arriba: si cambia la selección, cambia el número. La")
+    L.append("    selección es nuestra; la T6 (incumplida) no se cuenta. -/")
+    L.append("theorem por_mil_muerto :")
+    L.append("    ((fragmentosMuertos.map (·.2.len)).sum + (transitoriasAgotadas.map (·.text.len)).sum) * 1000")
+    L.append(f"      / (constitution.map (·.text.len)).sum = {pct} := by")
+    L.append("  rw [bytes_fragmentos, bytes_transitorias, total_bytes]\n")
     # redundancias
     L.append("/-! ## Redundancias -/\n")
     reds = []
@@ -217,10 +232,14 @@ def main():
     L.append("absent art30_sin_totalidad : a30 lacks \"totalidad\"\n")
     L.append("/-- El art. 126 no prohíbe a las provincias un código del trabajo. -/")
     L.append("absent art126_sin_trabajo : a126 lacks \"Trabajo\"\n")
-    L.append("/-- Ninguna disposición sobre estado de sitio fija días. -/")
+    L.append("/-- Los arts. 23 y 61 no dicen «días». Los arts. 75 y 99 también tratan el estado de sitio, pero")
+    L.append("    dicen «días» en otros incisos: hasta que el texto se divida en incisos no se pueden chequear. -/")
     L.append("theorem sitio_sin_dias : a23.speaks law!\"días\" = false ∧ a61.speaks law!\"días\" = false := by decide +kernel\n")
     # mayorías
-    L.append("/-! ## Mayorías: 23 umbrales, 18 redacciones distintas -/\n")
+    L.append(f"/-! ## Mayorías especiales: {len(MAYORIAS)} relevadas (selección nuestra, no exhaustiva)")
+    L.append("")
+    L.append("Cada cita prueba que la frase está en el artículo, no en el inciso que dice el comentario:")
+    L.append("el texto todavía no está dividido en incisos. -/\n")
     may = []
     for k, (i, que, q, base) in enumerate(MAYORIAS):
         assert q in docs[i]["text"], (i, q)
@@ -230,11 +249,21 @@ def main():
     # erratas
     L.append("/-! ## Erratas -/\n")
     err = []
-    for k, (i, mal, bien, why) in enumerate(ERRATAS):
-        assert mal in docs[i]["text"] and bien not in docs[i]["text"], (i, mal)
+    for k, (i, mal, bien, why, contraste) in enumerate(ERRATAS):
+        assert mal in docs[i]["text"], (i, mal)
+        # Partes: la errata está; si la forma correcta no aparece en el mismo artículo,
+        # se prueba que falta; si hay contraste, se prueba que la forma usual está allí.
+        props = [f"Says {ident(i)} (law!{lit(mal)})"]
+        pfs = ["Article.speaks_iff.mp (by decide +kernel)"]
+        if bien not in docs[i]["text"]:
+            props.append(f"{ident(i)}.speaks (law!{lit(bien)}) = false"); pfs.append("by decide +kernel")
+        if contraste:
+            ci, cq = contraste
+            assert cq in docs[ci]["text"], contraste
+            props.append(f"Says {ident(ci)} (law!{lit(cq)})"); pfs.append("Article.speaks_iff.mp (by decide +kernel)")
         L.append(f"/-- {why} -/")
-        L.append(f"theorem errata{k} : Says {ident(i)} (law!{lit(mal)}) ∧ {ident(i)}.speaks (law!{lit(bien)}) = false :=")
-        L.append(f"  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩\n")
+        L.append(f"theorem errata{k} : " + " ∧ ".join(props) + " :=")
+        L.append("  ⟨" + ", ".join(pfs) + "⟩\n")
         err.append({"id": i, "dice": mal, "deberia": bien, "nota": why})
     L.append("/-- La transitoria decimosexta termina sin punto final. -/")
     L.append("theorem errata_t16_sin_punto : t16.text.slice (t16.text.len - 1) 1 ≠ law!\".\" := by decide +kernel\n")
@@ -246,8 +275,7 @@ def main():
     data = {"total_bytes": total, "muerto": {"fragmentos": muertos, "bytes_fragmentos": bm,
             "transitorias": [{"id": t, "estado": e, "nota": n, "bytes": len(docs[t]["text"].encode())} for t, e, n in TRANSITORIAS],
             "bytes_transitorias": bt, "por_mil": pct},
-            "redundancias": reds, "apariciones": apar, "citas": citas, "erratas": err, "mayorias": may,
-            "redacciones_distintas": len(set(m["cita"] for m in may))}
+            "redundancias": reds, "apariciones": apar, "citas": citas, "erratas": err, "mayorias": may}
     (ROOT / "data" / "hallazgos.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     print("muerto", bm, bt, total, pct / 10, "%")
 

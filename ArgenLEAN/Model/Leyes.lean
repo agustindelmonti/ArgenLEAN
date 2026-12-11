@@ -8,8 +8,11 @@ su texto original: con mayoría absoluta si la revisora usó mayoría absoluta, 
 dos tercios si la revisora usó dos tercios. La de origen no puede introducir
 nuevos cambios. Hay como máximo tres intervenciones.
 
-Resultado verificado: la Cámara de origen **siempre** puede imponer su texto si
-iguala la mayoría que usó la revisora. La revisora nunca gana con mayoría igual.
+Lectura del modelo: si la Cámara de origen no alcanza la mayoría que corresponde,
+queda el texto de la revisora. El art. 81 lo dice para el caso de dos tercios; para
+el de mayoría absoluta no lo dice, y el modelo aplica la misma regla. Con esa
+lectura, la Cámara de origen impone su texto si iguala la mayoría de la revisora
+(`origen_prevalece`, que sale directo de la definición).
 -/
 
 namespace Argen.Leyes
@@ -34,7 +37,8 @@ inductive Texto where
 def resultado (m : Mayoria) (v p : Nat) : Texto :=
   if alcanza m v p then .origen else .revisora
 
-/-- Intervenciones: origen, revisora, origen. Nunca hay una cuarta. -/
+/-- Intervenciones: origen, revisora, origen. El tope de tres está en la definición
+    (el art. 81 no permite una cuarta), no se deduce. -/
 def intervenciones : Bool → Nat
   | false => 2   -- la revisora aprueba sin cambios
   | true => 3    -- la revisora modifica y vuelve a origen, que decide
@@ -42,7 +46,7 @@ def intervenciones : Bool → Nat
 theorem a_lo_sumo_tres (cambia : Bool) : intervenciones cambia ≤ 3 := by
   cases cambia <;> decide
 
-/-- La Cámara de origen prevalece si iguala la mayoría de la revisora. -/
+/-- La Cámara de origen prevalece si iguala la mayoría de la revisora (por definición). -/
 theorem origen_prevalece (m : Mayoria) (v p : Nat) (h : alcanza m v p = true) :
     resultado m v p = .origen := by
   simp [resultado, h]

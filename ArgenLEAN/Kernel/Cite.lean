@@ -2,7 +2,7 @@ import Lean
 import ArgenLEAN.Kernel.Syntax
 import ArgenLEAN.Kernel.Search
 /-!
-# Citas que no pueden estar mal
+# Citas que no pueden estar mal copiadas
 
     cite necesidad_reforma : a30 says "dos terceras partes, al menos, de sus miembros"
 
@@ -13,6 +13,11 @@ error muestra el texto real del artículo.
     absent sin_plazo : a23 lacks "días"
 
 prueba lo contrario: esas palabras no aparecen en la disposición.
+
+Las dos son comparaciones literales de bytes contra la copia de InfoLEG en
+`Const/`: distinguen mayúsculas y tildes, no reconocen una frase dicha con otras
+palabras y no saben de incisos (`cite` prueba que la frase está en el artículo,
+no en qué parte). Ningún modelo de `Model/` usa todavía estas citas.
 -/
 open Lean Elab Command Meta Term
 

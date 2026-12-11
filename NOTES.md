@@ -1,11 +1,9 @@
 # ArgenLEAN: estado del traspaso (2026-12-11)
 
 ## Estado
-- 2026-12-11: todo compila (`lake build`), 168 teoremas, auditoría OK. Texto de InfoLEG descargado (UA honesto `ArgenLEAN/0.1`; con UA de navegador lo bloquea el control de permisos).
-- `Kernel/Text.lean` y `Kernel/Syntax.lean` son copia casi literal de chiLEAN (compilan allí en v4.36.0), solo cambia el namespace a `Argen`. Riesgo bajo.
-- `Kernel/Article.lean`, `Kernel/Search.lean`, `Kernel/Cite.lean`: nuevos/adaptados, escritos sin compilar. Revisar: `mkAppM ``Article.text`, el anti-quote `⟨$i, by decide +kernel⟩` dentro del theorem del macro `cite`, y el comando `absent`.
-- `Model/Mayorias.lean`: aritmética pura (decide/omega), sin compilar.
-- `ArgenLEAN.lean` importa lo anterior; `import ArgenLEAN.Const` queda comentado hasta generar el texto.
+- Todo compila (`lake build`) y la auditoría pasa (`tools/audit.sh`); el CI lo corre en cada PR. El conteo de teoremas está en `Audit.lean`.
+- 2026-12-11: auditoría contra las críticas a proyectos parecidos (el informe completo está en los archivos del proyecto, fuera del repo). Resumen: la mayoría de los teoremas son chequeos de texto; los modelos no dependen del texto; los hallazgos son selección nuestra. Paso 1 hecho (errores y tono). Próximos: incisos en `Article`, reglas tipadas atadas a las citas, lecturas como variantes.
+- Supuestos externos que viven en los modelos: 257 diputados (Ley 22.847), Ley 26.122 (DNU), censo 2022 provisional, elecciones 1995–2023.
 
 ## Decisiones tomadas
 - Toolchain `leanprover/lean4:v4.36.0` igual que chiLEAN; sin Mathlib, sin `sorry`, sin `native_decide`, sin axiomas propios (adaptar `tools/audit.sh` + `Audit.lean` de chiLEAN).
