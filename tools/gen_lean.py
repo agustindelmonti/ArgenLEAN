@@ -45,6 +45,36 @@ def lit(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n").replace("\t", "\\t") + '"'
 
 
+# Párrafos finales que no pertenecen al último inciso (el art. 100 cierra con una
+# regla general sobre el jefe de gabinete después del inc. 13).
+COLA_FUERA = {"100": 1}
+
+
+def incisos(d):
+    """Incisos numerados «1. …», «2. …» como (num, offset en bytes, largo en bytes).
+    Un inciso abarca sus párrafos hasta el siguiente inciso."""
+    import re
+    ps = d["text"].split("\n")
+    idx = [k for k, p in enumerate(ps) if re.match(r"^\d+\.\s", p)]
+    if not idx:
+        return []
+    off = []
+    pos = 0
+    for p in ps:
+        off.append(pos)
+        pos += len(p.encode()) + 1
+    fin = len(ps) - COLA_FUERA.get(d["id"], 0)
+    out = []
+    for n, k in enumerate(idx):
+        last = (idx[n + 1] if n + 1 < len(idx) else fin) - 1
+        a = off[k]
+        b = off[last] + len(ps[last].encode())
+        num = int(re.match(r"^(\d+)\.", ps[k]).group(1))
+        assert num == n + 1, (d["id"], num)
+        out.append((num, a, b - a))
+    return out
+
+
 PARTE = {"preambulo": ".preambulo", "primera": ".primera", "segunda": ".segunda", "transitoria": ".transitoria"}
 
 
@@ -70,7 +100,16 @@ def main():
                       f"  title := {lit(d['title'])}",
                       f"  parte := {PARTE[d['parte']]}",
                       f"  seccion := {lit(d['seccion'])}",
-                      f"  text := law!{lit(d['text'])}", ""]
+                      f"  text := law!{lit(d['text'])}"]
+            inc = incisos(d)
+            if inc:
+                lines.append("  incisos := [" + ", ".join(f"⟨{a}, {b}, {c}⟩" for a, b, c in inc) + "]")
+            lines.append("")
+            if inc:
+                pre = " && ".join(f"({ident(d['id'])}.inciso {a}).any (·.has 0 (law!{lit(str(a) + '. ')}))" for a, _, _ in inc)
+                lines += [f"/-- Los {len(inc)} incisos del art. {d['id']}: dentro del texto, consecutivos y numerados. -/",
+                          f"theorem {ident(d['id'])}_incisos : {ident(d['id'])}.incisosOk = true ∧ {ident(d['id'])}.incisosEnRango = true ∧",
+                          f"    ({pre}) = true := by decide +kernel", ""]
         names = ", ".join(ident(d["id"]) for d in ds)
         size = sum(len(d["text"].encode()) for d in ds)
         lines += [f"def {lc} : List Article := [{names}]", "",

@@ -57,6 +57,11 @@ def a114 : Article where
   parte := .segunda
   seccion := "Poder Judicial · Capítulo Primero: De su naturaleza y duración"
   text := law!"Artículo 114.- El Consejo de la Magistratura, regulado por una ley especial sancionada por la mayoría absoluta de la totalidad de los miembros de cada Cámara, tendrá a su cargo la selección de los magistrados y la administración del Poder Judicial.\nEl Consejo será integrado periódicamente de modo que se procure el equilibrio entre la representación de los órganos políticos resultantes de la elección popular, de los jueces de todas las instancias y de los abogados de la matrícula federal. Será integrado, asimismo, por otras personas del ámbito académico y científico, en el número y la forma que indique la ley.\nSerán sus atribuciones:\n1. Seleccionar mediante concursos públicos los postulantes a las magistraturas inferiores.\n2. Emitir propuestas en ternas vinculantes, para el nombramiento de los magistrados de los tribunales inferiores.\n3. Administrar los recursos y ejecutar el presupuesto que la ley asigne a la administración de justicia.\n4. Ejercer facultades disciplinarias sobre magistrados.\n5. Decidir la apertura del procedimiento de remoción de magistrados, en su caso ordenar la suspensión, y formular la acusación correspondiente.\n6. Dictar los reglamentos relacionados con la organización judicial y todos aquellos que sean necesarios para asegurar la independencia de los jueces y la eficaz prestación de los servicios de justicia."
+  incisos := [⟨1, 660, 91⟩, ⟨2, 752, 113⟩, ⟨3, 866, 105⟩, ⟨4, 972, 55⟩, ⟨5, 1028, 146⟩, ⟨6, 1175, 204⟩]
+
+/-- Los 6 incisos del art. 114: dentro del texto, consecutivos y numerados. -/
+theorem a114_incisos : a114.incisosOk = true ∧ a114.incisosEnRango = true ∧
+    ((a114.inciso 1).any (·.has 0 (law!"1. ")) && (a114.inciso 2).any (·.has 0 (law!"2. ")) && (a114.inciso 3).any (·.has 0 (law!"3. ")) && (a114.inciso 4).any (·.has 0 (law!"4. ")) && (a114.inciso 5).any (·.has 0 (law!"5. ")) && (a114.inciso 6).any (·.has 0 (law!"6. "))) = true := by decide +kernel
 
 def a115 : Article where
   id := "115"

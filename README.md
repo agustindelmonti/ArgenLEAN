@@ -14,7 +14,7 @@ Los modelos todavía no están conectados formalmente con el texto, y los hallaz
 | | |
 | - | - |
 | **9,6 %** | del texto regula, según nuestra clasificación, hechos ya ocurridos (7 643 de 79 367 bytes): 13 de las 17 disposiciones transitorias están agotadas, y siete fragmentos de 1853 regulan la primera Legislatura, la primera Corte o los esclavos de entonces. La Transitoria 6 (coparticipación) no se cuenta: está incumplida, no agotada. |
-| **3** | de las 23 mayorías especiales que relevamos (arts. 30, 85 y 101) dicen solo «miembros», sin aclarar si son los presentes o todos. Las demás cuentan sobre la totalidad, los presentes o los votos. |
+| **3** | de las 29 mayorías especiales que relevamos (arts. 30, 85 y 101) dicen solo «miembros», sin aclarar si son los presentes o todos. Escritas de muchas formas, las 29 piden solo 7 umbrales distintos: Lean lo comprueba leyendo cada frase. |
 | **1395** | diputados daría la base original del art. 45 (uno cada 33 000 habitantes) con el censo 2022. El artículo permite aumentar la base; la Ley 22.847 (1983) la llevó a 161 000 más tres por distrito y no se actualizó desde entonces: hay 257. |
 | **36** | senadores que no den quórum ni voten el rechazo impiden derogar un DNU bajo la regla de la Ley 26.122 (rechazo de ambas Cámaras), si todos los demás votan en contra. |
 | **48 de 72** | bancas, exactamente dos tercios del Senado, para quien gane los 24 distritos; por ejemplo, con 34 % contra 33 % y 33 % en cada uno. |
@@ -88,6 +88,7 @@ Para regenerar desde la fuente: `python3 tools/fetch.py && python3 tools/parse.p
 | `Const/` | Que el texto cargado mide 79 367 bytes en 148 disposiciones, codificado byte a byte desde InfoLEG (ya normalizado) | Que coincida con el Boletín Oficial |
 | `cite` / `absent` | Que una frase está (o no está), byte por byte, en una disposición | Que esté en un inciso determinado; que una frase con otras palabras diga lo mismo |
 | `Hallazgos/` | Citas, ausencias, apariciones exhaustivas («jurados» solo en 24, 75 y 118) y sumas de bytes | Qué es derecho muerto, una repetición, una errata o una mayoría: esas listas son nuestras (`tools/hallazgos.py`) |
+| `Reglas/` | Que cada una de las 29 mayorías está en su artículo o inciso, que un lector escrito en Lean saca de cada frase la misma fracción y base que escribimos a mano, y que los modelos de veto, reforma, formación de leyes y tratados usan esos umbrales. Las lecturas ambiguas («miembros», «votos», art. 81) son parámetros, y cada resultado dice si vale con todas | Que el lector entienda castellano: reconoce palabras clave («dos tercios», «totalidad», «presentes») |
 | `Model/` | Las consecuencias de cada modelo, casi siempre para los números de hoy y en pocos casos para cualquier número | Que el modelo refleje bien la regla: está escrito a mano y no depende del texto; si un artículo cambiara, el modelo seguiría compilando |
 
 De los 208 teoremas, 138 son chequeos de texto (citas, ausencias, conteos), 56 son de modelos y 14 son del núcleo. El paso siguiente es atar cada modelo a las citas de las que sale.
