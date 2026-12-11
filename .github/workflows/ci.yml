@@ -23,5 +23,7 @@ jobs:
           python3 tools/gen_audit.py
           python3 tools/lean_index.py
           git diff --exit-code
+      - name: Simuladores fieles a los modelos Lean
+        run: node tools/test_simuladores.mjs
       - name: Sitio
         run: python3 tools/build_site.py
