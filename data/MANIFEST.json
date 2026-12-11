@@ -1,0 +1,14 @@
+{
+  "source": {
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+    "norma": "Ley 24.430 — Constitución de la Nación Argentina (texto 1994)",
+    "sha256": "b9d72e39fce3248bb5d098db54e98dc46be738b7464ab2752c02908f0a577fd8",
+    "bytes": 103438,
+    "retrieved": "2026-12-11"
+  },
+  "text": {
+    "disposiciones": 148,
+    "bytes": 79367,
+    "sha256": "c6a2a68608b81baa745117a745e3ca150fdd840d627fa1b645d6982b7d4b91dd"
+  }
+}

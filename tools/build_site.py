@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Arma site/dist/index.html (autocontenido) desde data/*.json."""
+import json, pathlib, re
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+rd = lambda p: json.loads((ROOT / "data" / p).read_text())
+audit = (ROOT / "Audit.lean").read_text() if (ROOT / "Audit.lean").exists() else ""
+MODELOS = [
+    ("Senado: un tercio de los votos, dos tercios de las bancas", "Art. 54: dos bancas al primero y una al segundo en cada distrito. Ganar los 24 distritos da <b>exactamente 48 de 72 bancas, los dos tercios</b> que piden el veto, el juicio político y el acuerdo para la Corte, aunque se gane cada distrito con 34 % contra 33 % y 33 %. El tercer partido queda sin bancas.", "ArgenLEAN/Model/Senado.lean"),
+    ("DNU: 36 senadores bastan", "Con la Ley 26.122 un DNU cae solo si lo rechazan ambas Cámaras. Un bloque de <b>36 senadores</b> impide el rechazo en el Senado (con o sin quórum), y con eso el DNU queda vigente: 10,9 % del Congreso. Una ley necesita 129 diputados y 37 senadores. Choca con el art. 82, que excluye «en todos los casos» la sanción tácita.", "ArgenLEAN/Model/DNU.lean"),
+    ("Diputados: la letra pide 1395", "Art. 45: un diputado cada 33 000 habitantes. Con el censo 2022 (46 044 703, provisional) la letra da <b>1395</b>. Hay 257, uno cada 179 162 habitantes, fijados en 1983 sobre el censo de 1980.", "ArgenLEAN/Model/Diputados.lean"),
+    ("Veto: el mismo número para insistir y para bloquear", "Art. 83 pide «dos tercios de votos». Con quórum justo, <b>86 diputados y 25 senadores</b> insisten contra un veto; con las Cámaras completas, 86 y 25 son exactamente la minoría que lo bloquea.", "ArgenLEAN/Model/Veto.lean"),
+    ("Balotaje: los bordes", "Arts. 97 y 98: más del 45 %, o 40 % con más de diez puntos. 45,00 % no alcanza; 40 % contra 30 % tampoco. Con votos en blanco se puede ganar en primera vuelta con 38 % de los votos emitidos. La regla clasifica bien las ocho elecciones de 1995 a 2023.", "ArgenLEAN/Model/Ballotage.lean"),
+    ("Reelección: 28 de 40 años", "Art. 90 prohíbe tres períodos consecutivos y nada más. Búsqueda exhaustiva: en 10 períodos se pueden ejercer <b>7</b>; en general <code>n − n/3</code>.", "ArgenLEAN/Model/Reeleccion.lean"),
+    ("Formación de leyes: gana la Cámara de origen", "Art. 81: la Cámara de origen siempre impone su texto si iguala la mayoría de la revisora, y nunca hay más de tres intervenciones.", "ArgenLEAN/Model/Leyes.lean"),
+    ("Tratados: aprobar cuesta la mitad que denunciar", "Un tratado de derechos humanos se aprueba con 65 diputados y 19 senadores (quórum justo); con jerarquía constitucional, denunciarlo exige 172 y 48. 86 diputados o 25 senadores lo impiden para siempre.", "ArgenLEAN/Model/Tratados.lean"),
+    ("Reforma constitucional: tres lecturas del art. 30", "«Dos terceras partes, al menos, de sus miembros»: si son los presentes alcanzan 86 diputados; si es la totalidad, 172; si es el Congreso reunido, los diputados solos llegan a 220 de 329.", "ArgenLEAN/Model/Mayorias.lean"),
+    ("Estado de sitio sin techo", "Ningún artículo fija días. Cualquier horizonte se cubre con declaraciones sucesivas, cada una «por un término limitado».", "ArgenLEAN/Model/EstadoSitio.lean"),
+]
+data = {"hallazgos": rd("hallazgos.json"), "estadisticas": rd("estadisticas.json"),
+        "constitucion": rd("constitucion.json"), "manifest": rd("MANIFEST.json"),
+        "teoremas": len(re.findall(r"^#print axioms", audit, re.M)),
+        "modelos": [{"titulo": t, "texto": x, "archivo": a} for t, x, a in MODELOS]}
+tpl = (ROOT / "site" / "template.html").read_text()
+blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+out = ROOT / "site" / "dist" / "index.html"
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(tpl.replace("__DATA__", blob))
+print(out, out.stat().st_size, "bytes,", data["teoremas"], "teoremas")
