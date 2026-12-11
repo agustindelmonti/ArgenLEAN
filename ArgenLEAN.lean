@@ -19,3 +19,6 @@ import ArgenLEAN.Hallazgos.Referencias
 import ArgenLEAN.Reglas.Umbral
 import ArgenLEAN.Reglas.Clausulas
 import ArgenLEAN.Reglas.Conexion
+import ArgenLEAN.Reglas.Procedimiento
+import ArgenLEAN.Reglas.Excepciones
+import ArgenLEAN.Reglas.Transitorias

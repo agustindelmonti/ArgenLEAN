@@ -86,12 +86,15 @@ Para regenerar desde la fuente: `python3 tools/fetch.py && python3 tools/parse.p
 | Parte | Qué garantiza el kernel | Qué no |
 | - | - | - |
 | `Const/` | Que el texto cargado mide 79 367 bytes en 148 disposiciones, codificado byte a byte desde InfoLEG (ya normalizado) | Que coincida con el Boletín Oficial |
-| `cite` / `absent` | Que una frase está (o no está), byte por byte, en una disposición | Que esté en un inciso determinado; que una frase con otras palabras diga lo mismo |
+| `cite` / `absent` | Que una frase está (o no está), byte por byte, en una disposición o en un inciso (`cite x : a75 inc 22 says "…"`, arts. 75, 99, 100 y 114) | Que una frase con otras palabras diga lo mismo |
 | `Hallazgos/` | Citas, ausencias, apariciones exhaustivas («jurados» solo en 24, 75 y 118) y sumas de bytes | Qué es derecho muerto, una repetición, una errata o una mayoría: esas listas son nuestras (`tools/hallazgos.py`) |
 | `Reglas/` | Que cada una de las 29 mayorías está en su artículo o inciso, que un lector escrito en Lean saca de cada frase la misma fracción y base que escribimos a mano, y que los modelos de veto, reforma, formación de leyes y tratados usan esos umbrales. Las lecturas ambiguas («miembros», «votos», art. 81) son parámetros, y cada resultado dice si vale con todas | Que el lector entienda castellano: reconoce palabras clave («dos tercios», «totalidad», «presentes») |
+| `Reglas/Procedimiento` | Qué pasa cuando un órgano calla: el silencio del Ejecutivo hace ley (art. 80), el del Congreso nunca (art. 82) y mantiene un DNU con cualquiera de las dos reglas de rechazo; veto fuera de plazo | Plazos en días hábiles: el modelo cuenta días corridos y no tiene calendario de feriados |
+| `Reglas/Excepciones` | Reglas con excepción y contraexcepción en orden de prioridad (DNU del art. 99 inc. 3, delegación del art. 76, arresto del art. 69): qué combinaciones de hechos dan validez, cada regla citada de su inciso | Qué es una «circunstancia excepcional» o una materia «tributaria»: el modelo recibe esos hechos ya calificados |
+| `Reglas/Transitorias` | El estado de cada transitoria calculado desde los plazos citados del texto y hechos con fuente (fechas de leyes y elecciones), y que coincide con la etiqueta de `tools/hallazgos.py`; que solo la sexta está incumplida y que la tercera y la decimoquinta se cumplieron tarde | Que los hechos sean ciertos: son datos escritos a mano, con su fuente al lado |
 | `Model/` | Las consecuencias de cada modelo, casi siempre para los números de hoy y en pocos casos para cualquier número | Que el modelo refleje bien la regla: está escrito a mano y no depende del texto; si un artículo cambiara, el modelo seguiría compilando |
 
-De los 208 teoremas, 138 son chequeos de texto (citas, ausencias, conteos), 56 son de modelos y 14 son del núcleo. El paso siguiente es atar cada modelo a las citas de las que sale.
+`tools/audit.sh` cuenta 287 teoremas: unos 150 son chequeos sobre el texto (citas, ausencias, conteos y tamaños), 60 están en los modelos, 58 en `Reglas/` y 17 en el núcleo. Los modelos de veto, reforma, formación de leyes y tratados ya leen sus umbrales de cláusulas citadas; los de Senado, Diputados, balotaje, reelección y estado de sitio todavía no.
 
 ## Límites
 
