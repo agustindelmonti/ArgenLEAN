@@ -52,6 +52,10 @@ theorem bytes_fragmentos : (fragmentosMuertos.map (·.2.len)).sum = 1339 := by d
 
 def transitoriasAgotadas : List Article := [t3, t4, t5, t8, t9, t10, t11, t12, t13, t14, t15, t16, t17]
 
+/-- El estado de cada transitoria tal como lo etiquetamos a mano en `tools/hallazgos.py`.
+    `Reglas/Transitorias.lean` lo vuelve a calcular desde los plazos y los hechos. -/
+def estadoTransitorias : List (String × String) := [("T1", "vigente"), ("T2", "vigente"), ("T3", "agotada"), ("T4", "agotada"), ("T5", "agotada"), ("T6", "incumplida"), ("T7", "vigente"), ("T8", "agotada"), ("T9", "agotada"), ("T10", "agotada"), ("T11", "agotada"), ("T12", "agotada"), ("T13", "agotada"), ("T14", "agotada"), ("T15", "agotada"), ("T16", "agotada"), ("T17", "agotada")]
+
 theorem bytes_transitorias : (transitoriasAgotadas.map (·.text.len)).sum = 6304 := by decide +kernel
 
 theorem total_texto : (constitution.map (·.text.len)).sum = 79367 := total_bytes

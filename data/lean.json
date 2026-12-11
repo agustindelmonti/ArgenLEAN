@@ -346,25 +346,21 @@
    "Argen.Reglas.Transitorias.permanente_t1"
   ],
   "T10": [
-   "Argen.Referencias.t10_a90",
-   "Argen.Reglas.Transitorias.plazo_t10"
+   "Argen.Referencias.t10_a90"
   ],
   "T11": [
    "Argen.Hallazgos.errata0",
-   "Argen.Referencias.t11_a99_a99",
-   "Argen.Reglas.Transitorias.plazo_t11"
+   "Argen.Referencias.t11_a99_a99"
   ],
   "T12": [
    "Argen.Hallazgos.aparece4",
    "Argen.Hallazgos.errata0",
    "Argen.Hallazgos.errata3",
    "Argen.Referencias.t12_a100_a101",
-   "Argen.Referencias.t12_a99_a100_a101",
-   "Argen.Reglas.Transitorias.plazo_t12"
+   "Argen.Referencias.t12_a99_a100_a101"
   ],
   "T13": [
-   "Argen.Referencias.t13_a114",
-   "Argen.Reglas.Transitorias.plazo_t13"
+   "Argen.Referencias.t13_a114"
   ],
   "T14": [
    "Argen.Referencias.t14_a114",
@@ -377,14 +373,11 @@
    "Argen.Referencias.t15_a129_a129",
    "Argen.Referencias.t15_a114_a115",
    "Argen.Reglas.Transitorias.hasta_t15",
-   "Argen.Reglas.Transitorias.plazo_t15_jefe",
-   "Argen.Reglas.Transitorias.plazo_t15_ley",
    "Argen.Reglas.Transitorias.cumplidas_tarde"
   ],
   "T16": [
    "Argen.Hallazgos.errata_t16_sin_punto",
-   "Argen.Reglas.Transitorias.rige_al_dia_siguiente",
-   "Argen.Reglas.Transitorias.plazo_t16"
+   "Argen.Reglas.Transitorias.rige_al_dia_siguiente"
   ],
   "T2": [
    "Argen.Referencias.t2_a37_a37",
@@ -392,24 +385,20 @@
   ],
   "T3": [
    "Argen.Referencias.t3_a39",
-   "Argen.Reglas.Transitorias.plazo_t3",
    "Argen.Reglas.Transitorias.cumplidas_tarde"
   ],
   "T4": [
    "Argen.Referencias.t4_a62",
-   "Argen.Referencias.t4_a54",
-   "Argen.Reglas.Transitorias.plazo_t4"
+   "Argen.Referencias.t4_a54"
   ],
   "T5": [
    "Argen.Referencias.t5_a54",
-   "Argen.Referencias.t5_a56",
-   "Argen.Reglas.Transitorias.plazo_t5"
+   "Argen.Referencias.t5_a56"
   ],
   "T6": [
    "Argen.Hallazgos.cita20",
    "Argen.Referencias.t6_a75",
    "Argen.Referencias.t6_a75_2",
-   "Argen.Reglas.Transitorias.plazo_t6",
    "Argen.Reglas.Transitorias.hasta_t6",
    "Argen.Reglas.Transitorias.solo_la_sexta_incumplida"
   ],
@@ -419,11 +408,11 @@
    "Argen.Reglas.Transitorias.mientras_t7"
   ],
   "T8": [
-   "Argen.Referencias.t8_a76",
-   "Argen.Reglas.Transitorias.plazo_t8"
+   "Argen.Referencias.t8_a76"
   ],
   "T9": [
-   "Argen.Referencias.t9_a90"
+   "Argen.Referencias.t9_a90",
+   "Argen.Reglas.Transitorias.sin_plazo_t9"
   ]
  },
  "generales": [
@@ -438,6 +427,7 @@
   "Argen.Reglas.leidas",
   "Argen.Reglas.cuantas",
   "Argen.Reglas.umbrales_distintos",
+  "Argen.Reglas.cobertura",
   "Argen.Reglas.del_texto",
   "Argen.Reglas.Clausula.says",
   "Argen.Reglas.veto_conecta",
@@ -472,8 +462,9 @@
   "Argen.Reglas.un_rechazo_depende",
   "Argen.Reglas.nunca_hace_falta_aprobar",
   "Argen.Reglas.Transitorias.calendario_ok",
-  "Argen.Reglas.Transitorias.plazos_calculados",
+  "Argen.Reglas.Transitorias.plazos_ok",
   "Argen.Reglas.Transitorias.coincide_con_hallazgos",
+  "Argen.Reglas.Transitorias.plazos_calculados",
   "Argen.Reglas.Transitorias.agotadas_son_las_del_porcentaje",
   "Argen.Reglas.Transitorias.sexta_si_hubiera_ley",
   "Argen.Reglas.Transitorias.octava_con_o_sin_prorroga",
@@ -521,43 +512,44 @@
   "Argen.EstadoSitio.legales": "ArgenLEAN/Model/EstadoSitio.lean#L20",
   "Argen.EstadoSitio.sin_techo": "ArgenLEAN/Model/EstadoSitio.lean#L24",
   "Argen.EstadoSitio.total": "ArgenLEAN/Model/EstadoSitio.lean#L18",
-  "Argen.Hallazgos.aparece0": "ArgenLEAN/Hallazgos/Generado.lean#L102",
-  "Argen.Hallazgos.aparece1": "ArgenLEAN/Hallazgos/Generado.lean#L105",
-  "Argen.Hallazgos.aparece2": "ArgenLEAN/Hallazgos/Generado.lean#L108",
-  "Argen.Hallazgos.aparece3": "ArgenLEAN/Hallazgos/Generado.lean#L111",
-  "Argen.Hallazgos.aparece4": "ArgenLEAN/Hallazgos/Generado.lean#L114",
-  "Argen.Hallazgos.art126_sin_trabajo": "ArgenLEAN/Hallazgos/Generado.lean#L188",
-  "Argen.Hallazgos.art30_sin_totalidad": "ArgenLEAN/Hallazgos/Generado.lean#L185",
+  "Argen.Hallazgos.aparece0": "ArgenLEAN/Hallazgos/Generado.lean#L106",
+  "Argen.Hallazgos.aparece1": "ArgenLEAN/Hallazgos/Generado.lean#L109",
+  "Argen.Hallazgos.aparece2": "ArgenLEAN/Hallazgos/Generado.lean#L112",
+  "Argen.Hallazgos.aparece3": "ArgenLEAN/Hallazgos/Generado.lean#L115",
+  "Argen.Hallazgos.aparece4": "ArgenLEAN/Hallazgos/Generado.lean#L118",
+  "Argen.Hallazgos.art126_sin_trabajo": "ArgenLEAN/Hallazgos/Generado.lean#L192",
+  "Argen.Hallazgos.art30_sin_totalidad": "ArgenLEAN/Hallazgos/Generado.lean#L189",
   "Argen.Hallazgos.bytes_fragmentos": "ArgenLEAN/Hallazgos/Generado.lean#L49",
-  "Argen.Hallazgos.bytes_transitorias": "ArgenLEAN/Hallazgos/Generado.lean#L55",
-  "Argen.Hallazgos.cita0": "ArgenLEAN/Hallazgos/Generado.lean#L119",
-  "Argen.Hallazgos.cita1": "ArgenLEAN/Hallazgos/Generado.lean#L122",
-  "Argen.Hallazgos.cita10": "ArgenLEAN/Hallazgos/Generado.lean#L149",
-  "Argen.Hallazgos.cita11": "ArgenLEAN/Hallazgos/Generado.lean#L152",
-  "Argen.Hallazgos.cita12": "ArgenLEAN/Hallazgos/Generado.lean#L155",
-  "Argen.Hallazgos.cita13": "ArgenLEAN/Hallazgos/Generado.lean#L158",
-  "Argen.Hallazgos.cita14": "ArgenLEAN/Hallazgos/Generado.lean#L161",
-  "Argen.Hallazgos.cita15": "ArgenLEAN/Hallazgos/Generado.lean#L164",
-  "Argen.Hallazgos.cita16": "ArgenLEAN/Hallazgos/Generado.lean#L167",
-  "Argen.Hallazgos.cita17": "ArgenLEAN/Hallazgos/Generado.lean#L170",
-  "Argen.Hallazgos.cita18": "ArgenLEAN/Hallazgos/Generado.lean#L173",
-  "Argen.Hallazgos.cita19": "ArgenLEAN/Hallazgos/Generado.lean#L176",
-  "Argen.Hallazgos.cita2": "ArgenLEAN/Hallazgos/Generado.lean#L125",
-  "Argen.Hallazgos.cita20": "ArgenLEAN/Hallazgos/Generado.lean#L179",
-  "Argen.Hallazgos.cita21": "ArgenLEAN/Hallazgos/Generado.lean#L182",
-  "Argen.Hallazgos.cita3": "ArgenLEAN/Hallazgos/Generado.lean#L128",
-  "Argen.Hallazgos.cita4": "ArgenLEAN/Hallazgos/Generado.lean#L131",
-  "Argen.Hallazgos.cita5": "ArgenLEAN/Hallazgos/Generado.lean#L134",
-  "Argen.Hallazgos.cita6": "ArgenLEAN/Hallazgos/Generado.lean#L137",
-  "Argen.Hallazgos.cita7": "ArgenLEAN/Hallazgos/Generado.lean#L140",
-  "Argen.Hallazgos.cita8": "ArgenLEAN/Hallazgos/Generado.lean#L143",
-  "Argen.Hallazgos.cita9": "ArgenLEAN/Hallazgos/Generado.lean#L146",
-  "Argen.Hallazgos.errata0": "ArgenLEAN/Hallazgos/Generado.lean#L205",
-  "Argen.Hallazgos.errata1": "ArgenLEAN/Hallazgos/Generado.lean#L209",
-  "Argen.Hallazgos.errata2": "ArgenLEAN/Hallazgos/Generado.lean#L213",
-  "Argen.Hallazgos.errata3": "ArgenLEAN/Hallazgos/Generado.lean#L217",
-  "Argen.Hallazgos.errata4": "ArgenLEAN/Hallazgos/Generado.lean#L221",
-  "Argen.Hallazgos.errata_t16_sin_punto": "ArgenLEAN/Hallazgos/Generado.lean#L225",
+  "Argen.Hallazgos.bytes_transitorias": "ArgenLEAN/Hallazgos/Generado.lean#L59",
+  "Argen.Hallazgos.cita0": "ArgenLEAN/Hallazgos/Generado.lean#L123",
+  "Argen.Hallazgos.cita1": "ArgenLEAN/Hallazgos/Generado.lean#L126",
+  "Argen.Hallazgos.cita10": "ArgenLEAN/Hallazgos/Generado.lean#L153",
+  "Argen.Hallazgos.cita11": "ArgenLEAN/Hallazgos/Generado.lean#L156",
+  "Argen.Hallazgos.cita12": "ArgenLEAN/Hallazgos/Generado.lean#L159",
+  "Argen.Hallazgos.cita13": "ArgenLEAN/Hallazgos/Generado.lean#L162",
+  "Argen.Hallazgos.cita14": "ArgenLEAN/Hallazgos/Generado.lean#L165",
+  "Argen.Hallazgos.cita15": "ArgenLEAN/Hallazgos/Generado.lean#L168",
+  "Argen.Hallazgos.cita16": "ArgenLEAN/Hallazgos/Generado.lean#L171",
+  "Argen.Hallazgos.cita17": "ArgenLEAN/Hallazgos/Generado.lean#L174",
+  "Argen.Hallazgos.cita18": "ArgenLEAN/Hallazgos/Generado.lean#L177",
+  "Argen.Hallazgos.cita19": "ArgenLEAN/Hallazgos/Generado.lean#L180",
+  "Argen.Hallazgos.cita2": "ArgenLEAN/Hallazgos/Generado.lean#L129",
+  "Argen.Hallazgos.cita20": "ArgenLEAN/Hallazgos/Generado.lean#L183",
+  "Argen.Hallazgos.cita21": "ArgenLEAN/Hallazgos/Generado.lean#L186",
+  "Argen.Hallazgos.cita3": "ArgenLEAN/Hallazgos/Generado.lean#L132",
+  "Argen.Hallazgos.cita4": "ArgenLEAN/Hallazgos/Generado.lean#L135",
+  "Argen.Hallazgos.cita5": "ArgenLEAN/Hallazgos/Generado.lean#L138",
+  "Argen.Hallazgos.cita6": "ArgenLEAN/Hallazgos/Generado.lean#L141",
+  "Argen.Hallazgos.cita7": "ArgenLEAN/Hallazgos/Generado.lean#L144",
+  "Argen.Hallazgos.cita8": "ArgenLEAN/Hallazgos/Generado.lean#L147",
+  "Argen.Hallazgos.cita9": "ArgenLEAN/Hallazgos/Generado.lean#L150",
+  "Argen.Hallazgos.errata0": "ArgenLEAN/Hallazgos/Generado.lean#L209",
+  "Argen.Hallazgos.errata1": "ArgenLEAN/Hallazgos/Generado.lean#L213",
+  "Argen.Hallazgos.errata2": "ArgenLEAN/Hallazgos/Generado.lean#L217",
+  "Argen.Hallazgos.errata3": "ArgenLEAN/Hallazgos/Generado.lean#L221",
+  "Argen.Hallazgos.errata4": "ArgenLEAN/Hallazgos/Generado.lean#L225",
+  "Argen.Hallazgos.errata_t16_sin_punto": "ArgenLEAN/Hallazgos/Generado.lean#L229",
+  "Argen.Hallazgos.estadoTransitorias": "ArgenLEAN/Hallazgos/Generado.lean#L57",
   "Argen.Hallazgos.fragmentosMuertos": "ArgenLEAN/Hallazgos/Generado.lean#L37",
   "Argen.Hallazgos.fragmentos_estan": "ArgenLEAN/Hallazgos/Generado.lean#L47",
   "Argen.Hallazgos.muerto0": "ArgenLEAN/Hallazgos/Generado.lean#L17",
@@ -567,19 +559,19 @@
   "Argen.Hallazgos.muerto4": "ArgenLEAN/Hallazgos/Generado.lean#L29",
   "Argen.Hallazgos.muerto5": "ArgenLEAN/Hallazgos/Generado.lean#L32",
   "Argen.Hallazgos.muerto6": "ArgenLEAN/Hallazgos/Generado.lean#L35",
-  "Argen.Hallazgos.por_mil_muerto": "ArgenLEAN/Hallazgos/Generado.lean#L62",
-  "Argen.Hallazgos.redundancia0": "ArgenLEAN/Hallazgos/Generado.lean#L70",
-  "Argen.Hallazgos.redundancia1": "ArgenLEAN/Hallazgos/Generado.lean#L74",
-  "Argen.Hallazgos.redundancia2": "ArgenLEAN/Hallazgos/Generado.lean#L78",
-  "Argen.Hallazgos.redundancia3": "ArgenLEAN/Hallazgos/Generado.lean#L82",
-  "Argen.Hallazgos.redundancia4": "ArgenLEAN/Hallazgos/Generado.lean#L86",
-  "Argen.Hallazgos.redundancia5": "ArgenLEAN/Hallazgos/Generado.lean#L90",
-  "Argen.Hallazgos.redundancia6": "ArgenLEAN/Hallazgos/Generado.lean#L94",
-  "Argen.Hallazgos.redundancia7": "ArgenLEAN/Hallazgos/Generado.lean#L98",
-  "Argen.Hallazgos.sitio_75_29": "ArgenLEAN/Hallazgos/Generado.lean#L198",
-  "Argen.Hallazgos.sitio_99_16": "ArgenLEAN/Hallazgos/Generado.lean#L200",
-  "Argen.Hallazgos.sitio_sin_plazo": "ArgenLEAN/Hallazgos/Generado.lean#L193",
-  "Argen.Hallazgos.total_texto": "ArgenLEAN/Hallazgos/Generado.lean#L57",
+  "Argen.Hallazgos.por_mil_muerto": "ArgenLEAN/Hallazgos/Generado.lean#L66",
+  "Argen.Hallazgos.redundancia0": "ArgenLEAN/Hallazgos/Generado.lean#L74",
+  "Argen.Hallazgos.redundancia1": "ArgenLEAN/Hallazgos/Generado.lean#L78",
+  "Argen.Hallazgos.redundancia2": "ArgenLEAN/Hallazgos/Generado.lean#L82",
+  "Argen.Hallazgos.redundancia3": "ArgenLEAN/Hallazgos/Generado.lean#L86",
+  "Argen.Hallazgos.redundancia4": "ArgenLEAN/Hallazgos/Generado.lean#L90",
+  "Argen.Hallazgos.redundancia5": "ArgenLEAN/Hallazgos/Generado.lean#L94",
+  "Argen.Hallazgos.redundancia6": "ArgenLEAN/Hallazgos/Generado.lean#L98",
+  "Argen.Hallazgos.redundancia7": "ArgenLEAN/Hallazgos/Generado.lean#L102",
+  "Argen.Hallazgos.sitio_75_29": "ArgenLEAN/Hallazgos/Generado.lean#L202",
+  "Argen.Hallazgos.sitio_99_16": "ArgenLEAN/Hallazgos/Generado.lean#L204",
+  "Argen.Hallazgos.sitio_sin_plazo": "ArgenLEAN/Hallazgos/Generado.lean#L197",
+  "Argen.Hallazgos.total_texto": "ArgenLEAN/Hallazgos/Generado.lean#L61",
   "Argen.Hallazgos.transitoriasAgotadas": "ArgenLEAN/Hallazgos/Generado.lean#L53",
   "Argen.Leyes.Lectura81": "ArgenLEAN/Model/Leyes.lean#L74",
   "Argen.Leyes.Mayoria": "ArgenLEAN/Model/Leyes.lean#L20",
@@ -718,65 +710,85 @@
   "Argen.Reglas.Sesion.quorum": "ArgenLEAN/Reglas/Umbral.lean#L77",
   "Argen.Reglas.TramiteDNU": "ArgenLEAN/Reglas/Procedimiento.lean#L112",
   "Argen.Reglas.TramiteLey": "ArgenLEAN/Reglas/Procedimiento.lean#L70",
-  "Argen.Reglas.Transitorias.Estado": "ArgenLEAN/Reglas/Transitorias.lean#L138",
-  "Argen.Reglas.Transitorias.Fecha": "ArgenLEAN/Reglas/Transitorias.lean#L39",
-  "Argen.Reglas.Transitorias.Fecha.anio": "ArgenLEAN/Reglas/Transitorias.lean#L41",
-  "Argen.Reglas.Transitorias.Fecha.dd": "ArgenLEAN/Reglas/Transitorias.lean#L43",
-  "Argen.Reglas.Transitorias.Fecha.mes": "ArgenLEAN/Reglas/Transitorias.lean#L42",
-  "Argen.Reglas.Transitorias.Hechos.capital": "ArgenLEAN/Reglas/Transitorias.lean#L107",
-  "Argen.Reglas.Transitorias.Hechos.consejoInstalado": "ArgenLEAN/Reglas/Transitorias.lean#L112",
-  "Argen.Reglas.Transitorias.Hechos.coparticipacion": "ArgenLEAN/Reglas/Transitorias.lean#L105",
-  "Argen.Reglas.Transitorias.Hechos.finDelegacion": "ArgenLEAN/Reglas/Transitorias.lean#L110",
-  "Argen.Reglas.Transitorias.Hechos.jefeGobierno": "ArgenLEAN/Reglas/Transitorias.lean#L114",
-  "Argen.Reglas.Transitorias.Hechos.ley24588": "ArgenLEAN/Reglas/Transitorias.lean#L117",
-  "Argen.Reglas.Transitorias.Hechos.ley24747": "ArgenLEAN/Reglas/Transitorias.lean#L101",
-  "Argen.Reglas.Transitorias.Hechos.poderesCiudad": "ArgenLEAN/Reglas/Transitorias.lean#L115",
-  "Argen.Reglas.Transitorias.Hechos.senado2001": "ArgenLEAN/Reglas/Transitorias.lean#L103",
-  "Argen.Reglas.Transitorias.Hechos.textoOrdenado": "ArgenLEAN/Reglas/Transitorias.lean#L119",
-  "Argen.Reglas.Transitorias.Parte": "ArgenLEAN/Reglas/Transitorias.lean#L125",
-  "Argen.Reglas.Transitorias.Parte.estado": "ArgenLEAN/Reglas/Transitorias.lean#L144",
-  "Argen.Reglas.Transitorias.Parte.estado_estable": "ArgenLEAN/Reglas/Transitorias.lean#L251",
-  "Argen.Reglas.Transitorias.Parte.fecha": "ArgenLEAN/Reglas/Transitorias.lean#L246",
-  "Argen.Reglas.Transitorias.agotadas_son_las_del_porcentaje": "ArgenLEAN/Reglas/Transitorias.lean#L217",
-  "Argen.Reglas.Transitorias.calendario_ok": "ArgenLEAN/Reglas/Transitorias.lean#L62",
-  "Argen.Reglas.Transitorias.coincide_con_hallazgos": "ArgenLEAN/Reglas/Transitorias.lean#L208",
-  "Argen.Reglas.Transitorias.conEstado": "ArgenLEAN/Reglas/Transitorias.lean#L195",
-  "Argen.Reglas.Transitorias.corte": "ArgenLEAN/Reglas/Transitorias.lean#L191",
-  "Argen.Reglas.Transitorias.cumplidas_tarde": "ArgenLEAN/Reglas/Transitorias.lean#L225",
-  "Argen.Reglas.Transitorias.dia": "ArgenLEAN/Reglas/Transitorias.lean#L46",
-  "Argen.Reglas.Transitorias.estable": "ArgenLEAN/Reglas/Transitorias.lean#L264",
-  "Argen.Reglas.Transitorias.estado": "ArgenLEAN/Reglas/Transitorias.lean#L155",
-  "Argen.Reglas.Transitorias.estados": "ArgenLEAN/Reglas/Transitorias.lean#L193",
-  "Argen.Reglas.Transitorias.evento_t14": "ArgenLEAN/Reglas/Transitorias.lean#L89",
-  "Argen.Reglas.Transitorias.fechas_antes_de_2011": "ArgenLEAN/Reglas/Transitorias.lean#L262",
-  "Argen.Reglas.Transitorias.hasta_t15": "ArgenLEAN/Reglas/Transitorias.lean#L90",
-  "Argen.Reglas.Transitorias.hasta_t6": "ArgenLEAN/Reglas/Transitorias.lean#L82",
-  "Argen.Reglas.Transitorias.masAnios": "ArgenLEAN/Reglas/Transitorias.lean#L59",
-  "Argen.Reglas.Transitorias.masMeses": "ArgenLEAN/Reglas/Transitorias.lean#L55",
-  "Argen.Reglas.Transitorias.mientras_t7": "ArgenLEAN/Reglas/Transitorias.lean#L83",
-  "Argen.Reglas.Transitorias.normas": "ArgenLEAN/Reglas/Transitorias.lean#L167",
-  "Argen.Reglas.Transitorias.octava_con_o_sin_prorroga": "ArgenLEAN/Reglas/Transitorias.lean#L237",
-  "Argen.Reglas.Transitorias.permanente_t1": "ArgenLEAN/Reglas/Transitorias.lean#L94",
-  "Argen.Reglas.Transitorias.piso_t2": "ArgenLEAN/Reglas/Transitorias.lean#L95",
-  "Argen.Reglas.Transitorias.plazo_t10": "ArgenLEAN/Reglas/Transitorias.lean#L85",
-  "Argen.Reglas.Transitorias.plazo_t11": "ArgenLEAN/Reglas/Transitorias.lean#L86",
-  "Argen.Reglas.Transitorias.plazo_t12": "ArgenLEAN/Reglas/Transitorias.lean#L87",
-  "Argen.Reglas.Transitorias.plazo_t13": "ArgenLEAN/Reglas/Transitorias.lean#L88",
-  "Argen.Reglas.Transitorias.plazo_t15_jefe": "ArgenLEAN/Reglas/Transitorias.lean#L91",
-  "Argen.Reglas.Transitorias.plazo_t15_ley": "ArgenLEAN/Reglas/Transitorias.lean#L92",
-  "Argen.Reglas.Transitorias.plazo_t16": "ArgenLEAN/Reglas/Transitorias.lean#L93",
-  "Argen.Reglas.Transitorias.plazo_t3": "ArgenLEAN/Reglas/Transitorias.lean#L78",
-  "Argen.Reglas.Transitorias.plazo_t4": "ArgenLEAN/Reglas/Transitorias.lean#L79",
-  "Argen.Reglas.Transitorias.plazo_t5": "ArgenLEAN/Reglas/Transitorias.lean#L80",
-  "Argen.Reglas.Transitorias.plazo_t6": "ArgenLEAN/Reglas/Transitorias.lean#L81",
-  "Argen.Reglas.Transitorias.plazo_t8": "ArgenLEAN/Reglas/Transitorias.lean#L84",
-  "Argen.Reglas.Transitorias.plazos_calculados": "ArgenLEAN/Reglas/Transitorias.lean#L202",
-  "Argen.Reglas.Transitorias.rige_al_dia_siguiente": "ArgenLEAN/Reglas/Transitorias.lean#L74",
-  "Argen.Reglas.Transitorias.sancion": "ArgenLEAN/Reglas/Transitorias.lean#L69",
-  "Argen.Reglas.Transitorias.sexta_si_hubiera_ley": "ArgenLEAN/Reglas/Transitorias.lean#L231",
-  "Argen.Reglas.Transitorias.solo_la_sexta_incumplida": "ArgenLEAN/Reglas/Transitorias.lean#L221",
-  "Argen.Reglas.Transitorias.tardia": "ArgenLEAN/Reglas/Transitorias.lean#L162",
-  "Argen.Reglas.Transitorias.vigencia": "ArgenLEAN/Reglas/Transitorias.lean#L72",
+  "Argen.Reglas.Transitorias.Ancla": "ArgenLEAN/Reglas/Transitorias.lean#L125",
+  "Argen.Reglas.Transitorias.Ancla.fecha": "ArgenLEAN/Reglas/Transitorias.lean#L130",
+  "Argen.Reglas.Transitorias.Estado": "ArgenLEAN/Reglas/Transitorias.lean#L248",
+  "Argen.Reglas.Transitorias.Estado.nombre": "ArgenLEAN/Reglas/Transitorias.lean#L311",
+  "Argen.Reglas.Transitorias.Fecha": "ArgenLEAN/Reglas/Transitorias.lean#L44",
+  "Argen.Reglas.Transitorias.Fecha.anio": "ArgenLEAN/Reglas/Transitorias.lean#L46",
+  "Argen.Reglas.Transitorias.Fecha.dd": "ArgenLEAN/Reglas/Transitorias.lean#L48",
+  "Argen.Reglas.Transitorias.Fecha.mes": "ArgenLEAN/Reglas/Transitorias.lean#L47",
+  "Argen.Reglas.Transitorias.Hechos.capital": "ArgenLEAN/Reglas/Transitorias.lean#L214",
+  "Argen.Reglas.Transitorias.Hechos.consejoInstalado": "ArgenLEAN/Reglas/Transitorias.lean#L219",
+  "Argen.Reglas.Transitorias.Hechos.coparticipacion": "ArgenLEAN/Reglas/Transitorias.lean#L212",
+  "Argen.Reglas.Transitorias.Hechos.finDelegacion": "ArgenLEAN/Reglas/Transitorias.lean#L217",
+  "Argen.Reglas.Transitorias.Hechos.jefeGobierno": "ArgenLEAN/Reglas/Transitorias.lean#L224",
+  "Argen.Reglas.Transitorias.Hechos.ley24588": "ArgenLEAN/Reglas/Transitorias.lean#L227",
+  "Argen.Reglas.Transitorias.Hechos.ley24747": "ArgenLEAN/Reglas/Transitorias.lean#L208",
+  "Argen.Reglas.Transitorias.Hechos.mandato1994Terminado": "ArgenLEAN/Reglas/Transitorias.lean#L222",
+  "Argen.Reglas.Transitorias.Hechos.poderesCiudad": "ArgenLEAN/Reglas/Transitorias.lean#L225",
+  "Argen.Reglas.Transitorias.Hechos.senado2001": "ArgenLEAN/Reglas/Transitorias.lean#L210",
+  "Argen.Reglas.Transitorias.Hechos.textoOrdenado": "ArgenLEAN/Reglas/Transitorias.lean#L229",
+  "Argen.Reglas.Transitorias.Parte": "ArgenLEAN/Reglas/Transitorias.lean#L235",
+  "Argen.Reglas.Transitorias.Parte.estado": "ArgenLEAN/Reglas/Transitorias.lean#L254",
+  "Argen.Reglas.Transitorias.Parte.estado_estable": "ArgenLEAN/Reglas/Transitorias.lean#L363",
+  "Argen.Reglas.Transitorias.Parte.fecha": "ArgenLEAN/Reglas/Transitorias.lean#L358",
+  "Argen.Reglas.Transitorias.Plazo": "ArgenLEAN/Reglas/Transitorias.lean#L134",
+  "Argen.Reglas.Transitorias.Plazo.texto": "ArgenLEAN/Reglas/Transitorias.lean#L146",
+  "Argen.Reglas.Transitorias.Plazo.vence": "ArgenLEAN/Reglas/Transitorias.lean#L156",
+  "Argen.Reglas.Transitorias.PlazoCitado": "ArgenLEAN/Reglas/Transitorias.lean#L164",
+  "Argen.Reglas.Transitorias.PlazoCitado.ok": "ArgenLEAN/Reglas/Transitorias.lean#L170",
+  "Argen.Reglas.Transitorias.PlazoCitado.vence": "ArgenLEAN/Reglas/Transitorias.lean#L175",
+  "Argen.Reglas.Transitorias.Text.app": "ArgenLEAN/Reglas/Transitorias.lean#L86",
+  "Argen.Reglas.Transitorias.Unidad": "ArgenLEAN/Reglas/Transitorias.lean#L114",
+  "Argen.Reglas.Transitorias.Unidad.texto": "ArgenLEAN/Reglas/Transitorias.lean#L120",
+  "Argen.Reglas.Transitorias.agotadas_son_las_del_porcentaje": "ArgenLEAN/Reglas/Transitorias.lean#L329",
+  "Argen.Reglas.Transitorias.calendario_ok": "ArgenLEAN/Reglas/Transitorias.lean#L67",
+  "Argen.Reglas.Transitorias.coincide_con_hallazgos": "ArgenLEAN/Reglas/Transitorias.lean#L318",
+  "Argen.Reglas.Transitorias.conEstado": "ArgenLEAN/Reglas/Transitorias.lean#L305",
+  "Argen.Reglas.Transitorias.corte": "ArgenLEAN/Reglas/Transitorias.lean#L301",
+  "Argen.Reglas.Transitorias.cumplidas_tarde": "ArgenLEAN/Reglas/Transitorias.lean#L337",
+  "Argen.Reglas.Transitorias.dia": "ArgenLEAN/Reglas/Transitorias.lean#L51",
+  "Argen.Reglas.Transitorias.digitos": "ArgenLEAN/Reglas/Transitorias.lean#L107",
+  "Argen.Reglas.Transitorias.digitosL": "ArgenLEAN/Reglas/Transitorias.lean#L102",
+  "Argen.Reglas.Transitorias.estable": "ArgenLEAN/Reglas/Transitorias.lean#L376",
+  "Argen.Reglas.Transitorias.estado": "ArgenLEAN/Reglas/Transitorias.lean#L265",
+  "Argen.Reglas.Transitorias.estados": "ArgenLEAN/Reglas/Transitorias.lean#L303",
+  "Argen.Reglas.Transitorias.evento_t14": "ArgenLEAN/Reglas/Transitorias.lean#L199",
+  "Argen.Reglas.Transitorias.fechas_antes_de_2011": "ArgenLEAN/Reglas/Transitorias.lean#L374",
+  "Argen.Reglas.Transitorias.hasta_t15": "ArgenLEAN/Reglas/Transitorias.lean#L200",
+  "Argen.Reglas.Transitorias.hasta_t6": "ArgenLEAN/Reglas/Transitorias.lean#L195",
+  "Argen.Reglas.Transitorias.masAnios": "ArgenLEAN/Reglas/Transitorias.lean#L64",
+  "Argen.Reglas.Transitorias.masMeses": "ArgenLEAN/Reglas/Transitorias.lean#L60",
+  "Argen.Reglas.Transitorias.mesNombre": "ArgenLEAN/Reglas/Transitorias.lean#L109",
+  "Argen.Reglas.Transitorias.mientras_t7": "ArgenLEAN/Reglas/Transitorias.lean#L196",
+  "Argen.Reglas.Transitorias.normas": "ArgenLEAN/Reglas/Transitorias.lean#L277",
+  "Argen.Reglas.Transitorias.numeral": "ArgenLEAN/Reglas/Transitorias.lean#L91",
+  "Argen.Reglas.Transitorias.octava_con_o_sin_prorroga": "ArgenLEAN/Reglas/Transitorias.lean#L349",
+  "Argen.Reglas.Transitorias.pT10": "ArgenLEAN/Reglas/Transitorias.lean#L182",
+  "Argen.Reglas.Transitorias.pT11": "ArgenLEAN/Reglas/Transitorias.lean#L183",
+  "Argen.Reglas.Transitorias.pT12": "ArgenLEAN/Reglas/Transitorias.lean#L184",
+  "Argen.Reglas.Transitorias.pT13": "ArgenLEAN/Reglas/Transitorias.lean#L185",
+  "Argen.Reglas.Transitorias.pT15jefe": "ArgenLEAN/Reglas/Transitorias.lean#L186",
+  "Argen.Reglas.Transitorias.pT15ley": "ArgenLEAN/Reglas/Transitorias.lean#L187",
+  "Argen.Reglas.Transitorias.pT16": "ArgenLEAN/Reglas/Transitorias.lean#L188",
+  "Argen.Reglas.Transitorias.pT3": "ArgenLEAN/Reglas/Transitorias.lean#L177",
+  "Argen.Reglas.Transitorias.pT4": "ArgenLEAN/Reglas/Transitorias.lean#L178",
+  "Argen.Reglas.Transitorias.pT5": "ArgenLEAN/Reglas/Transitorias.lean#L179",
+  "Argen.Reglas.Transitorias.pT6": "ArgenLEAN/Reglas/Transitorias.lean#L180",
+  "Argen.Reglas.Transitorias.pT8": "ArgenLEAN/Reglas/Transitorias.lean#L181",
+  "Argen.Reglas.Transitorias.permanente_t1": "ArgenLEAN/Reglas/Transitorias.lean#L201",
+  "Argen.Reglas.Transitorias.piso_t2": "ArgenLEAN/Reglas/Transitorias.lean#L202",
+  "Argen.Reglas.Transitorias.plazosCitados": "ArgenLEAN/Reglas/Transitorias.lean#L190",
+  "Argen.Reglas.Transitorias.plazos_calculados": "ArgenLEAN/Reglas/Transitorias.lean#L323",
+  "Argen.Reglas.Transitorias.plazos_ok": "ArgenLEAN/Reglas/Transitorias.lean#L193",
+  "Argen.Reglas.Transitorias.rige_al_dia_siguiente": "ArgenLEAN/Reglas/Transitorias.lean#L79",
+  "Argen.Reglas.Transitorias.sancion": "ArgenLEAN/Reglas/Transitorias.lean#L74",
+  "Argen.Reglas.Transitorias.sexta_si_hubiera_ley": "ArgenLEAN/Reglas/Transitorias.lean#L343",
+  "Argen.Reglas.Transitorias.sin_plazo_t9": "ArgenLEAN/Reglas/Transitorias.lean#L198",
+  "Argen.Reglas.Transitorias.solo_la_sexta_incumplida": "ArgenLEAN/Reglas/Transitorias.lean#L333",
+  "Argen.Reglas.Transitorias.tardia": "ArgenLEAN/Reglas/Transitorias.lean#L272",
+  "Argen.Reglas.Transitorias.vigencia": "ArgenLEAN/Reglas/Transitorias.lean#L77",
   "Argen.Reglas.Umbral": "ArgenLEAN/Reglas/Umbral.lean#L37",
   "Argen.Reglas.Umbral.aprueba": "ArgenLEAN/Reglas/Umbral.lean#L97",
   "Argen.Reglas.Umbral.baseDe": "ArgenLEAN/Reglas/Umbral.lean#L84",
@@ -788,6 +800,7 @@
   "Argen.Reglas.citadas": "ArgenLEAN/Reglas/Clausulas.lean#L153",
   "Argen.Reglas.clasificar": "ArgenLEAN/Reglas/Clausulas.lean#L40",
   "Argen.Reglas.clausulas": "ArgenLEAN/Reglas/Clausulas.lean#L150",
+  "Argen.Reglas.cobertura": "ArgenLEAN/Reglas/Clausulas.lean#L178",
   "Argen.Reglas.congreso_calla_dnu_sigue": "ArgenLEAN/Reglas/Procedimiento.lean#L125",
   "Argen.Reglas.congreso_calla_no_hay_ley": "ArgenLEAN/Reglas/Procedimiento.lean#L88",
   "Argen.Reglas.congreso_expreso": "ArgenLEAN/Reglas/Procedimiento.lean#L37",
@@ -822,7 +835,9 @@
   "Argen.Reglas.leyes_conecta": "ArgenLEAN/Reglas/Conexion.lean#L134",
   "Argen.Reglas.leyes_umbrales": "ArgenLEAN/Reglas/Conexion.lean#L127",
   "Argen.Reglas.materias_del_texto": "ArgenLEAN/Reglas/Excepciones.lean#L62",
+  "Argen.Reglas.noClasificadas": "ArgenLEAN/Reglas/Clausulas.lean#L175",
   "Argen.Reglas.nunca_hace_falta_aprobar": "ArgenLEAN/Reglas/Procedimiento.lean#L141",
+  "Argen.Reglas.palabrasMayoria": "ArgenLEAN/Reglas/Clausulas.lean#L172",
   "Argen.Reglas.pena_menor_nunca": "ArgenLEAN/Reglas/Excepciones.lean#L168",
   "Argen.Reglas.plazoEjecutivo": "ArgenLEAN/Reglas/Procedimiento.lean#L54",
   "Argen.Reglas.presentes_mas_facil": "ArgenLEAN/Reglas/Umbral.lean#L119",
@@ -833,7 +848,7 @@
   "Argen.Reglas.reglasArresto": "ArgenLEAN/Reglas/Excepciones.lean#L154",
   "Argen.Reglas.reglasDNU": "ArgenLEAN/Reglas/Excepciones.lean#L74",
   "Argen.Reglas.reglasDelegacion": "ArgenLEAN/Reglas/Excepciones.lean#L120",
-  "Argen.Reglas.sin_calificar": "ArgenLEAN/Reglas/Clausulas.lean#L164",
+  "Argen.Reglas.sin_calificar": "ArgenLEAN/Reglas/Clausulas.lean#L183",
   "Argen.Reglas.sin_flagrancia_nunca": "ArgenLEAN/Reglas/Excepciones.lean#L163",
   "Argen.Reglas.sin_insistencia_tacita": "ArgenLEAN/Reglas/Procedimiento.lean#L105",
   "Argen.Reglas.sin_plazo_nunca": "ArgenLEAN/Reglas/Excepciones.lean#L126",
@@ -841,7 +856,7 @@
   "Argen.Reglas.totalidad_basta": "ArgenLEAN/Reglas/Umbral.lean#L110",
   "Argen.Reglas.tratados_umbrales": "ArgenLEAN/Reglas/Conexion.lean#L140",
   "Argen.Reglas.tributaria_nunca": "ArgenLEAN/Reglas/Excepciones.lean#L84",
-  "Argen.Reglas.umbrales_distintos": "ArgenLEAN/Reglas/Clausulas.lean#L161",
+  "Argen.Reglas.umbrales_distintos": "ArgenLEAN/Reglas/Clausulas.lean#L162",
   "Argen.Reglas.un_rechazo_depende": "ArgenLEAN/Reglas/Procedimiento.lean#L136",
   "Argen.Reglas.urgencia_decide": "ArgenLEAN/Reglas/Excepciones.lean#L100",
   "Argen.Reglas.veto_172_siempre": "ArgenLEAN/Reglas/Conexion.lean#L95",
@@ -1662,13 +1677,13 @@
    "enunciado": ": (constitution.filter (fun a => a.speaks law!\"jurados\")).map (·.id) = [\"24\", \"75\", \"118\"]",
    "explicacion": "Lean recorre las 148 disposiciones y prueba que «jurados» aparece exactamente en los arts. 24, 75 y 118, y en ninguna otra disposición. El juicio por jurados se promete tres veces desde 1853 y nunca se implementó en la justicia federal.",
    "lean": "theorem aparece0 : (constitution.filter (fun a => a.speaks law!\"jurados\")).map (·.id) = [\"24\", \"75\", \"118\"] := by decide +kernel",
-   "linea": 102,
+   "linea": 106,
    "modelo": null,
    "nombre": "Argen.Hallazgos.aparece0",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L102"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L106"
   },
   "Argen.Hallazgos.aparece1": {
    "alcance": "concreto",
@@ -1685,13 +1700,13 @@
    "enunciado": ": (constitution.filter (fun a => a.speaks law!\"estado de sitio\")).map (·.id) = [\"23\", \"43\", \"61\", \"75\", \"99\"]",
    "explicacion": "Lean recorre las 148 disposiciones y prueba que «estado de sitio» aparece exactamente en los arts. 23, 43, 61, 75 y 99, y en ninguna otra disposición. El estado de sitio aparece en cinco artículos, ninguno con un plazo máximo.",
    "lean": "theorem aparece1 : (constitution.filter (fun a => a.speaks law!\"estado de sitio\")).map (·.id) = [\"23\", \"43\", \"61\", \"75\", \"99\"] := by decide +kernel",
-   "linea": 105,
+   "linea": 109,
    "modelo": null,
    "nombre": "Argen.Hallazgos.aparece1",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L105"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L109"
   },
   "Argen.Hallazgos.aparece2": {
    "alcance": "concreto",
@@ -1704,13 +1719,13 @@
    "enunciado": ": (constitution.filter (fun a => a.speaks law!\"pesos fuertes\")).map (·.id) = [\"55\"]",
    "explicacion": "Lean recorre las 148 disposiciones y prueba que «pesos fuertes» aparece exactamente en el art. 55, y en ninguna otra disposición. Única mención de una moneda: el peso fuerte, extinguido en 1881.",
    "lean": "theorem aparece2 : (constitution.filter (fun a => a.speaks law!\"pesos fuertes\")).map (·.id) = [\"55\"] := by decide +kernel",
-   "linea": 108,
+   "linea": 112,
    "modelo": null,
    "nombre": "Argen.Hallazgos.aparece2",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L108"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L112"
   },
   "Argen.Hallazgos.aparece3": {
    "alcance": "concreto",
@@ -1723,13 +1738,13 @@
    "enunciado": ": (constitution.filter (fun a => a.speaks law!\"esclavos\")).map (·.id) = [\"15\"]",
    "explicacion": "Lean recorre las 148 disposiciones y prueba que «esclavos» aparece exactamente en el art. 15, y en ninguna otra disposición. La esclavitud sigue en el texto.",
    "lean": "theorem aparece3 : (constitution.filter (fun a => a.speaks law!\"esclavos\")).map (·.id) = [\"15\"] := by decide +kernel",
-   "linea": 111,
+   "linea": 115,
    "modelo": null,
    "nombre": "Argen.Hallazgos.aparece3",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L111"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L115"
   },
   "Argen.Hallazgos.aparece4": {
    "alcance": "concreto",
@@ -1752,13 +1767,13 @@
    "enunciado": ": (constitution.filter (fun a => a.speaks law!\"República\")).map (·.id) = [\"3\", \"10\", \"15\", \"20\", \"23\", \"35\", \"61\", \"75\", \"118\", \"120\", \"T12\"]",
    "explicacion": "Lean recorre las 148 disposiciones y prueba que «República» aparece exactamente en el art. 3, el art. 10, el art. 15, el art. 20, el art. 23, el art. 35, el art. 61, el art. 75, el art. 118, el art. 120 y la disposición transitoria 12, y en ninguna otra disposición. El art. 35 admite tres nombres; la Constitución usa \"Nación\" y en once disposiciones \"República\".",
    "lean": "theorem aparece4 : (constitution.filter (fun a => a.speaks law!\"República\")).map (·.id) = [\"3\", \"10\", \"15\", \"20\", \"23\", \"35\", \"61\", \"75\", \"118\", \"120\", \"T12\"] := by decide +kernel",
-   "linea": 114,
+   "linea": 118,
    "modelo": null,
    "nombre": "Argen.Hallazgos.aparece4",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L114"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L118"
   },
   "Argen.Hallazgos.art126_sin_trabajo": {
    "alcance": "concreto",
@@ -1771,13 +1786,13 @@
    "enunciado": "a126 lacks \"Trabajo\"",
    "explicacion": "Prueba que la frase «Trabajo» no aparece en ningún lugar del art. 126. El art. 126 no prohíbe a las provincias un código del trabajo.",
    "lean": "absent art126_sin_trabajo : a126 lacks \"Trabajo\"",
-   "linea": 188,
+   "linea": 192,
    "modelo": null,
    "nombre": "Argen.Hallazgos.art126_sin_trabajo",
    "prueba": "El comando absent recorre el texto entero del artículo y el kernel verifica que la frase no aparece en ninguna posición.",
    "seccion": "Citas con lectura",
    "tipo": "absent",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L188"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L192"
   },
   "Argen.Hallazgos.art30_sin_totalidad": {
    "alcance": "concreto",
@@ -1790,13 +1805,13 @@
    "enunciado": "a30 lacks \"totalidad\"",
    "explicacion": "Prueba que la frase «totalidad» no aparece en ningún lugar del art. 30. El art. 30 no dice 'totalidad'; el art. 75 sí.",
    "lean": "absent art30_sin_totalidad : a30 lacks \"totalidad\"",
-   "linea": 185,
+   "linea": 189,
    "modelo": null,
    "nombre": "Argen.Hallazgos.art30_sin_totalidad",
    "prueba": "El comando absent recorre el texto entero del artículo y el kernel verifica que la frase no aparece en ninguna posición.",
    "seccion": "Citas con lectura",
    "tipo": "absent",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L185"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L189"
   },
   "Argen.Hallazgos.bytes_fragmentos": {
    "alcance": "concreto",
@@ -1824,13 +1839,13 @@
    "enunciado": ": (transitoriasAgotadas.map (·.text.len)).sum = 6304",
    "explicacion": "Las 13 disposiciones transitorias que marcamos como agotadas suman 6304 bytes. La sexta (coparticipación) no se cuenta: está incumplida.",
    "lean": "theorem bytes_transitorias : (transitoriasAgotadas.map (·.text.len)).sum = 6304 := by decide +kernel",
-   "linea": 55,
+   "linea": 59,
    "modelo": null,
    "nombre": "Argen.Hallazgos.bytes_transitorias",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Disposiciones transitorias agotadas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L55"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L59"
   },
   "Argen.Hallazgos.cita0": {
    "alcance": "concreto",
@@ -1843,13 +1858,13 @@
    "enunciado": "a30 says \"dos terceras partes, al menos, de sus miembros\"",
    "explicacion": "Prueba que el art. 30 contiene, letra por letra, la frase «dos terceras partes, al menos, de sus miembros». Reforma constitucional: no dice si son los presentes, la totalidad o el Congreso reunido. Desde 1860 se discute.",
    "lean": "cite cita0 : a30 says \"dos terceras partes, al menos, de sus miembros\"",
-   "linea": 119,
+   "linea": 123,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita0",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L119"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L123"
   },
   "Argen.Hallazgos.cita1": {
    "alcance": "concreto",
@@ -1862,13 +1877,13 @@
    "enunciado": "a75 says \"dos terceras partes de la totalidad de los miembros de cada Cámara\"",
    "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «dos terceras partes de la totalidad de los miembros de cada Cámara». Cuando la Constitución quiere decir 'totalidad', lo dice (art. 75 inc. 22). El art. 30 no lo dice.",
    "lean": "cite cita1 : a75 says \"dos terceras partes de la totalidad de los miembros de cada Cámara\"",
-   "linea": 122,
+   "linea": 126,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita1",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L122"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L126"
   },
   "Argen.Hallazgos.cita10": {
    "alcance": "concreto",
@@ -1881,13 +1896,13 @@
    "enunciado": "a89 says \"las demás calidades exigidas para ser elegido senador\"",
    "explicacion": "Prueba que el art. 89 contiene, letra por letra, la frase «las demás calidades exigidas para ser elegido senador». Por remisión al art. 55, la renta en pesos fuertes también se exige al presidente.",
    "lean": "cite cita10 : a89 says \"las demás calidades exigidas para ser elegido senador\"",
-   "linea": 149,
+   "linea": 153,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita10",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L149"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L153"
   },
   "Argen.Hallazgos.cita11": {
    "alcance": "concreto",
@@ -1900,13 +1915,13 @@
    "enunciado": "a75 says \"Códigos Civil, Comercial, Penal, de Minería, y del Trabajo y Seguridad Social\"",
    "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «Códigos Civil, Comercial, Penal, de Minería, y del Trabajo y Seguridad Social». El Congreso dicta cinco códigos (art. 75 inc. 12)...",
    "lean": "cite cita11 : a75 says \"Códigos Civil, Comercial, Penal, de Minería, y del Trabajo y Seguridad Social\"",
-   "linea": 152,
+   "linea": 156,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita11",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L152"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L156"
   },
   "Argen.Hallazgos.cita12": {
    "alcance": "concreto",
@@ -1919,13 +1934,13 @@
    "enunciado": "a126 says \"Códigos Civil, Comercial, Penal y de Minería\"",
    "explicacion": "Prueba que el art. 126 contiene, letra por letra, la frase «Códigos Civil, Comercial, Penal y de Minería». ...pero a las provincias solo se les prohíbe dictar cuatro (art. 126): el de Trabajo y Seguridad Social no figura. Además, desde 2015 el Civil y el Comercial son un solo código.",
    "lean": "cite cita12 : a126 says \"Códigos Civil, Comercial, Penal y de Minería\"",
-   "linea": 155,
+   "linea": 159,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita12",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L155"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L159"
   },
   "Argen.Hallazgos.cita13": {
    "alcance": "concreto",
@@ -1938,13 +1953,13 @@
    "enunciado": "a99 says \"por un término limitado\"",
    "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «por un término limitado». El estado de sitio es 'por un término limitado', sin número.",
    "lean": "cite cita13 : a99 says \"por un término limitado\"",
-   "linea": 158,
+   "linea": 162,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita13",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L158"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L162"
   },
   "Argen.Hallazgos.cita14": {
    "alcance": "concreto",
@@ -1957,13 +1972,13 @@
    "enunciado": "a69 says \"pena de muerte\"",
    "explicacion": "Prueba que el art. 69 contiene, letra por letra, la frase «pena de muerte». Inmunidad de arresto salvo flagrancia en crimen con 'pena de muerte', abolida en Argentina en 2008.",
    "lean": "cite cita14 : a69 says \"pena de muerte\"",
-   "linea": 161,
+   "linea": 165,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita14",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L161"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L165"
   },
   "Argen.Hallazgos.cita15": {
    "alcance": "concreto",
@@ -1976,13 +1991,13 @@
    "enunciado": "a25 says \"fomentará la inmigración europea\"",
    "explicacion": "Prueba que el art. 25 contiene, letra por letra, la frase «fomentará la inmigración europea». Preferencia por la inmigración europea.",
    "lean": "cite cita15 : a25 says \"fomentará la inmigración europea\"",
-   "linea": 164,
+   "linea": 168,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita15",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L164"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L168"
   },
   "Argen.Hallazgos.cita16": {
    "alcance": "concreto",
@@ -1995,13 +2010,13 @@
    "enunciado": "a2 says \"sostiene el culto católico apostólico romano\"",
    "explicacion": "Prueba que el art. 2 contiene, letra por letra, la frase «sostiene el culto católico apostólico romano». Sostén del culto católico.",
    "lean": "cite cita16 : a2 says \"sostiene el culto católico apostólico romano\"",
-   "linea": 167,
+   "linea": 171,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita16",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L167"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L171"
   },
   "Argen.Hallazgos.cita17": {
    "alcance": "concreto",
@@ -2014,13 +2029,13 @@
    "enunciado": "a73 says \"Los eclesiásticos regulares no pueden ser miembros del Congreso\"",
    "explicacion": "Prueba que el art. 73 contiene, letra por letra, la frase «Los eclesiásticos regulares no pueden ser miembros del Congreso». Inhabilidad de los religiosos de órdenes.",
    "lean": "cite cita17 : a73 says \"Los eclesiásticos regulares no pueden ser miembros del Congreso\"",
-   "linea": 170,
+   "linea": 174,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita17",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L170"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L174"
   },
   "Argen.Hallazgos.cita18": {
    "alcance": "concreto",
@@ -2033,13 +2048,13 @@
    "enunciado": "a21 says \"Todo ciudadano argentino está obligado a armarse\"",
    "explicacion": "Prueba que el art. 21 contiene, letra por letra, la frase «Todo ciudadano argentino está obligado a armarse». Servicio de armas obligatorio; el servicio militar obligatorio se suspendió en 1994.",
    "lean": "cite cita18 : a21 says \"Todo ciudadano argentino está obligado a armarse\"",
-   "linea": 173,
+   "linea": 177,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita18",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L173"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L177"
   },
   "Argen.Hallazgos.cita19": {
    "alcance": "concreto",
@@ -2052,13 +2067,13 @@
    "enunciado": "a24 says \"el establecimiento del juicio por jurados\"",
    "explicacion": "Prueba que el art. 24 contiene, letra por letra, la frase «el establecimiento del juicio por jurados». Mandato al Congreso de 1853, incumplido a nivel federal.",
    "lean": "cite cita19 : a24 says \"el establecimiento del juicio por jurados\"",
-   "linea": 176,
+   "linea": 180,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita19",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L176"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L180"
   },
   "Argen.Hallazgos.cita2": {
    "alcance": "concreto",
@@ -2071,13 +2086,13 @@
    "enunciado": "a83 says \"mayoría de dos tercios de votos\"",
    "explicacion": "Prueba que el art. 83 contiene, letra por letra, la frase «mayoría de dos tercios de votos». Insistencia contra el veto: dos tercios de votos, no de miembros.",
    "lean": "cite cita2 : a83 says \"mayoría de dos tercios de votos\"",
-   "linea": 125,
+   "linea": 129,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita2",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L125"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L129"
   },
   "Argen.Hallazgos.cita20": {
    "alcance": "concreto",
@@ -2090,13 +2105,13 @@
    "enunciado": "t6 says \"antes de la finalización del año 1996\"",
    "explicacion": "Prueba que la disposición transitoria 6 contiene, letra por letra, la frase «antes de la finalización del año 1996». Plazo vencido para la ley de coparticipación.",
    "lean": "cite cita20 : t6 says \"antes de la finalización del año 1996\"",
-   "linea": 179,
+   "linea": 183,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita20",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L179"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L183"
   },
   "Argen.Hallazgos.cita21": {
    "alcance": "concreto",
@@ -2109,13 +2124,13 @@
    "enunciado": "t15 says \"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.\"",
    "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.». Se eligió en 1996.",
    "lean": "cite cita21 : t15 says \"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.\"",
-   "linea": 182,
+   "linea": 186,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita21",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L182"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L186"
   },
   "Argen.Hallazgos.cita3": {
    "alcance": "concreto",
@@ -2128,13 +2143,13 @@
    "enunciado": "a82 says \"se excluye, en todos los casos, la sanción tácita o ficta\"",
    "explicacion": "Prueba que el art. 82 contiene, letra por letra, la frase «se excluye, en todos los casos, la sanción tácita o ficta». Pero un DNU sigue vigente mientras ambas Cámaras no lo rechacen (Ley 26.122, art. 24).",
    "lean": "cite cita3 : a82 says \"se excluye, en todos los casos, la sanción tácita o ficta\"",
-   "linea": 128,
+   "linea": 132,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita3",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L128"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L132"
   },
   "Argen.Hallazgos.cita4": {
    "alcance": "concreto",
@@ -2147,13 +2162,13 @@
    "enunciado": "a99 says \"materia penal, tributaria, electoral o de régimen de los partidos políticos\"",
    "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «materia penal, tributaria, electoral o de régimen de los partidos políticos». Materias prohibidas para los DNU.",
    "lean": "cite cita4 : a99 says \"materia penal, tributaria, electoral o de régimen de los partidos políticos\"",
-   "linea": 131,
+   "linea": 135,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita4",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L131"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L135"
   },
   "Argen.Hallazgos.cita5": {
    "alcance": "concreto",
@@ -2166,13 +2181,13 @@
    "enunciado": "a97 says \"más del cuarenta y cinco por ciento de los votos afirmativos válidamente emitidos\"",
    "explicacion": "Prueba que el art. 97 contiene, letra por letra, la frase «más del cuarenta y cinco por ciento de los votos afirmativos válidamente emitidos». Primera vuelta: más del 45 %.",
    "lean": "cite cita5 : a97 says \"más del cuarenta y cinco por ciento de los votos afirmativos válidamente emitidos\"",
-   "linea": 134,
+   "linea": 138,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita5",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L134"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L138"
   },
   "Argen.Hallazgos.cita6": {
    "alcance": "concreto",
@@ -2185,13 +2200,13 @@
    "enunciado": "a98 says \"una diferencia mayor de diez puntos porcentuales\"",
    "explicacion": "Prueba que el art. 98 contiene, letra por letra, la frase «una diferencia mayor de diez puntos porcentuales». Primera vuelta con 40 %: diez puntos de ventaja estrictos.",
    "lean": "cite cita6 : a98 says \"una diferencia mayor de diez puntos porcentuales\"",
-   "linea": 137,
+   "linea": 141,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita6",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L137"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L141"
   },
   "Argen.Hallazgos.cita7": {
    "alcance": "concreto",
@@ -2204,13 +2219,13 @@
    "enunciado": "a90 says \"por un solo período consecutivo\"",
    "explicacion": "Prueba que el art. 90 contiene, letra por letra, la frase «por un solo período consecutivo». Reelección: un período consecutivo, sin tope total.",
    "lean": "cite cita7 : a90 says \"por un solo período consecutivo\"",
-   "linea": 140,
+   "linea": 144,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita7",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L140"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L144"
   },
   "Argen.Hallazgos.cita8": {
    "alcance": "concreto",
@@ -2223,13 +2238,13 @@
    "enunciado": "a54 says \"correspondiendo dos bancas al partido político que obtenga el mayor número de votos\"",
    "explicacion": "Prueba que el art. 54 contiene, letra por letra, la frase «correspondiendo dos bancas al partido político que obtenga el mayor número de votos». Dos bancas al primero, una al segundo.",
    "lean": "cite cita8 : a54 says \"correspondiendo dos bancas al partido político que obtenga el mayor número de votos\"",
-   "linea": 143,
+   "linea": 147,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita8",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L143"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L147"
   },
   "Argen.Hallazgos.cita9": {
    "alcance": "concreto",
@@ -2242,13 +2257,13 @@
    "enunciado": "a45 says \"uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos\"",
    "explicacion": "Prueba que el art. 45 contiene, letra por letra, la frase «uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos». Con el censo 2022 la letra da 1395 diputados; hay 257.",
    "lean": "cite cita9 : a45 says \"uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos\"",
-   "linea": 146,
+   "linea": 150,
    "modelo": null,
    "nombre": "Argen.Hallazgos.cita9",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L146"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L150"
   },
   "Argen.Hallazgos.errata0": {
    "alcance": "concreto",
@@ -2262,13 +2277,13 @@
    "enunciado": ": Says t11 (law!\"Undécimo.\") ∧ t11.speaks (law!\"Undécima.\") = false ∧ Says t12 (law!\"Duodécima.\")",
    "explicacion": "Prueba que la disposición transitoria 11 dice «Undécimo.» y no «Undécima.». Las otras 16 transitorias usan el femenino (Primera, Segunda...). La undécima dice 'Undécimo'.",
    "lean": "theorem errata0 : Says t11 (law!\"Undécimo.\") ∧ t11.speaks (law!\"Undécima.\") = false ∧ Says t12 (law!\"Duodécima.\") :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel, Article.speaks_iff.mp (by decide +kernel)⟩",
-   "linea": 205,
+   "linea": 209,
    "modelo": null,
    "nombre": "Argen.Hallazgos.errata0",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Erratas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L205"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L209"
   },
   "Argen.Hallazgos.errata1": {
    "alcance": "concreto",
@@ -2282,13 +2297,13 @@
    "enunciado": ": Says a123 (law!\"Artículo 5° \") ∧ a123.speaks (law!\"Artículo 5º \") = false ∧ Says a17 (law!\"Artículo 4º\")",
    "explicacion": "Prueba que el art. 123 dice «Artículo 5° » y no «Artículo 5º ». Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA), que es el que usan la remisión del art. 17 («Artículo 4º») y los encabezados de los arts. 1 a 9.",
    "lean": "theorem errata1 : Says a123 (law!\"Artículo 5° \") ∧ a123.speaks (law!\"Artículo 5º \") = false ∧ Says a17 (law!\"Artículo 4º\") :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel, Article.speaks_iff.mp (by decide +kernel)⟩",
-   "linea": 209,
+   "linea": 213,
    "modelo": null,
    "nombre": "Argen.Hallazgos.errata1",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Erratas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L209"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L213"
   },
   "Argen.Hallazgos.errata2": {
    "alcance": "concreto",
@@ -2301,13 +2316,13 @@
    "enunciado": ": Says t15 (law!\"de esta Constitución\\nHasta tanto\") ∧ t15.speaks (law!\"de esta Constitución.\\nHasta tanto\") = false",
    "explicacion": "Prueba que la disposición transitoria 15 dice «de esta Constitución\\nHasta tanto» y no «de esta Constitución.\\nHasta tanto». Falta el punto final del tercer párrafo.",
    "lean": "theorem errata2 : Says t15 (law!\"de esta Constitución\\nHasta tanto\") ∧ t15.speaks (law!\"de esta Constitución.\\nHasta tanto\") = false :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩",
-   "linea": 213,
+   "linea": 217,
    "modelo": null,
    "nombre": "Argen.Hallazgos.errata2",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Erratas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L213"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L217"
   },
   "Argen.Hallazgos.errata3": {
    "alcance": "concreto",
@@ -2320,13 +2335,13 @@
    "enunciado": ": Says t12 (law!\"el 8 de julio de 1995 hasta esa fecha\") ∧ t12.speaks (law!\"el 8 de julio de 1995; hasta esa fecha\") = false",
    "explicacion": "Prueba que la disposición transitoria 12 dice «el 8 de julio de 1995 hasta esa fecha» y no «el 8 de julio de 1995; hasta esa fecha». Falta puntuación entre dos oraciones.",
    "lean": "theorem errata3 : Says t12 (law!\"el 8 de julio de 1995 hasta esa fecha\") ∧ t12.speaks (law!\"el 8 de julio de 1995; hasta esa fecha\") = false :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩",
-   "linea": 217,
+   "linea": 221,
    "modelo": null,
    "nombre": "Argen.Hallazgos.errata3",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Erratas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L217"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L221"
   },
   "Argen.Hallazgos.errata4": {
    "alcance": "concreto",
@@ -2339,13 +2354,13 @@
    "enunciado": ": Says a75 (law!\"la totalidad da los miembros\") ∧ Says a75 (law!\"la totalidad de los miembros\")",
    "explicacion": "Prueba que el art. 75 dice «la totalidad da los miembros» y no «la totalidad de los miembros». Inc. 24, denuncia de tratados de integración: «da» en lugar de «de». Las otras seis veces el art. 75 dice «de los miembros».",
    "lean": "theorem errata4 : Says a75 (law!\"la totalidad da los miembros\") ∧ Says a75 (law!\"la totalidad de los miembros\") :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), Article.speaks_iff.mp (by decide +kernel)⟩",
-   "linea": 221,
+   "linea": 225,
    "modelo": null,
    "nombre": "Argen.Hallazgos.errata4",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Erratas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L221"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L225"
   },
   "Argen.Hallazgos.errata_t16_sin_punto": {
    "alcance": "concreto",
@@ -2358,13 +2373,13 @@
    "enunciado": ": t16.text.slice (t16.text.len - 1) 1 ≠ law!\".\"",
    "explicacion": "La disposición transitoria decimosexta termina sin punto final: el último carácter del texto no es un punto.",
    "lean": "theorem errata_t16_sin_punto : t16.text.slice (t16.text.len - 1) 1 ≠ law!\".\" := by decide +kernel",
-   "linea": 225,
+   "linea": 229,
    "modelo": null,
    "nombre": "Argen.Hallazgos.errata_t16_sin_punto",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Erratas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L225"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L229"
   },
   "Argen.Hallazgos.fragmentos_estan": {
    "alcance": "concreto",
@@ -2525,13 +2540,13 @@
    "enunciado": ": ((fragmentosMuertos.map (·.2.len)).sum + (transitoriasAgotadas.map (·.text.len)).sum) * 1000 / (constitution.map (·.text.len)).sum = 96",
    "explicacion": "Fragmentos muertos más transitorias agotadas son 96 de cada 1000 bytes (9,6 %). La cuenta usa las dos sumas anteriores; qué cuenta como muerto lo decidimos nosotros.",
    "lean": "theorem por_mil_muerto :\n    ((fragmentosMuertos.map (·.2.len)).sum + (transitoriasAgotadas.map (·.text.len)).sum) * 1000\n      / (constitution.map (·.text.len)).sum = 96 := by\n  rw [bytes_fragmentos, bytes_transitorias, total_bytes]",
-   "linea": 62,
+   "linea": 66,
    "modelo": null,
    "nombre": "Argen.Hallazgos.por_mil_muerto",
    "prueba": "La prueba combina pasos estándar de Lean; ver el código.",
    "seccion": "Disposiciones transitorias agotadas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L62"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L66"
   },
   "Argen.Hallazgos.redundancia0": {
    "alcance": "concreto",
@@ -2545,13 +2560,13 @@
    "enunciado": ": Says a60 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\") ∧ Says a115 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\")",
    "explicacion": "Prueba que la misma frase, «sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios», está escrita en el art. 60 y otra vez en el art. 115. Efecto del juicio político (art. 60) y del jurado de enjuiciamiento (art. 115): la misma frase dos veces.",
    "lean": "theorem redundancia0 : Says a60 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\") ∧ Says a115 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 70,
+   "linea": 74,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia0",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L70"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L74"
   },
   "Argen.Hallazgos.redundancia1": {
    "alcance": "concreto",
@@ -2565,13 +2580,13 @@
    "enunciado": ": Says a48 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\") ∧ Says a55 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\")",
    "explicacion": "Prueba que la misma frase, «y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.», está escrita en el art. 48 y otra vez en el art. 55. Requisito de origen o residencia, idéntico para diputados y senadores.",
    "lean": "theorem redundancia1 : Says a48 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\") ∧ Says a55 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 74,
+   "linea": 78,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia1",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L74"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L78"
   },
   "Argen.Hallazgos.redundancia2": {
    "alcance": "concreto",
@@ -2585,13 +2600,13 @@
    "enunciado": ": Says a100 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\") ∧ Says a104 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\")",
    "explicacion": "Prueba que la misma frase, «una memoria detallada del estado de la Nación en lo relativo a los negocios de», está escrita en el art. 100 y otra vez en el art. 104. La memoria anual de los ministros: art. 104 (1853) y art. 100 inc. 10 (1994) la piden dos veces.",
    "lean": "theorem redundancia2 : Says a100 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\") ∧ Says a104 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 78,
+   "linea": 82,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia2",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L78"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L82"
   },
   "Argen.Hallazgos.redundancia3": {
    "alcance": "concreto",
@@ -2605,13 +2620,13 @@
    "enunciado": ": Says a100 (law!\"pero no votar.\") ∧ Says a106 (law!\"pero no votar.\")",
    "explicacion": "Prueba que la misma frase, «pero no votar.», está escrita en el art. 100 y otra vez en el art. 106. Ministros y jefe de gabinete pueden ir al Congreso y debatir sin votar: art. 106 (1853) y art. 100 inc. 9 (1994).",
    "lean": "theorem redundancia3 : Says a100 (law!\"pero no votar.\") ∧ Says a106 (law!\"pero no votar.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 82,
+   "linea": 86,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia3",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L82"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L86"
   },
   "Argen.Hallazgos.redundancia4": {
    "alcance": "concreto",
@@ -2625,13 +2640,13 @@
    "enunciado": ": Says a99 (law!\"a consideración de la Comisión Bicameral Permanente\") ∧ Says a100 (law!\"a consideración de la Comisión Bicameral Permanente\")",
    "explicacion": "Prueba que la misma frase, «a consideración de la Comisión Bicameral Permanente», está escrita en el art. 99 y otra vez en el art. 100. El trámite de los DNU se describe en el art. 99 inc. 3 y otra vez en el art. 100 inc. 13.",
    "lean": "theorem redundancia4 : Says a99 (law!\"a consideración de la Comisión Bicameral Permanente\") ∧ Says a100 (law!\"a consideración de la Comisión Bicameral Permanente\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 86,
+   "linea": 90,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia4",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L86"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L90"
   },
   "Argen.Hallazgos.redundancia5": {
    "alcance": "concreto",
@@ -2645,13 +2660,13 @@
    "enunciado": ": Says a75 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\") ∧ Says a125 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\")",
    "explicacion": "Prueba que la misma frase, «la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad», está escrita en el art. 75 y otra vez en el art. 125. El programa económico de 1853 (ferrocarriles, canales, colonización) está dos veces: para la Nación y para las provincias.",
    "lean": "theorem redundancia5 : Says a75 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\") ∧ Says a125 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 90,
+   "linea": 94,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia5",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L90"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L94"
   },
   "Argen.Hallazgos.redundancia6": {
    "alcance": "concreto",
@@ -2665,13 +2680,13 @@
    "enunciado": ": Says a81 (law!\"podrá repetirse en las sesiones de aquel año.\") ∧ Says a83 (law!\"podrá repetirse en las sesiones de aquel año.\")",
    "explicacion": "Prueba que la misma frase, «podrá repetirse en las sesiones de aquel año.», está escrita en el art. 81 y otra vez en el art. 83. Regla de no repetir un proyecto rechazado en el mismo año.",
    "lean": "theorem redundancia6 : Says a81 (law!\"podrá repetirse en las sesiones de aquel año.\") ∧ Says a83 (law!\"podrá repetirse en las sesiones de aquel año.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 94,
+   "linea": 98,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia6",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L94"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L98"
   },
   "Argen.Hallazgos.redundancia7": {
    "alcance": "concreto",
@@ -2685,13 +2700,13 @@
    "enunciado": ": Says a97 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\") ∧ Says a98 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\")",
    "explicacion": "Prueba que la misma frase, «sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.», está escrita en el art. 97 y otra vez en el art. 98. Los dos supuestos de victoria en primera vuelta repiten la misma consecuencia.",
    "lean": "theorem redundancia7 : Says a97 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\") ∧ Says a98 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
-   "linea": 98,
+   "linea": 102,
    "modelo": null,
    "nombre": "Argen.Hallazgos.redundancia7",
    "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
    "seccion": "Redundancias",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L98"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L102"
   },
   "Argen.Hallazgos.sitio_75_29": {
    "alcance": "concreto",
@@ -2704,13 +2719,13 @@
    "enunciado": "a75 inc 29 says \"estado de sitio\"",
    "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «estado de sitio». Esos incisos sí hablan del estado de sitio.",
    "lean": "cite sitio_75_29 : a75 inc 29 says \"estado de sitio\"",
-   "linea": 198,
+   "linea": 202,
    "modelo": null,
    "nombre": "Argen.Hallazgos.sitio_75_29",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L198"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L202"
   },
   "Argen.Hallazgos.sitio_99_16": {
    "alcance": "concreto",
@@ -2723,13 +2738,13 @@
    "enunciado": "a99 inc 16 says \"estado de sitio\"",
    "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «estado de sitio».",
    "lean": "cite sitio_99_16 : a99 inc 16 says \"estado de sitio\"",
-   "linea": 200,
+   "linea": 204,
    "modelo": null,
    "nombre": "Argen.Hallazgos.sitio_99_16",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Citas con lectura",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L200"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L204"
   },
   "Argen.Hallazgos.sitio_sin_plazo": {
    "alcance": "concreto",
@@ -2746,13 +2761,13 @@
    "enunciado": ": [law!\"días\", law!\"meses\", law!\"plazo\"].all (fun w => !a23.speaks w && !a43.speaks w && !a61.speaks w && !a75.incSpeaks 29 w && !a99.incSpeaks 16 w) = true",
    "explicacion": "Ninguna de las cinco disposiciones sobre estado de sitio (arts. 23, 43 y 61, art. 75 inc. 29 y art. 99 inc. 16) dice «días», «meses» ni «plazo». Es un chequeo literal.",
    "lean": "theorem sitio_sin_plazo : [law!\"días\", law!\"meses\", law!\"plazo\"].all (fun w =>\n    !a23.speaks w && !a43.speaks w && !a61.speaks w && !a75.incSpeaks 29 w && !a99.incSpeaks 16 w) = true := by\n  decide +kernel",
-   "linea": 193,
+   "linea": 197,
    "modelo": null,
    "nombre": "Argen.Hallazgos.sitio_sin_plazo",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Citas con lectura",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L193"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L197"
   },
   "Argen.Hallazgos.total_texto": {
    "alcance": "concreto",
@@ -2763,13 +2778,13 @@
    "enunciado": ": (constitution.map (·.text.len)).sum = 79367",
    "explicacion": "Repite, para este archivo, que el texto completo mide 79 367 bytes.",
    "lean": "theorem total_texto : (constitution.map (·.text.len)).sum = 79367 := total_bytes",
-   "linea": 57,
+   "linea": 61,
    "modelo": null,
    "nombre": "Argen.Hallazgos.total_texto",
    "prueba": "Es exactamente el teorema total_bytes, ya probado en otro archivo.",
    "seccion": "Disposiciones transitorias agotadas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L57"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L61"
   },
   "Argen.Leyes.a_lo_sumo_tres": {
    "alcance": "general",
@@ -3994,13 +4009,13 @@
    "enunciado": "(p : Parte) (h₁ h₂ : Nat) (e₁ : p.fecha < h₁) (e₂ : p.fecha < h₂) : p.estado h₁ = p.estado h₂",
    "explicacion": "",
    "lean": "theorem Parte.estado_estable (p : Parte) (h₁ h₂ : Nat) (e₁ : p.fecha < h₁) (e₂ : p.fecha < h₂) :\n    p.estado h₁ = p.estado h₂ := by\n  cases p with\n  | hasta fin =>\n    simp only [Parte.fecha] at e₁ e₂\n    simp only [Parte.estado, show ¬ h₁ ≤ fin by omega, show ¬ h₂ ≤ fin by omega, ite_false]\n  | obligacion plazo c =>\n    simp only [Parte.fecha] at e₁ e₂\n    cases c <;> simp only [Parte.estado, show ¬ h₁ ≤ plazo by omega, show ¬ h₂ ≤ plazo by omega, ite_false]\n  | _ => rfl",
-   "linea": 251,
+   "linea": 363,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.Parte.estado_estable",
    "prueba": "Se revisa por separado cada caso posible; se despliegan las definiciones y se simplifica; la táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez.",
    "seccion": "Estabilidad: el resultado no depende de la fecha de corte",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L251"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L363"
   },
   "Argen.Reglas.Transitorias.agotadas_son_las_del_porcentaje": {
    "alcance": "concreto",
@@ -4011,13 +4026,13 @@
    "enunciado": ": conEstado corte .agotada = Hallazgos.transitoriasAgotadas.map (·.id)",
    "explicacion": "Las transitorias que el cálculo da por agotadas son exactamente las que entran en el porcentaje de texto que ya no rige.",
    "lean": "theorem agotadas_son_las_del_porcentaje :\n    conEstado corte .agotada = Hallazgos.transitoriasAgotadas.map (·.id) := by decide +kernel",
-   "linea": 217,
+   "linea": 329,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.agotadas_son_las_del_porcentaje",
    "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L217"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L329"
   },
   "Argen.Reglas.Transitorias.calendario_ok": {
    "alcance": "concreto",
@@ -4028,30 +4043,30 @@
    "enunciado": ": dia 20000301 - dia 20000228 = 2 ∧ dia 19000301 - dia 19000228 = 1 ∧ dia 19950101 - dia 19940101 = 365",
    "explicacion": "El calendario funciona: el año 2000 fue bisiesto y 1900 no.",
    "lean": "theorem calendario_ok :\n    dia 20000301 - dia 20000228 = 2 ∧ dia 19000301 - dia 19000228 = 1 ∧\n    dia 19950101 - dia 19940101 = 365 := by decide",
-   "linea": 62,
+   "linea": 67,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.calendario_ok",
    "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
    "seccion": "Calendario",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L62"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L67"
   },
   "Argen.Reglas.Transitorias.coincide_con_hallazgos": {
    "alcance": "concreto",
    "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
    "articulos": [],
    "corto": "coincide_con_hallazgos",
-   "doc": "El estado calculado de cada transitoria coincide con la etiqueta escrita a mano en `tools/hallazgos.py`.",
-   "enunciado": ": estados corte = [ (\"T1\", .vigente), (\"T2\", .vigente), (\"T3\", .agotada), (\"T4\", .agotada), (\"T5\", .agotada), (\"T6\", .incumplida), (\"T7\", .vigente), (\"T8\", .agotada), (\"T9\", .agotada), (\"T10\", .agotada), (\"T11\", .agotada), (\"T12\", .agotada), (\"T13\", .agotada), (\"T14\", .agotada), (\"T15\", .agotada), (\"T16\", .agotada), (\"T17\", .agotada)]",
+   "doc": "El estado calculado de cada transitoria coincide con la etiqueta escrita a mano en `tools/hallazgos.py` (que llega a Lean como `Hallazgos.estadoTransitorias`).",
+   "enunciado": ": (estados corte).map (fun (i, e) => (i, e.nombre)) = Hallazgos.estadoTransitorias",
    "explicacion": "El estado de cada disposición transitoria (vigente, agotada o incumplida) se calcula a partir de los plazos del texto y de hechos con fuente, y coincide con el que figura en los hallazgos.",
-   "lean": "theorem coincide_con_hallazgos : estados corte = [\n    (\"T1\", .vigente), (\"T2\", .vigente), (\"T3\", .agotada), (\"T4\", .agotada),\n    (\"T5\", .agotada), (\"T6\", .incumplida), (\"T7\", .vigente), (\"T8\", .agotada),\n    (\"T9\", .agotada), (\"T10\", .agotada), (\"T11\", .agotada), (\"T12\", .agotada),\n    (\"T13\", .agotada), (\"T14\", .agotada), (\"T15\", .agotada), (\"T16\", .agotada),\n    (\"T17\", .agotada)] := by decide",
-   "linea": 208,
+   "lean": "theorem coincide_con_hallazgos :\n    (estados corte).map (fun (i, e) => (i, e.nombre)) = Hallazgos.estadoTransitorias := by decide +kernel",
+   "linea": 318,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.coincide_con_hallazgos",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L208"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L318"
   },
   "Argen.Reglas.Transitorias.cumplidas_tarde": {
    "alcance": "concreto",
@@ -4064,14 +4079,14 @@
    "doc": "Dos transitorias se cumplieron tarde: la tercera (iniciativa popular) y la decimoquinta (jefe de Gobierno y ley de garantías de la Ciudad, las dos tarde).",
    "enunciado": ": normas.filterMap (fun (id, ps) => if ps.any tardia then some id else none) = [\"T3\", \"T15\"] ∧ ((normas.lookup \"T15\").getD []).countP tardia = 2",
    "explicacion": "La tercera (ley de iniciativa popular) y la decimoquinta (jefe de Gobierno y ley de la Ciudad) se cumplieron, pero después del plazo.",
-   "lean": "theorem cumplidas_tarde :\n    normas.filterMap (fun (id, ps) => if ps.any tardia then some id else none) = [\"T3\", \"T15\"] ∧\n    ((normas.lookup \"T15\").getD []).countP tardia = 2 := by decide",
-   "linea": 225,
+   "lean": "theorem cumplidas_tarde :\n    normas.filterMap (fun (id, ps) => if ps.any tardia then some id else none) = [\"T3\", \"T15\"] ∧\n    ((normas.lookup \"T15\").getD []).countP tardia = 2 := by decide +kernel",
+   "linea": 337,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.cumplidas_tarde",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L225"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L337"
   },
   "Argen.Reglas.Transitorias.estable": {
    "alcance": "general",
@@ -4081,14 +4096,14 @@
    "doc": null,
    "enunciado": "(hoy : Nat) (h : dia 20110101 ≤ hoy) : estados hoy = estados corte",
    "explicacion": "Como todos los plazos son anteriores a 2011, el resultado es el mismo para cualquier fecha de corte posterior.",
-   "lean": "theorem estable (hoy : Nat) (h : dia 20110101 ≤ hoy) : estados hoy = estados corte := by\n  unfold estados\n  apply List.map_congr_left\n  intro n hn\n  have hc : dia 20110101 ≤ corte := by decide\n  have : n.2.map (·.estado hoy) = n.2.map (·.estado corte) :=\n    List.map_congr_left fun p hp =>\n      Parte.estado_estable p hoy corte (by have := fechas_antes_de_2011 n hn p hp; omega)\n        (by have := fechas_antes_de_2011 n hn p hp; omega)\n  simp only [estado, this]",
-   "linea": 264,
+   "lean": "theorem estable (hoy : Nat) (h : dia 20110101 ≤ hoy) : estados hoy = estados corte := by\n  unfold estados\n  apply List.map_congr_left\n  intro n hn\n  have hc : dia 20110101 ≤ corte := by decide +kernel\n  have : n.2.map (·.estado hoy) = n.2.map (·.estado corte) :=\n    List.map_congr_left fun p hp =>\n      Parte.estado_estable p hoy corte (by have := fechas_antes_de_2011 n hn p hp; omega)\n        (by have := fechas_antes_de_2011 n hn p hp; omega)\n  simp only [estado, this]",
+   "linea": 376,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.estable",
-   "prueba": "Se despliegan las definiciones y se simplifica; la táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez; Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "Se despliegan las definiciones y se simplifica; la táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Estabilidad: el resultado no depende de la fecha de corte",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L264"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L376"
   },
   "Argen.Reglas.Transitorias.evento_t14": {
    "alcance": "concreto",
@@ -4101,13 +4116,13 @@
    "enunciado": "t14 says \"al momento de instalarse el Consejo de la Magistratura\"",
    "explicacion": "Prueba que la disposición transitoria 14 contiene, letra por letra, la frase «al momento de instalarse el Consejo de la Magistratura».",
    "lean": "cite evento_t14 : t14 says \"al momento de instalarse el Consejo de la Magistratura\"",
-   "linea": 89,
+   "linea": 199,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.evento_t14",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
+   "seccion": "Los plazos, atados al texto",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L89"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L199"
   },
   "Argen.Reglas.Transitorias.fechas_antes_de_2011": {
    "alcance": "general",
@@ -4117,14 +4132,14 @@
    "doc": null,
    "enunciado": ": ∀ n ∈ normas, ∀ p ∈ n.2, p.fecha < dia 20110101",
    "explicacion": "",
-   "lean": "theorem fechas_antes_de_2011 : ∀ n ∈ normas, ∀ p ∈ n.2, p.fecha < dia 20110101 := by decide",
-   "linea": 262,
+   "lean": "theorem fechas_antes_de_2011 : ∀ n ∈ normas, ∀ p ∈ n.2, p.fecha < dia 20110101 := by decide +kernel",
+   "linea": 374,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.fechas_antes_de_2011",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Estabilidad: el resultado no depende de la fecha de corte",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L262"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L374"
   },
   "Argen.Reglas.Transitorias.hasta_t15": {
    "alcance": "concreto",
@@ -4137,13 +4152,13 @@
    "enunciado": "t15 says \"Hasta tanto se constituyan los poderes\"",
    "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «Hasta tanto se constituyan los poderes».",
    "lean": "cite hasta_t15 : t15 says \"Hasta tanto se constituyan los poderes\"",
-   "linea": 90,
+   "linea": 200,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.hasta_t15",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
+   "seccion": "Los plazos, atados al texto",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L90"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L200"
   },
   "Argen.Reglas.Transitorias.hasta_t6": {
    "alcance": "concreto",
@@ -4156,13 +4171,13 @@
    "enunciado": "t6 says \"hasta el dictado del mencionado régimen de coparticipación\"",
    "explicacion": "Prueba que la disposición transitoria 6 contiene, letra por letra, la frase «hasta el dictado del mencionado régimen de coparticipación».",
    "lean": "cite hasta_t6 : t6 says \"hasta el dictado del mencionado régimen de coparticipación\"",
-   "linea": 82,
+   "linea": 195,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.hasta_t6",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
+   "seccion": "Los plazos, atados al texto",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L82"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L195"
   },
   "Argen.Reglas.Transitorias.mientras_t7": {
    "alcance": "concreto",
@@ -4175,13 +4190,13 @@
    "enunciado": "t7 says \"mientras sea capital de la Nación\"",
    "explicacion": "Prueba que la disposición transitoria 7 contiene, letra por letra, la frase «mientras sea capital de la Nación».",
    "lean": "cite mientras_t7 : t7 says \"mientras sea capital de la Nación\"",
-   "linea": 83,
+   "linea": 196,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.mientras_t7",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
+   "seccion": "Los plazos, atados al texto",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L83"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L196"
   },
   "Argen.Reglas.Transitorias.octava_con_o_sin_prorroga": {
    "alcance": "concreto",
@@ -4189,16 +4204,16 @@
    "articulos": [],
    "corto": "octava_con_o_sin_prorroga",
    "doc": "Sin la prórroga legal la octava se habría agotado el 24/8/1999; con ella, en 2010. Agotada en ambos casos.",
-   "enunciado": ": estado corte [.hasta (dia (masAnios vigencia 5))] = .agotada ∧ estado corte [.hasta (dia Hechos.finDelegacion)] = .agotada",
+   "enunciado": ": estado corte [.hasta pT8.vence] = .agotada ∧ estado corte [.hasta (dia Hechos.finDelegacion)] = .agotada",
    "explicacion": "Sin la prórroga legal la octava se habría agotado el 24/8/1999; con ella, en 2010. Agotada en ambos casos.",
-   "lean": "theorem octava_con_o_sin_prorroga :\n    estado corte [.hasta (dia (masAnios vigencia 5))] = .agotada ∧\n    estado corte [.hasta (dia Hechos.finDelegacion)] = .agotada := by decide",
-   "linea": 237,
+   "lean": "theorem octava_con_o_sin_prorroga :\n    estado corte [.hasta pT8.vence] = .agotada ∧\n    estado corte [.hasta (dia Hechos.finDelegacion)] = .agotada := by decide +kernel",
+   "linea": 349,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.octava_con_o_sin_prorroga",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L237"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L349"
   },
   "Argen.Reglas.Transitorias.permanente_t1": {
    "alcance": "concreto",
@@ -4211,13 +4226,13 @@
    "enunciado": "t1 says \"objetivo permanente e irrenunciable\"",
    "explicacion": "Prueba que la disposición transitoria 1 contiene, letra por letra, la frase «objetivo permanente e irrenunciable».",
    "lean": "cite permanente_t1 : t1 says \"objetivo permanente e irrenunciable\"",
-   "linea": 94,
+   "linea": 201,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.permanente_t1",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
+   "seccion": "Los plazos, atados al texto",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L94"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L201"
   },
   "Argen.Reglas.Transitorias.piso_t2": {
    "alcance": "concreto",
@@ -4230,241 +4245,13 @@
    "enunciado": "t2 says \"no podrán ser inferiores a las vigentes al tiempo de sancionarse esta Constitución\"",
    "explicacion": "Prueba que la disposición transitoria 2 contiene, letra por letra, la frase «no podrán ser inferiores a las vigentes al tiempo de sancionarse esta Constitución».",
    "lean": "cite piso_t2 : t2 says \"no podrán ser inferiores a las vigentes al tiempo de sancionarse esta Constitución\"",
-   "linea": 95,
+   "linea": 202,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.piso_t2",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
+   "seccion": "Los plazos, atados al texto",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L95"
-  },
-  "Argen.Reglas.Transitorias.plazo_t10": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T10"
-   ],
-   "corto": "plazo_t10",
-   "doc": null,
-   "enunciado": "t10 says \"se extinguirá el 10 de diciembre de 1999\"",
-   "explicacion": "Prueba que la disposición transitoria 10 contiene, letra por letra, la frase «se extinguirá el 10 de diciembre de 1999».",
-   "lean": "cite plazo_t10 : t10 says \"se extinguirá el 10 de diciembre de 1999\"",
-   "linea": 85,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t10",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L85"
-  },
-  "Argen.Reglas.Transitorias.plazo_t11": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T11"
-   ],
-   "corto": "plazo_t11",
-   "doc": null,
-   "enunciado": "t11 says \"entrarán en vigencia a los cinco años de la sanción de esta reforma\"",
-   "explicacion": "Prueba que la disposición transitoria 11 contiene, letra por letra, la frase «entrarán en vigencia a los cinco años de la sanción de esta reforma».",
-   "lean": "cite plazo_t11 : t11 says \"entrarán en vigencia a los cinco años de la sanción de esta reforma\"",
-   "linea": 86,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t11",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L86"
-  },
-  "Argen.Reglas.Transitorias.plazo_t12": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T12"
-   ],
-   "corto": "plazo_t12",
-   "doc": null,
-   "enunciado": "t12 says \"entrarán en vigencia el 8 de julio de 1995\"",
-   "explicacion": "Prueba que la disposición transitoria 12 contiene, letra por letra, la frase «entrarán en vigencia el 8 de julio de 1995».",
-   "lean": "cite plazo_t12 : t12 says \"entrarán en vigencia el 8 de julio de 1995\"",
-   "linea": 87,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t12",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L87"
-  },
-  "Argen.Reglas.Transitorias.plazo_t13": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T13"
-   ],
-   "corto": "plazo_t13",
-   "doc": null,
-   "enunciado": "t13 says \"A partir de los trescientos sesenta días de la vigencia de esta reforma\"",
-   "explicacion": "Prueba que la disposición transitoria 13 contiene, letra por letra, la frase «A partir de los trescientos sesenta días de la vigencia de esta reforma».",
-   "lean": "cite plazo_t13 : t13 says \"A partir de los trescientos sesenta días de la vigencia de esta reforma\"",
-   "linea": 88,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t13",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L88"
-  },
-  "Argen.Reglas.Transitorias.plazo_t15_jefe": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T15"
-   ],
-   "corto": "plazo_t15_jefe",
-   "doc": null,
-   "enunciado": "t15 says \"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco\"",
-   "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco».",
-   "lean": "cite plazo_t15_jefe : t15 says \"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco\"",
-   "linea": 91,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t15_jefe",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L91"
-  },
-  "Argen.Reglas.Transitorias.plazo_t15_ley": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T15"
-   ],
-   "corto": "plazo_t15_ley",
-   "doc": null,
-   "enunciado": "t15 says \"deberá ser sancionada dentro del plazo de doscientos setenta días a partir de la vigencia\"",
-   "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «deberá ser sancionada dentro del plazo de doscientos setenta días a partir de la vigencia».",
-   "lean": "cite plazo_t15_ley : t15 says \"deberá ser sancionada dentro del plazo de doscientos setenta días a partir de la vigencia\"",
-   "linea": 92,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t15_ley",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L92"
-  },
-  "Argen.Reglas.Transitorias.plazo_t16": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T16"
-   ],
-   "corto": "plazo_t16",
-   "doc": null,
-   "enunciado": "t16 says \"el día 24 de agosto de 1994\"",
-   "explicacion": "Prueba que la disposición transitoria 16 contiene, letra por letra, la frase «el día 24 de agosto de 1994».",
-   "lean": "cite plazo_t16 : t16 says \"el día 24 de agosto de 1994\"",
-   "linea": 93,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t16",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L93"
-  },
-  "Argen.Reglas.Transitorias.plazo_t3": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T3"
-   ],
-   "corto": "plazo_t3",
-   "doc": null,
-   "enunciado": "t3 says \"dentro de los dieciocho meses de esta sanción\"",
-   "explicacion": "Prueba que la disposición transitoria 3 contiene, letra por letra, la frase «dentro de los dieciocho meses de esta sanción».",
-   "lean": "cite plazo_t3 : t3 says \"dentro de los dieciocho meses de esta sanción\"",
-   "linea": 78,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t3",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L78"
-  },
-  "Argen.Reglas.Transitorias.plazo_t4": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T4"
-   ],
-   "corto": "plazo_t4",
-   "doc": null,
-   "enunciado": "t4 says \"durarán hasta el nueve de diciembre del dos mil uno\"",
-   "explicacion": "Prueba que la disposición transitoria 4 contiene, letra por letra, la frase «durarán hasta el nueve de diciembre del dos mil uno».",
-   "lean": "cite plazo_t4 : t4 says \"durarán hasta el nueve de diciembre del dos mil uno\"",
-   "linea": 79,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t4",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L79"
-  },
-  "Argen.Reglas.Transitorias.plazo_t5": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T5"
-   ],
-   "corto": "plazo_t5",
-   "doc": null,
-   "enunciado": "t5 says \"dentro de los dos meses anteriores al diez de diciembre del dos mil uno\"",
-   "explicacion": "Prueba que la disposición transitoria 5 contiene, letra por letra, la frase «dentro de los dos meses anteriores al diez de diciembre del dos mil uno».",
-   "lean": "cite plazo_t5 : t5 says \"dentro de los dos meses anteriores al diez de diciembre del dos mil uno\"",
-   "linea": 80,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t5",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L80"
-  },
-  "Argen.Reglas.Transitorias.plazo_t6": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T6"
-   ],
-   "corto": "plazo_t6",
-   "doc": null,
-   "enunciado": "t6 says \"serán establecidos antes de la finalización del año 1996\"",
-   "explicacion": "Prueba que la disposición transitoria 6 contiene, letra por letra, la frase «serán establecidos antes de la finalización del año 1996».",
-   "lean": "cite plazo_t6 : t6 says \"serán establecidos antes de la finalización del año 1996\"",
-   "linea": 81,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t6",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L81"
-  },
-  "Argen.Reglas.Transitorias.plazo_t8": {
-   "alcance": "concreto",
-   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
-   "articulos": [
-    "T8"
-   ],
-   "corto": "plazo_t8",
-   "doc": null,
-   "enunciado": "t8 says \"caducará a los cinco años de la vigencia de esta disposición\"",
-   "explicacion": "Prueba que la disposición transitoria 8 contiene, letra por letra, la frase «caducará a los cinco años de la vigencia de esta disposición».",
-   "lean": "cite plazo_t8 : t8 says \"caducará a los cinco años de la vigencia de esta disposición\"",
-   "linea": 84,
-   "modelo": null,
-   "nombre": "Argen.Reglas.Transitorias.plazo_t8",
-   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
-   "seccion": "Los plazos, citados del texto",
-   "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L84"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L202"
   },
   "Argen.Reglas.Transitorias.plazos_calculados": {
    "alcance": "concreto",
@@ -4472,16 +4259,33 @@
    "articulos": [],
    "corto": "plazos_calculados",
    "doc": "Los plazos calculados: la tercera vencía el 22/2/1996, la decimotercera el 19/8/1995 y la ley del art. 129 el 21/5/1995.",
-   "enunciado": ": masMeses sancion 18 = 19960222 ∧ dia vigencia + 360 = dia 19950819 ∧ dia vigencia + 270 = dia 19950521 ∧ masAnios sancion 5 = 19990822",
+   "enunciado": ": pT3.vence = dia 19960222 ∧ pT13.vence = dia 19950819 ∧ pT15ley.vence = dia 19950521 ∧ pT11.vence = dia 19990822",
    "explicacion": "Los plazos calculados: la tercera vencía el 22/2/1996, la decimotercera el 19/8/1995 y la ley del art. 129 el 21/5/1995.",
-   "lean": "theorem plazos_calculados :\n    masMeses sancion 18 = 19960222 ∧ dia vigencia + 360 = dia 19950819 ∧\n    dia vigencia + 270 = dia 19950521 ∧ masAnios sancion 5 = 19990822 := by decide",
-   "linea": 202,
+   "lean": "theorem plazos_calculados :\n    pT3.vence = dia 19960222 ∧ pT13.vence = dia 19950819 ∧\n    pT15ley.vence = dia 19950521 ∧ pT11.vence = dia 19990822 := by decide +kernel",
+   "linea": 323,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.plazos_calculados",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L202"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L323"
+  },
+  "Argen.Reglas.Transitorias.plazos_ok": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
+   "articulos": [],
+   "corto": "plazos_ok",
+   "doc": "Cada frase está en su transitoria y contiene, escrito, el número que usa el cálculo.",
+   "enunciado": ": plazosCitados.all (·.ok) = true",
+   "explicacion": "Cada frase está en su transitoria y contiene, escrito, el número que usa el cálculo.",
+   "lean": "theorem plazos_ok : plazosCitados.all (·.ok) = true := by decide +kernel",
+   "linea": 193,
+   "modelo": null,
+   "nombre": "Argen.Reglas.Transitorias.plazos_ok",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Los plazos, atados al texto",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L193"
   },
   "Argen.Reglas.Transitorias.rige_al_dia_siguiente": {
    "alcance": "concreto",
@@ -4494,13 +4298,13 @@
    "enunciado": "t16 says \"Esta reforma entra en vigencia al día siguiente de su publicación\"",
    "explicacion": "Prueba que la disposición transitoria 16 contiene, letra por letra, la frase «Esta reforma entra en vigencia al día siguiente de su publicación».",
    "lean": "cite rige_al_dia_siguiente : t16 says \"Esta reforma entra en vigencia al día siguiente de su publicación\"",
-   "linea": 74,
+   "linea": 79,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.rige_al_dia_siguiente",
    "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
    "seccion": "Fechas de la reforma",
    "tipo": "cite",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L74"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L79"
   },
   "Argen.Reglas.Transitorias.sexta_si_hubiera_ley": {
    "alcance": "general",
@@ -4511,13 +4315,32 @@
    "enunciado": "(d : Nat) : estado corte [.obligacion (dia 19961231) (some d), .hastaHecho true] = .agotada",
    "explicacion": "**La sexta depende de un hecho, no de una etiqueta.** Si se sancionara la ley de coparticipación, la sexta pasaría a agotada (cumplida tarde) sin tocar nada más.",
    "lean": "theorem sexta_si_hubiera_ley (d : Nat) :\n    estado corte [.obligacion (dia 19961231) (some d), .hastaHecho true] = .agotada := by\n  simp [estado, Parte.estado]",
-   "linea": 231,
+   "linea": 343,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.sexta_si_hubiera_ley",
    "prueba": "Se despliegan las definiciones y se simplifica.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L231"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L343"
+  },
+  "Argen.Reglas.Transitorias.sin_plazo_t9": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Reglas/Transitorias.lean",
+   "articulos": [
+    "T9"
+   ],
+   "corto": "sin_plazo_t9",
+   "doc": "La novena no tiene plazo: se refiere al mandato del presidente de 1994.",
+   "enunciado": "t9 says \"El mandato del presidente en ejercicio al momento de sancionarse esta reforma deberá ser considerado como primer período\"",
+   "explicacion": "Prueba que la disposición transitoria 9 contiene, letra por letra, la frase «El mandato del presidente en ejercicio al momento de sancionarse esta reforma deberá ser considerado como primer período». La novena no tiene plazo: se refiere al mandato del presidente de 1994.",
+   "lean": "cite sin_plazo_t9 : t9 says \"El mandato del presidente en ejercicio al momento de sancionarse esta reforma deberá ser considerado como primer período\"",
+   "linea": 198,
+   "modelo": null,
+   "nombre": "Argen.Reglas.Transitorias.sin_plazo_t9",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Los plazos, atados al texto",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L198"
   },
   "Argen.Reglas.Transitorias.solo_la_sexta_incumplida": {
    "alcance": "concreto",
@@ -4529,14 +4352,14 @@
    "doc": "La única obligación vencida sin cumplir es la de la sexta (coparticipación).",
    "enunciado": ": conEstado corte .incumplida = [\"T6\"]",
    "explicacion": "La única obligación con plazo vencido y sin cumplir es la de la sexta: la ley de coparticipación, que debía sancionarse antes de fin de 1996.",
-   "lean": "theorem solo_la_sexta_incumplida : conEstado corte .incumplida = [\"T6\"] := by decide",
-   "linea": 221,
+   "lean": "theorem solo_la_sexta_incumplida : conEstado corte .incumplida = [\"T6\"] := by decide +kernel",
+   "linea": 333,
    "modelo": null,
    "nombre": "Argen.Reglas.Transitorias.solo_la_sexta_incumplida",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": "Teoremas",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L221"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Transitorias.lean#L333"
   },
   "Argen.Reglas.asimetria": {
    "alcance": "general",
@@ -4588,6 +4411,23 @@
    "seccion": null,
    "tipo": "theorem",
    "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Clausulas.lean#L153"
+  },
+  "Argen.Reglas.cobertura": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Reglas/Clausulas.lean",
+   "articulos": [],
+   "corto": "cobertura",
+   "doc": null,
+   "enunciado": ": (constitution.filter (fun a => palabrasMayoria.any a.speaks)).all (fun a => clausulas.any (·.art.id == a.id) || noClasificadas.any (·.1 == a.id)) = true",
+   "explicacion": "",
+   "lean": "theorem cobertura : (constitution.filter (fun a => palabrasMayoria.any a.speaks)).all\n    (fun a => clausulas.any (·.art.id == a.id) || noClasificadas.any (·.1 == a.id)) = true := by\n  decide +kernel",
+   "linea": 178,
+   "modelo": null,
+   "nombre": "Argen.Reglas.cobertura",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Cobertura",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Clausulas.lean#L178"
   },
   "Argen.Reglas.congreso_calla_dnu_sigue": {
    "alcance": "general",
@@ -5007,7 +4847,7 @@
    "corto": "leidas",
    "doc": "El lector `clasificar` saca de cada frase el umbral que escribimos a mano.",
    "enunciado": ": clausulas.all (·.leida) = true",
-   "explicacion": "Un lector chico escrito en Lean vuelve a leer cada frase de mayoría y saca la fracción y la base: coinciden con las que escribimos a mano.",
+   "explicacion": "Un clasificador por palabras clave escrito en Lean («dos tercios», «totalidad», «presentes») saca de cada frase de mayoría la fracción y la base: coinciden con las que escribimos a mano. No es una lectura general del castellano.",
    "lean": "theorem leidas : clausulas.all (·.leida) = true := by decide +kernel",
    "linea": 156,
    "modelo": null,
@@ -5204,13 +5044,13 @@
    "enunciado": ": (clausulas.filter (·.umbral.base == .miembros)).map (·.art.id) = [\"30\", \"85\", \"101\"]",
    "explicacion": "Solo los arts. 30, 85 y 101 dicen «miembros» sin aclarar si son los presentes o la totalidad.",
    "lean": "theorem sin_calificar : (clausulas.filter (·.umbral.base == .miembros)).map (·.art.id) = [\"30\", \"85\", \"101\"] := by decide",
-   "linea": 164,
+   "linea": 183,
    "modelo": null,
    "nombre": "Argen.Reglas.sin_calificar",
    "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
-   "seccion": null,
+   "seccion": "Cobertura",
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Clausulas.lean#L164"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Clausulas.lean#L183"
   },
   "Argen.Reglas.sin_flagrancia_nunca": {
    "alcance": "general",
@@ -5338,17 +5178,17 @@
    "archivo": "ArgenLEAN/Reglas/Clausulas.lean",
    "articulos": [],
    "corto": "umbrales_distintos",
-   "doc": "Las 29 frases, escritas de muchas formas, piden solo 7 umbrales distintos.",
-   "enunciado": ": (clausulas.map (·.umbral)).eraseDups.length = 7",
+   "doc": "Lo que lee `clasificar` en las 29 frases da 7 umbrales distintos. El conteo es sobre la salida del lector, no sobre el campo escrito a mano (que `leidas` ya iguala al del lector).",
+   "enunciado": ": (clausulas.filterMap (clasificar ·.frase)).eraseDups.length = 7",
    "explicacion": "Las mayorías especiales, escritas de muchas formas, piden muy pocos umbrales distintos.",
-   "lean": "theorem umbrales_distintos : (clausulas.map (·.umbral)).eraseDups.length = 7 := by decide",
-   "linea": 161,
+   "lean": "theorem umbrales_distintos : (clausulas.filterMap (clasificar ·.frase)).eraseDups.length = 7 := by decide +kernel",
+   "linea": 162,
    "modelo": null,
    "nombre": "Argen.Reglas.umbrales_distintos",
-   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
    "seccion": null,
    "tipo": "theorem",
-   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Clausulas.lean#L161"
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Reglas/Clausulas.lean#L162"
   },
   "Argen.Reglas.un_rechazo_depende": {
    "alcance": "concreto",
@@ -5875,7 +5715,7 @@
    "corto": "total_bytes",
    "doc": null,
    "enunciado": ": (constitution.map (·.text.len)).sum = 79367",
-   "explicacion": "El texto completo ocupa 79 367 bytes. Si alguien cambia una letra del texto oficial, este número cambia y el proyecto no compila.",
+   "explicacion": "El texto completo ocupa 79 367 bytes. Si alguien agrega o quita texto, este número cambia y el proyecto no compila; un cambio de igual largo no lo mueve, y solo lo detectan las citas que pasen por ese lugar.",
    "lean": "theorem total_bytes : (constitution.map (·.text.len)).sum = 79367 := by\n  simp [constitution, bloquePreambulo_bytes, bloqueDeclaraciones_bytes, bloqueNuevosDerechos_bytes, bloqueLegislativo_bytes, bloqueEjecutivo_bytes, bloqueJudicial_bytes, bloqueMinisterioPublico_bytes, bloqueProvincias_bytes, bloqueTransitorias_bytes]",
    "linea": 35,
    "modelo": null,

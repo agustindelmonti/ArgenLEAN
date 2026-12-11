@@ -157,8 +157,27 @@ theorem leidas : clausulas.all (·.leida) = true := by decide +kernel
 
 theorem cuantas : clausulas.length = 29 := by decide
 
-/-- Las 29 frases, escritas de muchas formas, piden solo 7 umbrales distintos. -/
-theorem umbrales_distintos : (clausulas.map (·.umbral)).eraseDups.length = 7 := by decide
+/-- Lo que lee `clasificar` en las 29 frases da 7 umbrales distintos. El conteo es sobre la salida
+    del lector, no sobre el campo escrito a mano (que `leidas` ya iguala al del lector). -/
+theorem umbrales_distintos : (clausulas.filterMap (clasificar ·.frase)).eraseDups.length = 7 := by decide +kernel
+
+/-! ## Cobertura
+
+La lista de cláusulas es nuestra. Este teorema no prueba que esté completa frase por frase,
+pero sí que ninguna disposición que diga «mayoría», «tercios» o «terceras» quedó afuera sin
+motivo: o tiene al menos una cláusula, o está en `noClasificadas`. No detecta una segunda
+mayoría dentro de un artículo que ya tiene una, ni remisiones como «por igual mayoría» (art. 83)
+o «con igual número de votos» (art. 79), que no se clasifican. -/
+
+def palabrasMayoria : List Text := [law!"mayoría", law!"tercios", law!"terceras"]
+
+/-- Disposiciones que mencionan una mayoría pero no fijan un umbral de votación, con el motivo. -/
+def noClasificadas : List (String × String) := [
+  ("64", "«mayoría absoluta de sus miembros» es el quórum para sesionar, no un umbral de votación")]
+
+theorem cobertura : (constitution.filter (fun a => palabrasMayoria.any a.speaks)).all
+    (fun a => clausulas.any (·.art.id == a.id) || noClasificadas.any (·.1 == a.id)) = true := by
+  decide +kernel
 
 /-- Las que dicen «miembros» sin aclarar si son los presentes o la totalidad. -/
 theorem sin_calificar : (clausulas.filter (·.umbral.base == .miembros)).map (·.art.id) = ["30", "85", "101"] := by decide

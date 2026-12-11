@@ -1,11 +1,11 @@
 # ArgenLEAN
 
-La Constitución de la Nación Argentina (texto oficial de 1994, Ley 24.430) escrita como un programa de [Lean 4](https://lean-lang.org). Cada una de sus 148 disposiciones está codificada byte a byte desde [InfoLEG](https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm). Encima hay dos cosas distintas:
+La Constitución de la Nación Argentina (texto oficial de 1994, Ley 24.430) cargada como dato en [Lean 4](https://lean-lang.org), con búsqueda de citas verificada por el kernel. Cada una de sus 148 disposiciones está codificada desde una versión normalizada del HTML de [InfoLEG](https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm). Lean no verifica ese origen: verifica que las citas estén en el texto cargado. Encima hay dos cosas distintas:
 
 - **Citas literales** que el kernel de Lean comprueba contra ese texto: si una cita no está, el proyecto no compila.
 - **Modelos aritméticos** de algunas reglas (mayorías, veto, DNU, bancas, reelección, balotaje) cuyas consecuencias Lean demuestra bajo supuestos explícitos.
 
-Los modelos todavía no están conectados formalmente con el texto, y los hallazgos los elegimos leyendo: Lean comprueba las citas y las cuentas, no la clasificación ni la lectura jurídica. El detalle está en [Qué prueba Lean y qué no](#qué-prueba-lean-y-qué-no).
+Algunos modelos (veto, reforma, formación de leyes, tratados, transitorias) toman sus umbrales o plazos de frases citadas; si cambia esa frase, dejan de compilar, pero si cambia el resto de la oración (por ejemplo, una negación) no se enteran. Los demás modelos están escritos a mano a partir del texto. Los hallazgos los elegimos leyendo: Lean comprueba las citas y las cuentas, no la clasificación ni la lectura jurídica. El detalle está en [Qué prueba Lean y qué no](#qué-prueba-lean-y-qué-no).
 
 **Sitio:** explorador con todos los hallazgos y el texto completo (ver `site/`).
 
@@ -14,9 +14,9 @@ Los modelos todavía no están conectados formalmente con el texto, y los hallaz
 | | |
 | - | - |
 | **9,6 %** | del texto regula, según nuestra clasificación, hechos ya ocurridos (7 643 de 79 367 bytes): 13 de las 17 disposiciones transitorias están agotadas, y siete fragmentos de 1853 regulan la primera Legislatura, la primera Corte o los esclavos de entonces. La Transitoria 6 (coparticipación) no se cuenta: está incumplida, no agotada. |
-| **3** | de las 29 mayorías especiales que relevamos (arts. 30, 85 y 101) dicen solo «miembros», sin aclarar si son los presentes o todos. Escritas de muchas formas, las 29 piden solo 7 umbrales distintos: Lean lo comprueba leyendo cada frase. |
+| **3** | de las 29 mayorías especiales que relevamos (arts. 30, 85 y 101) dicen solo «miembros», sin aclarar si son los presentes o todos. Según nuestra clasificación, las 29 piden solo 7 umbrales distintos; un clasificador por palabras clave escrito en Lean coincide con ella en las 29 frases, y Lean comprueba que ninguna disposición que diga «mayoría» o «tercios» quedó fuera de la lista sin motivo. |
 | **1395** | diputados daría la base original del art. 45 (uno cada 33 000 habitantes) con el censo 2022. El artículo permite aumentar la base; la Ley 22.847 (1983) la llevó a 161 000 más tres por distrito y no se actualizó desde entonces: hay 257. |
-| **36** | senadores que no den quórum ni voten el rechazo impiden derogar un DNU bajo la regla de la Ley 26.122 (rechazo de ambas Cámaras), si todos los demás votan en contra. |
+| **36** | senadores que no den quórum ni voten el rechazo impiden derogar un DNU bajo la regla de la Ley 26.122 (rechazo de ambas Cámaras), en un modelo donde todos los demás votan el rechazo y nadie se abstiene. |
 | **48 de 72** | bancas, exactamente dos tercios del Senado, para quien gane los 24 distritos; por ejemplo, con 34 % contra 33 % y 33 % en cada uno. |
 | **8** | pasajes repetidos literalmente entre artículos; 6 posibles erratas en el texto de InfoLEG (no cotejado con el Boletín Oficial). |
 
@@ -91,10 +91,10 @@ Para regenerar desde la fuente: `python3 tools/fetch.py && python3 tools/parse.p
 | `Reglas/` | Que cada una de las 29 mayorías está en su artículo o inciso, que un lector escrito en Lean saca de cada frase la misma fracción y base que escribimos a mano, y que los modelos de veto, reforma, formación de leyes y tratados usan esos umbrales. Las lecturas ambiguas («miembros», «votos», art. 81) son parámetros, y cada resultado dice si vale con todas | Que el lector entienda castellano: reconoce palabras clave («dos tercios», «totalidad», «presentes») |
 | `Reglas/Procedimiento` | Qué pasa cuando un órgano calla: el silencio del Ejecutivo hace ley (art. 80), el del Congreso nunca (art. 82) y mantiene un DNU con cualquiera de las dos reglas de rechazo; veto fuera de plazo | Plazos en días hábiles: el modelo cuenta días corridos y no tiene calendario de feriados |
 | `Reglas/Excepciones` | Reglas con excepción y contraexcepción en orden de prioridad (DNU del art. 99 inc. 3, delegación del art. 76, arresto del art. 69): qué combinaciones de hechos dan validez, cada regla citada de su inciso | Qué es una «circunstancia excepcional» o una materia «tributaria»: el modelo recibe esos hechos ya calificados |
-| `Reglas/Transitorias` | El estado de cada transitoria calculado desde los plazos citados del texto y hechos con fuente (fechas de leyes y elecciones), y que coincide con la etiqueta de `tools/hallazgos.py`; que solo la sexta está incumplida y que la tercera y la decimoquinta se cumplieron tarde | Que los hechos sean ciertos: son datos escritos a mano, con su fuente al lado |
+| `Reglas/Transitorias` | El estado de cada transitoria calculado desde plazos cuyas cifras están escritas en la frase citada («dieciocho meses», «10 de diciembre de 1999») y hechos con fuente (fechas de leyes y elecciones), y que coincide con la etiqueta de `tools/hallazgos.py`; que solo la sexta está incumplida y que la tercera y la decimoquinta se cumplieron tarde | Que los hechos sean ciertos (son datos escritos a mano, con su fuente al lado), que la frase citada sea la que fija esa parte, ni lo que dice el resto de la oración. La novena no tiene plazo: su estado sale de un hecho |
 | `Model/` | Las consecuencias de cada modelo, casi siempre para los números de hoy y en pocos casos para cualquier número | Que el modelo refleje bien la regla: está escrito a mano y no depende del texto; si un artículo cambiara, el modelo seguiría compilando |
 
-`tools/audit.sh` cuenta 287 teoremas: unos 150 son chequeos sobre el texto (citas, ausencias, conteos y tamaños), 60 están en los modelos, 58 en `Reglas/` y 17 en el núcleo. Los modelos de veto, reforma, formación de leyes y tratados ya leen sus umbrales de cláusulas citadas; los de Senado, Diputados, balotaje, reelección y estado de sitio todavía no.
+`tools/audit.sh` cuenta 278 teoremas: unos 120 son chequeos sobre el texto (citas, ausencias, conteos y tamaños), 60 están en los modelos (50 de ellos son instancias con números fijos, probadas por cálculo), 79 en `Reglas/` y 17 en el núcleo. Los modelos de veto, reforma, formación de leyes y tratados ya leen sus umbrales de cláusulas citadas; los de Senado, Diputados, balotaje, reelección y estado de sitio todavía no.
 
 ## Límites
 
