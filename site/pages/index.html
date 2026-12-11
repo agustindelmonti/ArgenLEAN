@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArgenLEAN · La Constitución Nacional, revisada como código</title>
+<meta name="description" content="El 10,6 % de la Constitución argentina regula cosas que ya pasaron. La letra pide 1395 diputados. 36 senadores sostienen un DNU. Lo que aparece cuando se compila la Constitución en Lean 4.">
+<meta property="og:title" content="La Constitución Nacional, revisada como código">
+<meta property="og:description" content="10,6 % de derecho muerto, 1395 diputados por letra, 36 senadores que sostienen un DNU y 5 erratas. Cada dato, verificado por Lean.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<style>__CSS__
+.hero{padding:28px 0 8px}.hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.08;margin:.15em 0 .3em;max-width:20ch}
+.hero .lead{font-size:1.12rem;max-width:62ch}
+.big{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin:26px 0 10px}
+@media (max-width:760px){.big{grid-template-columns:1fr}}
+.big .num{font-size:clamp(3.4rem,10vw,5.6rem);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--dead);font-variant-numeric:tabular-nums}
+.big h2{border:0;margin:.3em 0 .2em;padding:0;font-size:1.35rem}.big p{margin:.4em 0}
+.ex{list-style:none;padding:0;margin:8px 0 0;font-size:.93rem}.ex li{padding:7px 0;border-top:1px dashed var(--line)}.ex li:first-child{border-top:0}
+.ex .q{color:var(--mut)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:18px 0}
+.kpi{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;display:flex;flex-direction:column;scroll-margin-top:70px;transition:box-shadow .2s,border-color .2s}
+.kpi:target,.kpi.hl{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
+.kpi .n{font-size:2.6rem;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.kpi .n{padding-right:84px}.kpi .n small{display:block;font-size:.9rem;font-weight:600;color:var(--mut);letter-spacing:0;margin-top:4px}
+.kpi h3{margin:.5em 0 .25em;font-size:1.05rem;line-height:1.3}
+.kpi p{margin:0 0 .6em;font-size:.94rem;color:var(--fg)}
+.kpi .foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:.86rem;padding-top:8px;border-top:1px solid var(--line)}
+.kpi .foot a{text-decoration:none}.kpi .foot a:hover{text-decoration:underline}
+.kpi .thm{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.74rem;color:var(--mut);word-break:break-all}
+.kpi .share{position:absolute;top:12px;right:12px;background:none;border:1px solid var(--line);border-radius:6px;color:var(--mut);font-size:.75rem;padding:2px 8px;cursor:pointer}
+.kpi .share:hover{color:var(--fg);border-color:var(--mut)}
+.c-dead .n{color:var(--dead)}.c-read .n{color:var(--read)}.c-acc .n{color:var(--acc)}.c-lean .n{color:var(--lean)}
+.cats{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
+.go{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:16px 0}
+.go a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--fg)}
+.go a:hover{border-color:var(--acc)}.go b{display:block;margin-bottom:2px}.go span{color:var(--mut);font-size:.9rem}
+.how{background:var(--soft);border-radius:12px;padding:18px 22px;margin:30px 0}.how p{margin:.4em 0}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:.9rem;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
+</style>
+</head>
+<body>
+__NAV__
+<main>
+<section class="hero">
+<p class="mut" style="margin:0">Constitución de la Nación Argentina · texto oficial de 1994 (Ley 24.430)</p>
+<h1>La Constitución, revisada como si fuera código</h1>
+<p class="lead">Pasamos los 148 textos de la Constitución, byte por byte, a <a href="https://lean-lang.org">Lean 4</a>, un lenguaje que verifica pruebas matemáticas. Así aparecen cosas que a simple vista no se ven: partes que ya no rigen nada, números que no cierran y frases repetidas. Si una cita no está en el texto oficial, el proyecto no compila.</p>
+</section>
+
+<section class="big" id="kpi-muerto">
+<div>
+<div class="num" id="pct"></div>
+<h2>de la Constitución es derecho muerto</h2>
+<p>Una de cada diez letras regula cosas que ya pasaron o que ya no pueden pasar: los esclavos de 1853, los diputados de la primera Legislatura, una renta en una moneda que desapareció en 1881 y <span id="nag"></span> de las 17 disposiciones transitorias de 1994.</p>
+<div id="deadbar"></div>
+<p style="font-size:.88rem"><a href="hallazgos.html#muerto">Ver el detalle completo</a> · <span class="badge b-lean">Lean</span> <span class="thm">Argen.Hallazgos.por_mil_muerto</span></p>
+</div>
+<ul class="ex" id="dead-ex"></ul>
+</section>
+
+<h2 id="datos">Los números</h2>
+<p class="mut">Cada tarjeta tiene un link al artículo y a la prueba. <span class="badge b-lean">Lean</span> quiere decir que el número lo verifica el kernel de Lean; <span class="badge b-read">Leído</span>, que la cita está verificada pero la lectura jurídica o histórica es nuestra.</p>
+<div class="kpis" id="kpis"></div>
+
+<h2>Explorá</h2>
+<div class="go" id="go"></div>
+
+<div class="how">
+<p><b>¿Cómo se verifica?</b> Cada artículo es, para Lean, un número enorme: sus letras en base 256. Citar un artículo es una cuenta que el kernel hace y comprueba. Los modelos (Senado, DNU, veto, reelección) son reglas escritas como funciones, y los teoremas prueban qué pasa con ellas para todos los casos o para los números de hoy.</p>
+<p><b>Límites.</b> Es un modelo de la letra. No sabe de jurisprudencia ni de práctica parlamentaria. No es una edición oficial ni asesoramiento legal.</p>
+</div>
+<footer id="foot"></footer>
+</main>
+<div class="toast" id="toast">Link copiado</div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const H=D.hallazgos,S=D.estadisticas,M=D.manifest,P=new Set(D.paginas||[]);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>n.toLocaleString('es-AR');
+const art=i=>i==='Preambulo'?'Preámbulo':i.startsWith('T')?'Transitoria '+i.slice(1):'Art. '+i.replace('bis',' bis');
+const aLink=i=>`<a href="constitucion.html#art-${i}">${art(i)}</a>`;
+// Link a una página del sitio; si todavía no existe, cae en el respaldo.
+const page=(slug,hash,label,fb)=>P.has(slug)?`<a href="${slug}.html${hash?'#'+hash:''}">${label}</a>`:fb?`<a href="${fb}">${label}</a>`:'';
+const sim=(h,fb)=>page('simuladores',h,'Probalo en el simulador',fb);
+const T=H.total_bytes,fb=H.muerto.bytes_fragmentos,tb=H.muerto.bytes_transitorias;
+const pct=(H.muerto.por_mil/10).toLocaleString('es-AR',{minimumFractionDigits:1});
+const trans=H.muerto.transitorias;
+const nag=trans.filter(t=>t.estado==='agotada').length;
+const ninc=trans.filter(t=>t.estado==='incumplida').length;
+$('pct').textContent=pct+' %';
+$('nag').textContent=nag;
+$('deadbar').innerHTML=`<div class="bar"><div style="width:${fb/T*100}%;background:var(--dead)"></div><div style="width:${tb/T*100}%;background:var(--read)"></div><div style="flex:1;background:var(--soft)"></div></div>
+<div class="legend"><span><i style="background:var(--dead)"></i>Articulado de 1853 ${(fb/T*100).toLocaleString('es-AR',{maximumFractionDigits:1})} %</span><span><i style="background:var(--read)"></i>Transitorias agotadas ${(tb/T*100).toLocaleString('es-AR',{maximumFractionDigits:1})} %</span></div>`;
+const short=s=>s.length>110?s.slice(0,110).replace(/\s\S*$/,'')+'…':s;
+$('dead-ex').innerHTML=['15','55','46','112'].map(id=>H.muerto.fragmentos.find(f=>f.id===id)).filter(Boolean)
+ .map(f=>`<li>${aLink(f.id)} <span class="mut">· desde ${f.desde}</span><br><span class="q">«${esc(short(f.cita))}»</span></li>`).join('');
+
+const may=H.mayorias.length, red=H.redacciones_distintas;
+const sinCal=H.mayorias.filter(m=>m.base==='miembros (sin calificar)').map(m=>m.art);
+const t6=trans.find(t=>t.id==='T6');
+const jur=H.apariciones.find(a=>a.frase==='jurados');
+// Cada KPI: id, número, unidad, título, frase llana, artículos, links extra, nivel, teorema, color.
+const K=[
+ {id:'diputados',n:'1395',u:'diputados',t:'La letra pide 1395 diputados. Hay 257.',
+  p:'El art. 45 dice «uno por cada treinta y tres mil habitantes». Con el censo 2022 da 1395. Desde 1983 se usa una base congelada: hoy hay un diputado cada 179 162 personas.',
+  a:['45'],x:[sim('diputados','hallazgos.html#modelos')],lv:'Lean',th:'Argen.Diputados.letra_total',c:'c-acc'},
+ {id:'dnu',n:'36',u:'de 72 senadores',t:'Con 36 senadores un DNU no se puede voltear',
+  p:'Por la Ley 26.122, un decreto de necesidad y urgencia sigue vigente salvo que lo rechacen las dos Cámaras. Si 36 senadores no lo rechazan, sigue, aunque todos los diputados voten en contra. Es el 10,9 % del Congreso; una ley necesita 129 diputados y 37 senadores.',
+  a:['99','82'],x:[sim('dnu','hallazgos.html#modelos')],lv:'Lean',th:'Argen.DNU.treinta_y_seis_senadores',c:'c-dead'},
+ {id:'mayorias',n:String(red),u:`redacciones para ${may} mayorías`,t:`La Constitución pide mayorías especiales ${may} veces y las escribe de ${red} formas`,
+  p:`«Dos tercios de los miembros presentes», «de la totalidad de los miembros», «de votos»… En ${sinCal.length} casos dice solo «miembros» y no aclara si son los presentes o todos.`,
+  a:[...new Set(sinCal)],x:[page('hallazgos','mayorias','Ver las '+may),sim('mayorias')],lv:'Lean',th:'Argen.Hallazgos.mayoria0 … mayoria22',c:'c-read'},
+ {id:'reforma',n:'86 · 172 · 220',u:'',t:'Para reformar la Constitución, ¿cuántos votos hacen falta?',
+  p:'El art. 30 pide «dos terceras partes, al menos, de sus miembros». Si son los presentes alcanzan 86 diputados; si son todos, 172; si se cuenta el Congreso reunido, 220 de 329, y los diputados solos llegan. Se discute desde 1860.',
+  a:['30'],x:[sim('mayorias','hallazgos.html#modelos')],lv:'Lean',th:'Argen.Mayorias.presentes_mitad',c:'c-acc'},
+ {id:'senado',n:'48',u:'de 72 bancas con un tercio de los votos',t:'Ganar por un punto en cada provincia da dos tercios del Senado',
+  p:'El art. 54 da dos bancas al primero y una al segundo en cada distrito. Ganar los 24 distritos con 34 % contra 33 % y 33 % da 48 bancas, los dos tercios que piden el juicio político o el acuerdo para la Corte. El tercero queda sin nada.',
+  a:['54'],x:[sim('senado','hallazgos.html#modelos')],lv:'Lean',th:'Argen.Senado.tercio_de_votos_dos_tercios_de_bancas',c:'c-acc'},
+ {id:'reeleccion',n:'28',u:'de 40 años',t:'Se puede ser presidente 28 de cada 40 años',
+  p:'El art. 90 solo prohíbe tres períodos seguidos. Dos mandatos, uno afuera, dos más: en 10 períodos se pueden ejercer 7. Lean lo prueba revisando todas las combinaciones.',
+  a:['90'],x:[sim('reeleccion','hallazgos.html#modelos')],lv:'Lean',th:'Argen.Reeleccion.diez_periodos_siete',c:'c-acc'},
+ {id:'coparticipacion',n:'30',u:'años de atraso',t:'La ley de coparticipación debía estar en 1996',
+  p:t6?esc(t6.nota):'',a:['T6','75'],x:[page('hallazgos','muerto','Estado de las 17 transitorias')],lv:'Leído',th:'',c:'c-read'},
+ {id:'erratas',n:String(H.erratas.length),u:'erratas',t:'La Constitución tiene erratas',
+  p:'«Undécimo» donde las otras 16 transitorias dicen «Primera», «Segunda»…; un signo de grado (°) en lugar del ordinal (º); oraciones sin punto final. Pequeñas, pero en el texto oficial.',
+  a:H.erratas.map(e=>e.id),x:[page('hallazgos','erratas','Ver cada una')],lv:'Lean',th:'Argen.Hallazgos.errata0 … errata_t16_sin_punto',c:'c-lean'},
+ {id:'repeticiones',n:String(H.redundancias.length),u:'frases repetidas',t:'Hay frases que están dos veces, palabra por palabra',
+  p:'El informe anual de los ministros se pide en el art. 104 (1853) y otra vez en el art. 100 (1994). El trámite de los DNU se describe dos veces. El programa de ferrocarriles y canales de 1853 está para la Nación y para las provincias.',
+  a:['100','104','75','125'],x:[page('hallazgos','redundancias','Ver las '+H.redundancias.length)],lv:'Lean',th:'Argen.Hallazgos.redundancia0 … redundancia7',c:'c-lean'},
+ {id:'jurados',n:String(jur?jur.ids.length:3),u:'veces prometido',t:'El juicio por jurados se promete desde 1853',
+  p:jur?esc(jur.nota):'',a:jur?jur.ids:['24','75','118'],x:[page('hallazgos','redundancias','Otras apariciones exactas')],lv:'Lean',th:'Argen.Hallazgos.aparece0',c:'c-read'},
+ {id:'veto',n:'86 · 25',u:'diputados · senadores',t:'El mismo número sirve para insistir y para bloquear',
+  p:'El art. 83 pide «dos tercios de votos» para insistir contra un veto. Con quórum justo, 86 diputados y 25 senadores alcanzan para insistir; con las Cámaras completas, esos mismos 86 y 25 alcanzan para impedirlo.',
+  a:['83'],x:[sim('veto','hallazgos.html#modelos')],lv:'Lean',th:'Argen.Veto.mismo_numero',c:'c-acc'},
+ {id:'sitio',n:'0',u:'días de límite',t:'El estado de sitio no tiene techo',
+  p:'Aparece en cinco artículos y ninguno fija un plazo máximo: solo «por un término limitado». Encadenando declaraciones se cubre cualquier período.',
+  a:['23','99'],x:[page('hallazgos','modelos','Ver el modelo')],lv:'Lean',th:'Argen.Hallazgos.sitio_sin_dias',c:'c-read'},
+ {id:'teoremas',n:fmt(D.teoremas),u:'teoremas',t:'Todo esto está verificado por una computadora',
+  p:`${fmt(S.palabras)} palabras y ${fmt(T)} bytes del texto oficial de InfoLEG, sin atajos: ningún teorema queda sin probar y no se usan axiomas propios.`,
+  a:[],x:[page('estudiante','','Modo estudiante: ver las pruebas'),'<a href="https://github.com/agustindelmonti/ArgenLEAN">Código fuente</a>'],lv:'Lean',th:'',c:'c-lean'},
+];
+const badge=l=>l==='Lean'?'<span class="badge b-lean">Lean</span>':'<span class="badge b-read">Leído</span>';
+$('kpis').innerHTML=K.map(k=>`<article class="kpi ${k.c}" id="kpi-${k.id}">
+<button class="share" data-id="kpi-${k.id}" title="Copiar link a este dato">Compartir</button>
+<div class="n">${k.n}${k.u?`<small>${esc(k.u)}</small>`:''}</div>
+<h3>${esc(k.t)}</h3><p>${k.p}</p>
+<div class="foot">${k.a.map(aLink).join(' ')}${k.x.filter(Boolean).map(l=>' '+l).join('')}<span style="flex:1"></span>${badge(k.lv)}</div>
+${k.th?`<div class="thm" title="Nombre del teorema en Lean">${esc(k.th)}</div>`:''}
+</article>`).join('');
+
+const GO=[
+ ['constitucion','La Constitución','Los 148 textos, con buscador y marcas de vigencia.'],
+ ['simuladores','Simuladores','Mové bancas y mirá si alcanza: veto, DNU, reforma.'],
+ ['hallazgos','Todos los hallazgos','Tablas completas con cada cita verificada.'],
+ ['grafo','Grafo','Qué artículo cita a cuál.'],
+ ['estudiante','Modo estudiante','Cada artículo con su formalización en Lean, explicada.'],
+].filter(g=>P.has(g[0]));
+$('go').innerHTML=GO.map(([s,t,d])=>`<a href="${s}.html"><b>${t}</b><span>${d}</span></a>`).join('');
+
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+document.addEventListener('click',e=>{const b=e.target.closest('.share');if(!b)return;
+ const url=location.href.replace(/#.*$/,'')+'#'+b.dataset.id;history.replaceState(null,'','#'+b.dataset.id);
+ const card=b.closest('.kpi'),text=card.querySelector('h3').textContent;
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches){navigator.share({title:'ArgenLEAN',text,url}).catch(()=>{});return}
+ (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link copiado'),()=>toast(url))});
+$('foot').innerHTML=`Texto: InfoLEG, Ley 24.430, SHA-256 del HTML <code>${M.source.sha256.slice(0,16)}…</code>, descargado el ${M.source.retrieved}. Código y pruebas: Apache 2.0. <a href="https://github.com/agustindelmonti/ArgenLEAN">Repositorio</a>.`;
+</script>
+</body>
+</html>
