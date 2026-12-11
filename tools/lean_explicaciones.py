@@ -90,6 +90,19 @@ EXPLICA = {
     "Argen.Reglas.reforma_172_siempre": "Con quórum, 172 diputados alcanzan para declarar la necesidad de reforma con cualquier lectura por Cámara.",
     "Argen.Leyes.sin_mayoria_depende": "Si la Cámara de origen no junta mayoría absoluta frente a una corrección por mayoría absoluta, el art. 81 no dice qué pasa: el resultado depende de la lectura.",
     "Argen.Hallazgos.errata_t16_sin_punto": "La disposición transitoria decimosexta termina sin punto final: el último carácter del texto no es un punto.",
+    "Argen.Reglas.veto_lecturas_coinciden": "El art. 83 manda votar «por si o por no». Si nadie se abstiene, contar los votos sobre los presentes o sobre los emitidos da lo mismo: el propio artículo descarta la lectura en la que un solo voto alcanza.",
+    "Argen.Reglas.congreso_calla_no_hay_ley": "Si una Cámara no se pronuncia, no hay ley: el art. 82 excluye la sanción tácita.",
+    "Argen.Reglas.ejecutivo_calla_es_ley": "Si el Ejecutivo no devuelve un proyecto en diez días útiles, queda aprobado (art. 80).",
+    "Argen.Reglas.asimetria": "El mismo silencio del Congreso que nunca hace una ley mantiene vigente un DNU.",
+    "Argen.Reglas.un_rechazo_depende": "Con la Ley 26.122 el rechazo de una sola Cámara no deroga un DNU; con la regla de una sola Cámara, sí. El resultado depende de la ley, no de la Constitución.",
+    "Argen.Reglas.tributaria_nunca": "Un decreto de necesidad y urgencia sobre materia tributaria nunca es válido, haya o no urgencia: la excepción del art. 99 inc. 3 gana sobre la regla.",
+    "Argen.Reglas.dnu_valido_iff": "Un DNU es válido si y solo si hay circunstancias excepcionales, no toca materia penal, tributaria, electoral ni de partidos, y cumple la forma (acuerdo de ministros).",
+    "Argen.Reglas.sin_flagrancia_nunca": "Un legislador no puede ser arrestado salvo que lo sorprendan en flagrancia por un delito con pena grave (art. 69).",
+    "Argen.Reglas.Transitorias.coincide_con_hallazgos": "El estado de cada disposición transitoria (vigente, agotada o incumplida) se calcula a partir de los plazos del texto y de hechos con fuente, y coincide con el que figura en los hallazgos.",
+    "Argen.Reglas.Transitorias.agotadas_son_las_del_porcentaje": "Las transitorias que el cálculo da por agotadas son exactamente las que entran en el porcentaje de texto que ya no rige.",
+    "Argen.Reglas.Transitorias.solo_la_sexta_incumplida": "La única obligación con plazo vencido y sin cumplir es la de la sexta: la ley de coparticipación, que debía sancionarse antes de fin de 1996.",
+    "Argen.Reglas.Transitorias.cumplidas_tarde": "La tercera (ley de iniciativa popular) y la decimoquinta (jefe de Gobierno y ley de la Ciudad) se cumplieron, pero después del plazo.",
+    "Argen.Reglas.Transitorias.estable": "Como todos los plazos son anteriores a 2011, el resultado es el mismo para cualquier fecha de corte posterior.",
     "Argen.total_bytes": "El texto completo ocupa 79 367 bytes. Si alguien cambia una letra del texto oficial, este número cambia y el proyecto no compila.",
 }
 
@@ -108,6 +121,8 @@ MODELO_ARTS = {
 
 # Teoremas de modelos con artículos propios (reemplaza MODELO_ARTS para ese teorema).
 TEOREMA_ARTS = {
+    "Argen.Reglas.Transitorias.solo_la_sexta_incumplida": ["T6"],
+    "Argen.Reglas.Transitorias.cumplidas_tarde": ["T3", "T15"],
     "Argen.Hallazgos.sitio_sin_plazo": ["23", "43", "61", "75", "99"],
     "Argen.Mayorias.quorum_dip": ["64"], "Argen.Mayorias.quorum_sen": ["64"],
     "Argen.Mayorias.dos_tercios_dip": ["30"], "Argen.Mayorias.dos_tercios_sen": ["30"],

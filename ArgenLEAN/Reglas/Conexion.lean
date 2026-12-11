@@ -72,10 +72,24 @@ theorem veto_presentes_86 :
 
 /-- …pero si los votos son solo los emitidos y el resto se abstiene, un voto
     afirmativo contra ninguno negativo ya son «dos tercios de votos». Es una lectura
-    extrema de la letra; la práctica parlamentaria la descarta, y por eso es una
-    variante y no el modelo. -/
+    extrema de la letra, y el mismo artículo la descarta (ver `veto_sin_abstencion`). -/
 theorem veto_emitidos_1 :
     Clausulas.a83.umbral.aprueba ⟨.totalidad, .emitidos⟩ ⟨257, 129, 1, 0⟩ = true := by decide
+
+/-- El art. 83 exige votaciones «nominales, por si o por no»: no prevé abstención. -/
+cite veto_por_si_o_no : a83 says "nominales, por si o por no"
+
+/-- Una sesión en la que cada presente vota sí o no. -/
+def Sesion.SinAbstencion (s : Sesion) : Prop := s.si + s.no = s.p
+
+/-- **El texto resuelve la ambigüedad.** Si todos los presentes votan por sí o por no,
+    como manda el mismo art. 83, las dos lecturas de «votos» dan el mismo resultado:
+    el caso de `veto_emitidos_1` (abstenciones) queda fuera de la letra. -/
+theorem veto_lecturas_coinciden (m : LecturaMiembros) (s : Sesion) (h : s.SinAbstencion) :
+    Clausulas.a83.umbral.aprueba ⟨m, .presentes⟩ s =
+      Clausulas.a83.umbral.aprueba ⟨m, .emitidos⟩ s := by
+  simp only [Clausulas.a83, Umbral.aprueba, Umbral.baseDe, Sesion.SinAbstencion] at h ⊢
+  rw [h]
 
 /-- **Robusto.** Con quórum, 172 diputados insisten contra el veto con cualquier lectura. -/
 theorem veto_172_siempre (l : Lectura) (s : Sesion) (h : s.Ok) (hn : s.n = 257)
