@@ -1,0 +1,1250 @@
+{
+ "disposiciones": 148,
+ "palabras": 12395,
+ "bytes": 79367,
+ "por_disposicion": [
+  {
+   "id": "Preambulo",
+   "title": "Preámbulo",
+   "seccion": "Preámbulo",
+   "bytes": 672,
+   "palabras": 100
+  },
+  {
+   "id": "1",
+   "title": "Artículo 1",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 152,
+   "palabras": 20
+  },
+  {
+   "id": "2",
+   "title": "Artículo 2",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 83,
+   "palabras": 11
+  },
+  {
+   "id": "3",
+   "title": "Artículo 3",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 265,
+   "palabras": 41
+  },
+  {
+   "id": "4",
+   "title": "Artículo 4",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 510,
+   "palabras": 82
+  },
+  {
+   "id": "5",
+   "title": "Artículo 5",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 407,
+   "palabras": 58
+  },
+  {
+   "id": "6",
+   "title": "Artículo 6",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 326,
+   "palabras": 47
+  },
+  {
+   "id": "7",
+   "title": "Artículo 7",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 269,
+   "palabras": 42
+  },
+  {
+   "id": "8",
+   "title": "Artículo 8",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 244,
+   "palabras": 36
+  },
+  {
+   "id": "9",
+   "title": "Artículo 9",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 155,
+   "palabras": 26
+  },
+  {
+   "id": "10",
+   "title": "Artículo 10",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 237,
+   "palabras": 38
+  },
+  {
+   "id": "11",
+   "title": "Artículo 11",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 433,
+   "palabras": 66
+  },
+  {
+   "id": "12",
+   "title": "Artículo 12",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 270,
+   "palabras": 45
+  },
+  {
+   "id": "13",
+   "title": "Artículo 13",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 255,
+   "palabras": 41
+  },
+  {
+   "id": "14",
+   "title": "Artículo 14",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 493,
+   "palabras": 79
+  },
+  {
+   "id": "14bis",
+   "title": "Artículo 14 bis",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 1474,
+   "palabras": 210
+  },
+  {
+   "id": "15",
+   "title": "Artículo 15",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 493,
+   "palabras": 84
+  },
+  {
+   "id": "16",
+   "title": "Artículo 16",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 320,
+   "palabras": 54
+  },
+  {
+   "id": "17",
+   "title": "Artículo 17",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 719,
+   "palabras": 114
+  },
+  {
+   "id": "18",
+   "title": "Artículo 18",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 1014,
+   "palabras": 169
+  },
+  {
+   "id": "19",
+   "title": "Artículo 19",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 336,
+   "palabras": 61
+  },
+  {
+   "id": "20",
+   "title": "Artículo 20",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 601,
+   "palabras": 89
+  },
+  {
+   "id": "21",
+   "title": "Artículo 21",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 377,
+   "palabras": 64
+  },
+  {
+   "id": "22",
+   "title": "Artículo 22",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 273,
+   "palabras": 44
+  },
+  {
+   "id": "23",
+   "title": "Artículo 23",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 614,
+   "palabras": 99
+  },
+  {
+   "id": "24",
+   "title": "Artículo 24",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 139,
+   "palabras": 22
+  },
+  {
+   "id": "25",
+   "title": "Artículo 25",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 304,
+   "palabras": 47
+  },
+  {
+   "id": "26",
+   "title": "Artículo 26",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 178,
+   "palabras": 28
+  },
+  {
+   "id": "27",
+   "title": "Artículo 27",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 246,
+   "palabras": 37
+  },
+  {
+   "id": "28",
+   "title": "Artículo 28",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 163,
+   "palabras": 23
+  },
+  {
+   "id": "29",
+   "title": "Artículo 29",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 529,
+   "palabras": 84
+  },
+  {
+   "id": "30",
+   "title": "Artículo 30",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 280,
+   "palabras": 48
+  },
+  {
+   "id": "31",
+   "title": "Artículo 31",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 478,
+   "palabras": 76
+  },
+  {
+   "id": "32",
+   "title": "Artículo 32",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 142,
+   "palabras": 21
+  },
+  {
+   "id": "33",
+   "title": "Artículo 33",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 262,
+   "palabras": 40
+  },
+  {
+   "id": "34",
+   "title": "Artículo 34",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 386,
+   "palabras": 67
+  },
+  {
+   "id": "35",
+   "title": "Artículo 35",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 391,
+   "palabras": 53
+  },
+  {
+   "id": "36",
+   "title": "Artículo 36",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 1146,
+   "palabras": 165
+  },
+  {
+   "id": "37",
+   "title": "Artículo 37",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 460,
+   "palabras": 71
+  },
+  {
+   "id": "38",
+   "title": "Artículo 38",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 650,
+   "palabras": 94
+  },
+  {
+   "id": "39",
+   "title": "Artículo 39",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 671,
+   "palabras": 98
+  },
+  {
+   "id": "40",
+   "title": "Artículo 40",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 643,
+   "palabras": 104
+  },
+  {
+   "id": "41",
+   "title": "Artículo 41",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 952,
+   "palabras": 138
+  },
+  {
+   "id": "42",
+   "title": "Artículo 42",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 961,
+   "palabras": 148
+  },
+  {
+   "id": "43",
+   "title": "Artículo 43",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 1753,
+   "palabras": 275
+  },
+  {
+   "id": "44",
+   "title": "Artículo 44",
+   "seccion": "Segunda Parte · Título Primero · Sección Primera: Del Poder Legislativo",
+   "bytes": 207,
+   "palabras": 36
+  },
+  {
+   "id": "45",
+   "title": "Artículo 45",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 615,
+   "palabras": 101
+  },
+  {
+   "id": "46",
+   "title": "Artículo 46",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 462,
+   "palabras": 92
+  },
+  {
+   "id": "47",
+   "title": "Artículo 47",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 179,
+   "palabras": 28
+  },
+  {
+   "id": "48",
+   "title": "Artículo 48",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 230,
+   "palabras": 39
+  },
+  {
+   "id": "49",
+   "title": "Artículo 49",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 210,
+   "palabras": 34
+  },
+  {
+   "id": "50",
+   "title": "Artículo 50",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 278,
+   "palabras": 45
+  },
+  {
+   "id": "51",
+   "title": "Artículo 51",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 130,
+   "palabras": 23
+  },
+  {
+   "id": "52",
+   "title": "Artículo 52",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 142,
+   "palabras": 20
+  },
+  {
+   "id": "53",
+   "title": "Artículo 53",
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "bytes": 492,
+   "palabras": 84
+  },
+  {
+   "id": "54",
+   "title": "Artículo 54",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 336,
+   "palabras": 57
+  },
+  {
+   "id": "55",
+   "title": "Artículo 55",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 311,
+   "palabras": 55
+  },
+  {
+   "id": "56",
+   "title": "Artículo 56",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 214,
+   "palabras": 35
+  },
+  {
+   "id": "57",
+   "title": "Artículo 57",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 145,
+   "palabras": 25
+  },
+  {
+   "id": "58",
+   "title": "Artículo 58",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 179,
+   "palabras": 28
+  },
+  {
+   "id": "59",
+   "title": "Artículo 59",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 373,
+   "palabras": 60
+  },
+  {
+   "id": "60",
+   "title": "Artículo 60",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 309,
+   "palabras": 51
+  },
+  {
+   "id": "61",
+   "title": "Artículo 61",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 185,
+   "palabras": 31
+  },
+  {
+   "id": "62",
+   "title": "Artículo 62",
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "bytes": 193,
+   "palabras": 31
+  },
+  {
+   "id": "63",
+   "title": "Artículo 63",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 264,
+   "palabras": 40
+  },
+  {
+   "id": "64",
+   "title": "Artículo 64",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 352,
+   "palabras": 60
+  },
+  {
+   "id": "65",
+   "title": "Artículo 65",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 212,
+   "palabras": 31
+  },
+  {
+   "id": "66",
+   "title": "Artículo 66",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 427,
+   "palabras": 70
+  },
+  {
+   "id": "67",
+   "title": "Artículo 67",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 205,
+   "palabras": 32
+  },
+  {
+   "id": "68",
+   "title": "Artículo 68",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 190,
+   "palabras": 27
+  },
+  {
+   "id": "69",
+   "title": "Artículo 69",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 341,
+   "palabras": 59
+  },
+  {
+   "id": "70",
+   "title": "Artículo 70",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 323,
+   "palabras": 49
+  },
+  {
+   "id": "71",
+   "title": "Artículo 71",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 170,
+   "palabras": 28
+  },
+  {
+   "id": "72",
+   "title": "Artículo 72",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 181,
+   "palabras": 26
+  },
+  {
+   "id": "73",
+   "title": "Artículo 73",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 133,
+   "palabras": 21
+  },
+  {
+   "id": "74",
+   "title": "Artículo 74",
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "bytes": 143,
+   "palabras": 24
+  },
+  {
+   "id": "75",
+   "title": "Artículo 75",
+   "seccion": "Poder Legislativo · Capítulo Cuarto: Atribuciones del Congreso",
+   "bytes": 11958,
+   "palabras": 1815
+  },
+  {
+   "id": "76",
+   "title": "Artículo 76",
+   "seccion": "Poder Legislativo · Capítulo Cuarto: Atribuciones del Congreso",
+   "bytes": 478,
+   "palabras": 71
+  },
+  {
+   "id": "77",
+   "title": "Artículo 77",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 387,
+   "palabras": 59
+  },
+  {
+   "id": "78",
+   "title": "Artículo 78",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 248,
+   "palabras": 44
+  },
+  {
+   "id": "79",
+   "title": "Artículo 79",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 502,
+   "palabras": 82
+  },
+  {
+   "id": "80",
+   "title": "Artículo 80",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 513,
+   "palabras": 79
+  },
+  {
+   "id": "81",
+   "title": "Artículo 81",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 1228,
+   "palabras": 197
+  },
+  {
+   "id": "82",
+   "title": "Artículo 82",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 135,
+   "palabras": 21
+  },
+  {
+   "id": "83",
+   "title": "Artículo 83",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 708,
+   "palabras": 123
+  },
+  {
+   "id": "84",
+   "title": "Artículo 84",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 194,
+   "palabras": 33
+  },
+  {
+   "id": "85",
+   "title": "Artículo 85",
+   "seccion": "Poder Legislativo · Capítulo Sexto: De la Auditoría General de la Nación",
+   "bytes": 1153,
+   "palabras": 169
+  },
+  {
+   "id": "86",
+   "title": "Artículo 86",
+   "seccion": "Poder Legislativo · Capítulo Séptimo: Del Defensor del Pueblo",
+   "bytes": 914,
+   "palabras": 142
+  },
+  {
+   "id": "87",
+   "title": "Artículo 87",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 139,
+   "palabras": 22
+  },
+  {
+   "id": "88",
+   "title": "Artículo 88",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 452,
+   "palabras": 68
+  },
+  {
+   "id": "89",
+   "title": "Artículo 89",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 254,
+   "palabras": 39
+  },
+  {
+   "id": "90",
+   "title": "Artículo 90",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 330,
+   "palabras": 52
+  },
+  {
+   "id": "91",
+   "title": "Artículo 91",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 215,
+   "palabras": 40
+  },
+  {
+   "id": "92",
+   "title": "Artículo 92",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 300,
+   "palabras": 49
+  },
+  {
+   "id": "93",
+   "title": "Artículo 93",
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 389,
+   "palabras": 58
+  },
+  {
+   "id": "94",
+   "title": "Artículo 94",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "bytes": 229,
+   "palabras": 34
+  },
+  {
+   "id": "95",
+   "title": "Artículo 95",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "bytes": 134,
+   "palabras": 21
+  },
+  {
+   "id": "96",
+   "title": "Artículo 96",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "bytes": 182,
+   "palabras": 27
+  },
+  {
+   "id": "97",
+   "title": "Artículo 97",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "bytes": 266,
+   "palabras": 39
+  },
+  {
+   "id": "98",
+   "title": "Artículo 98",
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "bytes": 452,
+   "palabras": 68
+  },
+  {
+   "id": "99",
+   "title": "Artículo 99",
+   "seccion": "Poder Ejecutivo · Capítulo Tercero: Atribuciones del Poder Ejecutivo",
+   "bytes": 5590,
+   "palabras": 889
+  },
+  {
+   "id": "100",
+   "title": "Artículo 100",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 2716,
+   "palabras": 422
+  },
+  {
+   "id": "101",
+   "title": "Artículo 101",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 511,
+   "palabras": 91
+  },
+  {
+   "id": "102",
+   "title": "Artículo 102",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 124,
+   "palabras": 20
+  },
+  {
+   "id": "103",
+   "title": "Artículo 103",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 197,
+   "palabras": 28
+  },
+  {
+   "id": "104",
+   "title": "Artículo 104",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 215,
+   "palabras": 33
+  },
+  {
+   "id": "105",
+   "title": "Artículo 105",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 102,
+   "palabras": 16
+  },
+  {
+   "id": "106",
+   "title": "Artículo 106",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 119,
+   "palabras": 20
+  },
+  {
+   "id": "107",
+   "title": "Artículo 107",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 177,
+   "palabras": 31
+  },
+  {
+   "id": "108",
+   "title": "Artículo 108",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 197,
+   "palabras": 32
+  },
+  {
+   "id": "109",
+   "title": "Artículo 109",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 171,
+   "palabras": 24
+  },
+  {
+   "id": "110",
+   "title": "Artículo 110",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 313,
+   "palabras": 49
+  },
+  {
+   "id": "111",
+   "title": "Artículo 111",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 185,
+   "palabras": 31
+  },
+  {
+   "id": "112",
+   "title": "Artículo 112",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 344,
+   "palabras": 52
+  },
+  {
+   "id": "113",
+   "title": "Artículo 113",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 93,
+   "palabras": 14
+  },
+  {
+   "id": "114",
+   "title": "Artículo 114",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 1379,
+   "palabras": 206
+  },
+  {
+   "id": "115",
+   "title": "Artículo 115",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 806,
+   "palabras": 124
+  },
+  {
+   "id": "116",
+   "title": "Artículo 116",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "bytes": 739,
+   "palabras": 123
+  },
+  {
+   "id": "117",
+   "title": "Artículo 117",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "bytes": 323,
+   "palabras": 47
+  },
+  {
+   "id": "118",
+   "title": "Artículo 118",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "bytes": 507,
+   "palabras": 84
+  },
+  {
+   "id": "119",
+   "title": "Artículo 119",
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "bytes": 351,
+   "palabras": 59
+  },
+  {
+   "id": "120",
+   "title": "Artículo 120",
+   "seccion": "Sección Cuarta: Del Ministerio Público",
+   "bytes": 526,
+   "palabras": 80
+  },
+  {
+   "id": "121",
+   "title": "Artículo 121",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 205,
+   "palabras": 31
+  },
+  {
+   "id": "122",
+   "title": "Artículo 122",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 196,
+   "palabras": 28
+  },
+  {
+   "id": "123",
+   "title": "Artículo 123",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 254,
+   "palabras": 35
+  },
+  {
+   "id": "124",
+   "title": "Artículo 124",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 608,
+   "palabras": 92
+  },
+  {
+   "id": "125",
+   "title": "Artículo 125",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 831,
+   "palabras": 118
+  },
+  {
+   "id": "126",
+   "title": "Artículo 126",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 847,
+   "palabras": 124
+  },
+  {
+   "id": "127",
+   "title": "Artículo 127",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 326,
+   "palabras": 54
+  },
+  {
+   "id": "128",
+   "title": "Artículo 128",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 151,
+   "palabras": 23
+  },
+  {
+   "id": "129",
+   "title": "Artículo 129",
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "bytes": 580,
+   "palabras": 94
+  },
+  {
+   "id": "T1",
+   "title": "Disposición transitoria Primera",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 500,
+   "palabras": 72
+  },
+  {
+   "id": "T2",
+   "title": "Disposición transitoria Segunda",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 233,
+   "palabras": 38
+  },
+  {
+   "id": "T3",
+   "title": "Disposición transitoria Tercera",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 167,
+   "palabras": 26
+  },
+  {
+   "id": "T4",
+   "title": "Disposición transitoria Cuarta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 2513,
+   "palabras": 405
+  },
+  {
+   "id": "T5",
+   "title": "Disposición transitoria Quinta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 308,
+   "palabras": 52
+  },
+  {
+   "id": "T6",
+   "title": "Disposición transitoria Sexta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 823,
+   "palabras": 121
+  },
+  {
+   "id": "T7",
+   "title": "Disposición transitoria Séptima",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 207,
+   "palabras": 32
+  },
+  {
+   "id": "T8",
+   "title": "Disposición transitoria Octava",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 280,
+   "palabras": 42
+  },
+  {
+   "id": "T9",
+   "title": "Disposición transitoria Novena",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 161,
+   "palabras": 23
+  },
+  {
+   "id": "T10",
+   "title": "Disposición transitoria Décima",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 162,
+   "palabras": 30
+  },
+  {
+   "id": "T11",
+   "title": "Disposición transitoria Undécimo",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 228,
+   "palabras": 37
+  },
+  {
+   "id": "T12",
+   "title": "Disposición transitoria Duodécima",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 462,
+   "palabras": 80
+  },
+  {
+   "id": "T13",
+   "title": "Disposición transitoria Decimotercera",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 300,
+   "palabras": 42
+  },
+  {
+   "id": "T14",
+   "title": "Disposición transitoria Decimocuarta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 283,
+   "palabras": 44
+  },
+  {
+   "id": "T15",
+   "title": "Disposición transitoria Decimoquinta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 759,
+   "palabras": 123
+  },
+  {
+   "id": "T16",
+   "title": "Disposición transitoria Decimosexta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 551,
+   "palabras": 86
+  },
+  {
+   "id": "T17",
+   "title": "Disposición transitoria Decimoséptima",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 130,
+   "palabras": 15
+  }
+ ],
+ "por_seccion": [
+  {
+   "seccion": "Preámbulo",
+   "disposiciones": 1,
+   "palabras": 100,
+   "bytes": 672
+  },
+  {
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "disposiciones": 36,
+   "palabras": 2166,
+   "bytes": 13818
+  },
+  {
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "disposiciones": 8,
+   "palabras": 1093,
+   "bytes": 7236
+  },
+  {
+   "seccion": "Segunda Parte · Título Primero · Sección Primera: Del Poder Legislativo",
+   "disposiciones": 1,
+   "palabras": 36,
+   "bytes": 207
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Primero: De la Cámara de Diputados",
+   "disposiciones": 9,
+   "palabras": 466,
+   "bytes": 2738
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Segundo: Del Senado",
+   "disposiciones": 9,
+   "palabras": 373,
+   "bytes": 2245
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Tercero: Disposiciones comunes a ambas Cámaras",
+   "disposiciones": 12,
+   "palabras": 467,
+   "bytes": 2941
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Cuarto: Atribuciones del Congreso",
+   "disposiciones": 2,
+   "palabras": 1886,
+   "bytes": 12436
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "disposiciones": 8,
+   "palabras": 638,
+   "bytes": 3915
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Sexto: De la Auditoría General de la Nación",
+   "disposiciones": 1,
+   "palabras": 169,
+   "bytes": 1153
+  },
+  {
+   "seccion": "Poder Legislativo · Capítulo Séptimo: Del Defensor del Pueblo",
+   "disposiciones": 1,
+   "palabras": 142,
+   "bytes": 914
+  },
+  {
+   "seccion": "Poder Ejecutivo · Capítulo Primero: De su naturaleza y duración",
+   "disposiciones": 7,
+   "palabras": 328,
+   "bytes": 2079
+  },
+  {
+   "seccion": "Poder Ejecutivo · Capítulo Segundo: De la forma y tiempo de la elección",
+   "disposiciones": 5,
+   "palabras": 189,
+   "bytes": 1263
+  },
+  {
+   "seccion": "Poder Ejecutivo · Capítulo Tercero: Atribuciones del Poder Ejecutivo",
+   "disposiciones": 1,
+   "palabras": 889,
+   "bytes": 5590
+  },
+  {
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "disposiciones": 8,
+   "palabras": 661,
+   "bytes": 4161
+  },
+  {
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "disposiciones": 8,
+   "palabras": 532,
+   "bytes": 3488
+  },
+  {
+   "seccion": "Poder Judicial · Capítulo Segundo: Atribuciones del Poder Judicial",
+   "disposiciones": 4,
+   "palabras": 313,
+   "bytes": 1920
+  },
+  {
+   "seccion": "Sección Cuarta: Del Ministerio Público",
+   "disposiciones": 1,
+   "palabras": 80,
+   "bytes": 526
+  },
+  {
+   "seccion": "Segunda Parte · Título Segundo: Gobiernos de provincia",
+   "disposiciones": 9,
+   "palabras": 599,
+   "bytes": 3998
+  },
+  {
+   "seccion": "Disposiciones transitorias",
+   "disposiciones": 17,
+   "palabras": 1268,
+   "bytes": 8067
+  }
+ ],
+ "mas_largas": [
+  {
+   "id": "75",
+   "title": "Artículo 75",
+   "seccion": "Poder Legislativo · Capítulo Cuarto: Atribuciones del Congreso",
+   "bytes": 11958,
+   "palabras": 1815
+  },
+  {
+   "id": "99",
+   "title": "Artículo 99",
+   "seccion": "Poder Ejecutivo · Capítulo Tercero: Atribuciones del Poder Ejecutivo",
+   "bytes": 5590,
+   "palabras": 889
+  },
+  {
+   "id": "100",
+   "title": "Artículo 100",
+   "seccion": "Poder Ejecutivo · Capítulo Cuarto: Del jefe de gabinete y demás ministros",
+   "bytes": 2716,
+   "palabras": 422
+  },
+  {
+   "id": "T4",
+   "title": "Disposición transitoria Cuarta",
+   "seccion": "Disposiciones transitorias",
+   "bytes": 2513,
+   "palabras": 405
+  },
+  {
+   "id": "43",
+   "title": "Artículo 43",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 1753,
+   "palabras": 275
+  },
+  {
+   "id": "14bis",
+   "title": "Artículo 14 bis",
+   "seccion": "Primera Parte · Capítulo Primero: Declaraciones, derechos y garantías",
+   "bytes": 1474,
+   "palabras": 210
+  },
+  {
+   "id": "114",
+   "title": "Artículo 114",
+   "seccion": "Poder Judicial · Capítulo Primero: De su naturaleza y duración",
+   "bytes": 1379,
+   "palabras": 206
+  },
+  {
+   "id": "81",
+   "title": "Artículo 81",
+   "seccion": "Poder Legislativo · Capítulo Quinto: De la formación y sanción de las leyes",
+   "bytes": 1228,
+   "palabras": 197
+  },
+  {
+   "id": "85",
+   "title": "Artículo 85",
+   "seccion": "Poder Legislativo · Capítulo Sexto: De la Auditoría General de la Nación",
+   "bytes": 1153,
+   "palabras": 169
+  },
+  {
+   "id": "36",
+   "title": "Artículo 36",
+   "seccion": "Primera Parte · Capítulo Segundo: Nuevos derechos y garantías",
+   "bytes": 1146,
+   "palabras": 165
+  }
+ ],
+ "remisiones": {
+  "«la ley» / «una ley» / «ley especial»": 36,
+  "«el Congreso» como sujeto": 28,
+  "«mayoría absoluta»": 19,
+  "«dos tercios» / «dos terceras partes»": 13
+ },
+ "nombres_del_presidente": {
+  "presidente de la Nación": 15,
+  "Presidente de la Nación": 6,
+  "presidente de la República": 2,
+  "Presidente de la República": 1,
+  "Poder Ejecutivo": 21
+ }
+}

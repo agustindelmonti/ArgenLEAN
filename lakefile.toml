@@ -1,0 +1,5 @@
+name = "ArgenLEAN"
+defaultTargets = ["ArgenLEAN"]
+
+[[lean_lib]]
+name = "ArgenLEAN"

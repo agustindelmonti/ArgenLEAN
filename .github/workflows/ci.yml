@@ -1,0 +1,26 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: lake build
+        run: lake build
+      - name: Auditoría de axiomas
+        run: bash tools/audit.sh
+      - name: Los hallazgos generados están al día
+        run: |
+          python3 tools/hallazgos.py
+          python3 tools/export.py
+          python3 tools/gen_audit.py
+          git diff --exit-code
+      - name: Sitio
+        run: python3 tools/build_site.py
