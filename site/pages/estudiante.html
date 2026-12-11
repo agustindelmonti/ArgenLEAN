@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modo estudiante · ArgenLEAN</title>
+<meta name="description" content="Cada artículo de la Constitución Nacional al lado de su formalización en Lean 4, con los teoremas explicados en castellano.">
+<style>__CSS__</style>
+<style>
+.es-hero p{max-width:72ch}
+.es-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:18px 0}
+.es-how div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.es-how b{display:block;margin-bottom:4px}
+.es-tools{position:sticky;top:44px;background:var(--bg);padding:10px 0;z-index:3;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.es-tools input{flex:1 1 260px}
+.es-tools button{font:inherit;font-size:.86rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--fg);cursor:pointer}
+.es-tools button.on{background:var(--lean);border-color:var(--lean);color:#fff}
+.es-art{border-top:1px solid var(--line);padding:18px 0 6px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:22px}
+@media (max-width:820px){.es-art{grid-template-columns:1fr;gap:6px}}
+.es-art h3{margin:0 0 2px;font-size:1.08rem}.es-art .sec{font-size:.8rem;color:var(--mut)}
+.es-txt{font-family:ui-serif,Georgia,serif;font-size:.95rem;line-height:1.55;white-space:pre-line;max-height:16em;overflow:hidden;position:relative;margin:8px 0}
+.es-txt.full{max-height:none}
+.es-txt:not(.full)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3em;background:linear-gradient(transparent,var(--bg))}
+.es-more{font-size:.84rem;background:none;border:0;color:var(--acc);cursor:pointer;padding:0}
+.es-art .le{margin-top:0}
+.es-cnt{color:var(--mut);font-size:.9rem}
+.es-mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.es-mods a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none;color:var(--fg)}
+.es-mods a span{display:block;color:var(--mut);font-size:.85rem}
+</style>
+</head>
+<body>
+__NAV__
+<main>
+<section class="es-hero">
+<p class="mut" style="margin-top:0">Modo estudiante · formalización en Lean 4</p>
+<h1>La Constitución, artículo por artículo, como teoremas</h1>
+<p>A la izquierda, el texto oficial. A la derecha, lo que <a href="https://lean-lang.org">Lean</a> prueba sobre ese artículo: citas exactas, ausencias, repeticiones y modelos de las reglas (mayorías, veto, DNU, reelección). Cada teorema viene explicado en castellano, y debajo está el código y cómo se prueba.</p>
+</section>
+
+<div class="es-how">
+<div><b>1. El texto es código</b>Los 148 textos de la Constitución están cargados en Lean byte por byte desde InfoLEG. Un artículo es un dato, no una paráfrasis.</div>
+<div><b>2. Un teorema es una afirmación con prueba</b>«El art. 30 dice "dos terceras partes, al menos, de sus miembros"» o «con 36 senadores un DNU sigue vigente». Lean no acepta la afirmación sin prueba.</div>
+<div><b>3. El kernel lo verifica</b>El núcleo de Lean revisa cada prueba. Si una cita tiene una tilde de más o una cuenta da distinto, el proyecto no compila y el sitio no se publica.</div>
+<div><b>4. Lo que no prueba</b>Los modelos formalizan la letra, no la jurisprudencia ni la práctica parlamentaria. Donde la letra admite varias lecturas, el modelo las separa (art. 30). No es asesoramiento legal.</div>
+</div>
+
+<h2 id="articulos">Artículos formalizados</h2>
+<p class="es-cnt" id="es-cnt"></p>
+<div class="es-tools">
+<input type="search" id="es-q" placeholder="Buscar en artículos y teoremas: veto, quórum, jurados, 36…" aria-label="Buscar">
+<button data-f="todos" class="on">Todos</button><button data-f="modelo">Con modelo</button><button data-f="cita">Citas y ausencias</button><button data-f="general">Valen para todos los casos</button>
+<button id="es-open">Abrir todo</button>
+</div>
+<div id="es-list"></div>
+
+<h2 id="toda">Sobre toda la Constitución</h2>
+<p>Teoremas que no hablan de un artículo sino del texto entero: cuántas disposiciones tiene, cuántos bytes mide y qué porcentaje es derecho muerto.</p>
+<div id="es-gen"></div>
+
+<h2 id="modelos">Modelos</h2>
+<p>Cada modelo escribe una regla institucional como función de Lean y prueba sus consecuencias.</p>
+<div class="es-mods" id="es-mods"></div>
+
+<footer>Generado desde <code>data/lean.json</code> (<code>tools/lean_index.py</code>). Código: <a href="https://github.com/agustindelmonti/argenlean">github.com/agustindelmonti/argenlean</a>.</footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script src="estudiante.js"></script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById("data").textContent);
+  var E = window.ArgenEstudiante, esc = E.esc;
+  var arts = D.constitucion || [];
+  var filtro = "todos", q = "";
+  function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function nombre(a) { return a.id === "Preambulo" ? "Preámbulo" : a.title; }
+
+  E.cargar().then(function (L) {
+    var lista = arts.filter(function (a) { return L.articulos[a.id] || L.articulo_modelos[a.id]; });
+    var cont = document.getElementById("es-list");
+    cont.innerHTML = lista.map(function (a) {
+      var ts = (L.articulos[a.id] || []).map(function (n) { return L.teoremas[n]; });
+      var bolsa = norm([a.title, a.text].concat(ts.map(function (t) { return t.explicacion + " " + t.lean + " " + t.nombre; })).join(" "));
+      var f = ["todos"];
+      if (L.articulo_modelos[a.id]) f.push("modelo");
+      if (ts.some(function (t) { return t.tipo === "cite" || t.tipo === "absent"; })) f.push("cita");
+      if (ts.some(function (t) { return t.alcance === "general"; })) f.push("general");
+      return '<article class="es-art" id="art-' + esc(a.id) + '" data-f="' + f.join(" ") + '" data-q="' + esc(bolsa) + '">' +
+        "<div><h3><a href=\"constitucion.html#art-" + esc(a.id) + '">' + esc(nombre(a)) + "</a></h3>" +
+        '<div class="sec">' + esc(a.seccion || "") + "</div>" +
+        '<div class="es-txt">' + esc(a.text) + "</div>" +
+        (a.text.length > 600 ? '<button class="es-more">Ver texto completo</button>' : "") + "</div>" +
+        '<div data-lean-for="' + esc(a.id) + '"></div></article>';
+    }).join("");
+    Array.prototype.forEach.call(cont.querySelectorAll(".es-txt"), function (t) {
+      if (t.textContent.length <= 600) t.classList.add("full");
+    });
+    var nt = Object.keys(L.teoremas).length;
+    document.getElementById("es-cnt").textContent = lista.length + " disposiciones con formalización · " + nt + " teoremas indexados · " + Object.keys(L.modelos).length + " modelos";
+
+    document.getElementById("es-gen").innerHTML = '<div class="le" style="padding:4px 14px">' +
+      L.generales.map(function (n) { return E.teorema(L.teoremas[n], L); }).join("") + "</div>";
+
+    document.getElementById("es-mods").innerHTML = Object.keys(L.modelos).map(function (k) {
+      var m = L.modelos[k];
+      var first = m.articulos[0];
+      return '<a href="#art-' + esc(first) + '"><b>' + esc(m.titulo || k) + "</b><span>Arts. " + esc(m.articulos.join(", ")) +
+        " · " + Object.values(L.teoremas).filter(function (t) { return t.modelo === k; }).length + " teoremas</span></a>";
+    }).join("");
+
+    function aplicar() {
+      var nq = norm(q), vis = 0;
+      Array.prototype.forEach.call(cont.children, function (el) {
+        var ok = el.dataset.f.split(" ").indexOf(filtro) >= 0 && (!nq || el.dataset.q.indexOf(nq) >= 0);
+        el.hidden = !ok; if (ok) vis++;
+      });
+      document.getElementById("es-cnt").textContent = vis + " de " + lista.length + " disposiciones con formalización · " + nt + " teoremas · " + Object.keys(L.modelos).length + " modelos";
+    }
+    document.getElementById("es-q").addEventListener("input", function (e) { q = e.target.value; aplicar(); });
+    Array.prototype.forEach.call(document.querySelectorAll(".es-tools button[data-f]"), function (b) {
+      b.addEventListener("click", function () {
+        filtro = b.dataset.f;
+        Array.prototype.forEach.call(document.querySelectorAll(".es-tools button[data-f]"), function (x) { x.classList.toggle("on", x === b); });
+        aplicar();
+      });
+    });
+    var abierto = false;
+    document.getElementById("es-open").addEventListener("click", function (e) {
+      abierto = !abierto; E.abierto = abierto;
+      e.target.textContent = abierto ? "Cerrar todo" : "Abrir todo";
+      Array.prototype.forEach.call(document.querySelectorAll("#es-list details.le"), function (d) { d.open = abierto; });
+    });
+    cont.addEventListener("click", function (e) {
+      if (e.target.classList.contains("es-more")) {
+        var t = e.target.previousElementSibling; t.classList.toggle("full");
+        e.target.textContent = t.classList.contains("full") ? "Ver menos" : "Ver texto completo";
+      }
+    });
+    // abrir el artículo del hash (#art-30) o, por defecto, el art. 30 como ejemplo
+    function abrirHash() {
+      var id = (location.hash.match(/^#art-(.+)$/) || [])[1] || "30";
+      var el = document.getElementById("art-" + id); if (!el) return;
+      var slot = el.querySelector("[data-lean-for]");
+      E.render(id, slot).then(function () { var d = slot.querySelector("details.le"); if (d) d.open = true; if (location.hash) el.scrollIntoView(); });
+    }
+    abrirHash();
+    window.addEventListener("hashchange", abrirHash);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3503 @@
+{
+ "articulo_modelos": {
+  "23": [
+   "EstadoSitio"
+  ],
+  "30": [
+   "Mayorias"
+  ],
+  "45": [
+   "Diputados"
+  ],
+  "54": [
+   "Senado"
+  ],
+  "61": [
+   "EstadoSitio"
+  ],
+  "64": [
+   "Mayorias"
+  ],
+  "75": [
+   "Tratados"
+  ],
+  "81": [
+   "Leyes"
+  ],
+  "82": [
+   "DNU"
+  ],
+  "83": [
+   "Veto"
+  ],
+  "90": [
+   "Reeleccion"
+  ],
+  "94": [
+   "Ballotage"
+  ],
+  "97": [
+   "Ballotage"
+  ],
+  "98": [
+   "Ballotage"
+  ],
+  "99": [
+   "DNU",
+   "EstadoSitio"
+  ]
+ },
+ "articulos": {
+  "10": [
+   "Argen.Hallazgos.aparece4"
+  ],
+  "100": [
+   "Argen.Hallazgos.redundancia2",
+   "Argen.Hallazgos.redundancia3",
+   "Argen.Hallazgos.redundancia4"
+  ],
+  "101": [
+   "Argen.Hallazgos.mayoria20",
+   "Argen.Hallazgos.mayoria21"
+  ],
+  "104": [
+   "Argen.Hallazgos.redundancia2"
+  ],
+  "106": [
+   "Argen.Hallazgos.redundancia3"
+  ],
+  "112": [
+   "Argen.Hallazgos.muerto5"
+  ],
+  "114": [
+   "Argen.Hallazgos.mayoria22"
+  ],
+  "115": [
+   "Argen.Hallazgos.redundancia0"
+  ],
+  "118": [
+   "Argen.Hallazgos.aparece0",
+   "Argen.Hallazgos.aparece4"
+  ],
+  "120": [
+   "Argen.Hallazgos.aparece4"
+  ],
+  "123": [
+   "Argen.Hallazgos.errata1"
+  ],
+  "125": [
+   "Argen.Hallazgos.redundancia5"
+  ],
+  "126": [
+   "Argen.Hallazgos.cita12",
+   "Argen.Hallazgos.art126_sin_trabajo"
+  ],
+  "15": [
+   "Argen.Hallazgos.muerto0",
+   "Argen.Hallazgos.aparece3",
+   "Argen.Hallazgos.aparece4"
+  ],
+  "2": [
+   "Argen.Hallazgos.cita16"
+  ],
+  "20": [
+   "Argen.Hallazgos.aparece4"
+  ],
+  "21": [
+   "Argen.Hallazgos.cita18"
+  ],
+  "23": [
+   "Argen.Hallazgos.aparece1",
+   "Argen.Hallazgos.aparece4",
+   "Argen.Hallazgos.sitio_sin_dias",
+   "Argen.EstadoSitio.sin_techo"
+  ],
+  "24": [
+   "Argen.Hallazgos.aparece0",
+   "Argen.Hallazgos.cita19"
+  ],
+  "25": [
+   "Argen.Hallazgos.cita15"
+  ],
+  "3": [
+   "Argen.Hallazgos.aparece4"
+  ],
+  "30": [
+   "Argen.Hallazgos.cita0",
+   "Argen.Hallazgos.art30_sin_totalidad",
+   "Argen.Mayorias.dos_tercios_dip",
+   "Argen.Mayorias.dos_tercios_sen",
+   "Argen.Mayorias.dos_tercios_congreso",
+   "Argen.Mayorias.dos_tercios_dip_spec",
+   "Argen.Mayorias.dos_tercios_sen_spec",
+   "Argen.Mayorias.presentes_mitad",
+   "Argen.Mayorias.diputados_solos_alcanzan"
+  ],
+  "35": [
+   "Argen.Hallazgos.aparece4"
+  ],
+  "39": [
+   "Argen.Hallazgos.mayoria1"
+  ],
+  "40": [
+   "Argen.Hallazgos.mayoria2"
+  ],
+  "43": [
+   "Argen.Hallazgos.aparece1"
+  ],
+  "45": [
+   "Argen.Hallazgos.cita9",
+   "Argen.Diputados.letra_total",
+   "Argen.Diputados.fraccion_real",
+   "Argen.Diputados.habitantes_por_banca",
+   "Argen.Diputados.base_implicita"
+  ],
+  "46": [
+   "Argen.Hallazgos.muerto1"
+  ],
+  "47": [
+   "Argen.Hallazgos.muerto2"
+  ],
+  "48": [
+   "Argen.Hallazgos.redundancia1"
+  ],
+  "49": [
+   "Argen.Hallazgos.muerto3"
+  ],
+  "50": [
+   "Argen.Hallazgos.muerto4"
+  ],
+  "53": [
+   "Argen.Hallazgos.mayoria3"
+  ],
+  "54": [
+   "Argen.Hallazgos.cita8",
+   "Argen.Senado.total_bancas",
+   "Argen.Senado.barrida_es_dos_tercios",
+   "Argen.Senado.barrida_spec",
+   "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas",
+   "Argen.Senado.tercero_sin_bancas",
+   "Argen.Senado.minorias_no_bloquean_sin_ausencias"
+  ],
+  "55": [
+   "Argen.Hallazgos.muerto6",
+   "Argen.Hallazgos.redundancia1",
+   "Argen.Hallazgos.aparece2"
+  ],
+  "59": [
+   "Argen.Hallazgos.mayoria4",
+   "Argen.Senado.barrida_es_dos_tercios"
+  ],
+  "60": [
+   "Argen.Hallazgos.redundancia0"
+  ],
+  "61": [
+   "Argen.Hallazgos.aparece1",
+   "Argen.Hallazgos.aparece4",
+   "Argen.Hallazgos.sitio_sin_dias",
+   "Argen.EstadoSitio.sin_techo"
+  ],
+  "64": [
+   "Argen.Mayorias.quorum_dip",
+   "Argen.Mayorias.quorum_sen",
+   "Argen.Veto.quorum_justo_dip",
+   "Argen.Veto.quorum_justo_sen"
+  ],
+  "66": [
+   "Argen.Hallazgos.mayoria5",
+   "Argen.Hallazgos.mayoria6"
+  ],
+  "69": [
+   "Argen.Hallazgos.cita14"
+  ],
+  "70": [
+   "Argen.Hallazgos.mayoria7"
+  ],
+  "73": [
+   "Argen.Hallazgos.cita17"
+  ],
+  "75": [
+   "Argen.Hallazgos.redundancia5",
+   "Argen.Hallazgos.aparece0",
+   "Argen.Hallazgos.aparece1",
+   "Argen.Hallazgos.aparece4",
+   "Argen.Hallazgos.cita1",
+   "Argen.Hallazgos.cita11",
+   "Argen.Hallazgos.mayoria8",
+   "Argen.Hallazgos.mayoria10",
+   "Argen.Tratados.ley_comun",
+   "Argen.Tratados.jerarquia",
+   "Argen.Tratados.trinquete",
+   "Argen.Tratados.minoria_de_bloqueo"
+  ],
+  "77": [
+   "Argen.Hallazgos.mayoria11"
+  ],
+  "79": [
+   "Argen.Hallazgos.mayoria12"
+  ],
+  "81": [
+   "Argen.Hallazgos.redundancia6",
+   "Argen.Hallazgos.mayoria13",
+   "Argen.Hallazgos.mayoria14",
+   "Argen.Leyes.a_lo_sumo_tres",
+   "Argen.Leyes.origen_prevalece",
+   "Argen.Leyes.dos_tercios_siempre_bastan",
+   "Argen.Leyes.empate_gana_origen",
+   "Argen.Leyes.sin_dos_tercios_gana_revisora"
+  ],
+  "82": [
+   "Argen.Hallazgos.cita3",
+   "Argen.DNU.treinta_y_seis_senadores",
+   "Argen.DNU.treinta_y_cinco_no",
+   "Argen.DNU.diputados_umbral",
+   "Argen.DNU.porcentaje",
+   "Argen.DNU.ley_vs_dnu",
+   "Argen.DNU.una_camara"
+  ],
+  "83": [
+   "Argen.Hallazgos.redundancia6",
+   "Argen.Hallazgos.cita2",
+   "Argen.Senado.barrida_es_dos_tercios",
+   "Argen.Veto.quorum_justo_dip",
+   "Argen.Veto.quorum_justo_sen",
+   "Argen.Veto.cuerpo_completo",
+   "Argen.Veto.bloqueo",
+   "Argen.Veto.mismo_numero",
+   "Argen.Veto.quorum_con_oposicion"
+  ],
+  "85": [
+   "Argen.Hallazgos.mayoria16"
+  ],
+  "86": [
+   "Argen.Hallazgos.mayoria17"
+  ],
+  "89": [
+   "Argen.Hallazgos.cita10"
+  ],
+  "90": [
+   "Argen.Hallazgos.cita7",
+   "Argen.Reeleccion.tres_seguidos_prohibido",
+   "Argen.Reeleccion.dos_y_vuelve",
+   "Argen.Reeleccion.diez_periodos_siete",
+   "Argen.Reeleccion.cota_exhaustiva",
+   "Argen.Reeleccion.patron_optimo"
+  ],
+  "94": [
+   "Argen.Ballotage.mas_votos_no_basta",
+   "Argen.Ballotage.historial_consistente"
+  ],
+  "97": [
+   "Argen.Hallazgos.redundancia7",
+   "Argen.Hallazgos.cita5",
+   "Argen.Ballotage.cuarenta_y_cinco_justo",
+   "Argen.Ballotage.cuarenta_y_cinco_y_un_poco",
+   "Argen.Ballotage.mas_votos_no_basta",
+   "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos",
+   "Argen.Ballotage.historial_consistente",
+   "Argen.Ballotage.margen_2007"
+  ],
+  "98": [
+   "Argen.Hallazgos.redundancia7",
+   "Argen.Hallazgos.cita6",
+   "Argen.Ballotage.cuarenta_diez_justos",
+   "Argen.Ballotage.cuarenta_diez_y_un_poco",
+   "Argen.Ballotage.mas_votos_no_basta",
+   "Argen.Ballotage.art98_segundo_acotado",
+   "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos",
+   "Argen.Ballotage.historial_consistente"
+  ],
+  "99": [
+   "Argen.Hallazgos.redundancia4",
+   "Argen.Hallazgos.aparece1",
+   "Argen.Hallazgos.cita4",
+   "Argen.Hallazgos.cita13",
+   "Argen.Hallazgos.mayoria18",
+   "Argen.Hallazgos.mayoria19",
+   "Argen.DNU.treinta_y_seis_senadores",
+   "Argen.DNU.treinta_y_cinco_no",
+   "Argen.DNU.diputados_umbral",
+   "Argen.DNU.porcentaje",
+   "Argen.DNU.ley_vs_dnu",
+   "Argen.DNU.una_camara",
+   "Argen.EstadoSitio.sin_techo"
+  ],
+  "T11": [
+   "Argen.Hallazgos.errata0"
+  ],
+  "T12": [
+   "Argen.Hallazgos.aparece4",
+   "Argen.Hallazgos.errata3"
+  ],
+  "T15": [
+   "Argen.Hallazgos.cita21",
+   "Argen.Hallazgos.errata2"
+  ],
+  "T16": [
+   "Argen.Hallazgos.errata_t16_sin_punto"
+  ],
+  "T6": [
+   "Argen.Hallazgos.cita20"
+  ]
+ },
+ "generales": [
+  "Argen.cantidad",
+  "Argen.total_bytes",
+  "Argen.Hallazgos.fragmentos_estan",
+  "Argen.Hallazgos.bytes_fragmentos",
+  "Argen.Hallazgos.bytes_transitorias",
+  "Argen.Hallazgos.total_texto",
+  "Argen.Hallazgos.por_mil_muerto"
+ ],
+ "loc": {
+  "Argen.Ballotage.Eleccion": "ArgenLEAN/Model/Ballotage.lean#L61",
+  "Argen.Ballotage.art98_segundo_acotado": "ArgenLEAN/Model/Ballotage.lean#L40",
+  "Argen.Ballotage.cuarenta_diez_justos": "ArgenLEAN/Model/Ballotage.lean#L31",
+  "Argen.Ballotage.cuarenta_diez_y_un_poco": "ArgenLEAN/Model/Ballotage.lean#L32",
+  "Argen.Ballotage.cuarenta_y_cinco_justo": "ArgenLEAN/Model/Ballotage.lean#L27",
+  "Argen.Ballotage.cuarenta_y_cinco_y_un_poco": "ArgenLEAN/Model/Ballotage.lean#L28",
+  "Argen.Ballotage.ganaArt97": "ArgenLEAN/Model/Ballotage.lean#L18",
+  "Argen.Ballotage.ganaArt98": "ArgenLEAN/Model/Ballotage.lean#L20",
+  "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos": "ArgenLEAN/Model/Ballotage.lean#L52",
+  "Argen.Ballotage.historial": "ArgenLEAN/Model/Ballotage.lean#L68",
+  "Argen.Ballotage.historial_consistente": "ArgenLEAN/Model/Ballotage.lean#L79",
+  "Argen.Ballotage.margen_2007": "ArgenLEAN/Model/Ballotage.lean#L84",
+  "Argen.Ballotage.mas_votos_no_basta": "ArgenLEAN/Model/Ballotage.lean#L35",
+  "Argen.Ballotage.primeraVuelta": "ArgenLEAN/Model/Ballotage.lean#L22",
+  "Argen.DNU.Regla": "ArgenLEAN/Model/DNU.lean#L21",
+  "Argen.DNU.diputados_umbral": "ArgenLEAN/Model/DNU.lean#L45",
+  "Argen.DNU.ley_vs_dnu": "ArgenLEAN/Model/DNU.lean#L53",
+  "Argen.DNU.porcentaje": "ArgenLEAN/Model/DNU.lean#L48",
+  "Argen.DNU.puedeRechazar": "ArgenLEAN/Model/DNU.lean#L28",
+  "Argen.DNU.subsiste": "ArgenLEAN/Model/DNU.lean#L33",
+  "Argen.DNU.treinta_y_cinco_no": "ArgenLEAN/Model/DNU.lean#L42",
+  "Argen.DNU.treinta_y_seis_senadores": "ArgenLEAN/Model/DNU.lean#L39",
+  "Argen.DNU.una_camara": "ArgenLEAN/Model/DNU.lean#L56",
+  "Argen.Diputados.bancas": "ArgenLEAN/Model/Diputados.lean#L24",
+  "Argen.Diputados.base": "ArgenLEAN/Model/Diputados.lean#L17",
+  "Argen.Diputados.base_implicita": "ArgenLEAN/Model/Diputados.lean#L37",
+  "Argen.Diputados.fraccion": "ArgenLEAN/Model/Diputados.lean#L18",
+  "Argen.Diputados.fraccion_real": "ArgenLEAN/Model/Diputados.lean#L30",
+  "Argen.Diputados.habitantes_por_banca": "ArgenLEAN/Model/Diputados.lean#L33",
+  "Argen.Diputados.letra_total": "ArgenLEAN/Model/Diputados.lean#L27",
+  "Argen.Diputados.poblacion2022": "ArgenLEAN/Model/Diputados.lean#L23",
+  "Argen.Diputados.segunLetra": "ArgenLEAN/Model/Diputados.lean#L21",
+  "Argen.EstadoSitio.legales": "ArgenLEAN/Model/EstadoSitio.lean#L16",
+  "Argen.EstadoSitio.sin_techo": "ArgenLEAN/Model/EstadoSitio.lean#L20",
+  "Argen.EstadoSitio.total": "ArgenLEAN/Model/EstadoSitio.lean#L14",
+  "Argen.Hallazgos.aparece0": "ArgenLEAN/Hallazgos/Generado.lean#L97",
+  "Argen.Hallazgos.aparece1": "ArgenLEAN/Hallazgos/Generado.lean#L100",
+  "Argen.Hallazgos.aparece2": "ArgenLEAN/Hallazgos/Generado.lean#L103",
+  "Argen.Hallazgos.aparece3": "ArgenLEAN/Hallazgos/Generado.lean#L106",
+  "Argen.Hallazgos.aparece4": "ArgenLEAN/Hallazgos/Generado.lean#L109",
+  "Argen.Hallazgos.art126_sin_trabajo": "ArgenLEAN/Hallazgos/Generado.lean#L183",
+  "Argen.Hallazgos.art30_sin_totalidad": "ArgenLEAN/Hallazgos/Generado.lean#L180",
+  "Argen.Hallazgos.bytes_fragmentos": "ArgenLEAN/Hallazgos/Generado.lean#L49",
+  "Argen.Hallazgos.bytes_transitorias": "ArgenLEAN/Hallazgos/Generado.lean#L55",
+  "Argen.Hallazgos.cita0": "ArgenLEAN/Hallazgos/Generado.lean#L114",
+  "Argen.Hallazgos.cita1": "ArgenLEAN/Hallazgos/Generado.lean#L117",
+  "Argen.Hallazgos.cita10": "ArgenLEAN/Hallazgos/Generado.lean#L144",
+  "Argen.Hallazgos.cita11": "ArgenLEAN/Hallazgos/Generado.lean#L147",
+  "Argen.Hallazgos.cita12": "ArgenLEAN/Hallazgos/Generado.lean#L150",
+  "Argen.Hallazgos.cita13": "ArgenLEAN/Hallazgos/Generado.lean#L153",
+  "Argen.Hallazgos.cita14": "ArgenLEAN/Hallazgos/Generado.lean#L156",
+  "Argen.Hallazgos.cita15": "ArgenLEAN/Hallazgos/Generado.lean#L159",
+  "Argen.Hallazgos.cita16": "ArgenLEAN/Hallazgos/Generado.lean#L162",
+  "Argen.Hallazgos.cita17": "ArgenLEAN/Hallazgos/Generado.lean#L165",
+  "Argen.Hallazgos.cita18": "ArgenLEAN/Hallazgos/Generado.lean#L168",
+  "Argen.Hallazgos.cita19": "ArgenLEAN/Hallazgos/Generado.lean#L171",
+  "Argen.Hallazgos.cita2": "ArgenLEAN/Hallazgos/Generado.lean#L120",
+  "Argen.Hallazgos.cita20": "ArgenLEAN/Hallazgos/Generado.lean#L174",
+  "Argen.Hallazgos.cita21": "ArgenLEAN/Hallazgos/Generado.lean#L177",
+  "Argen.Hallazgos.cita3": "ArgenLEAN/Hallazgos/Generado.lean#L123",
+  "Argen.Hallazgos.cita4": "ArgenLEAN/Hallazgos/Generado.lean#L126",
+  "Argen.Hallazgos.cita5": "ArgenLEAN/Hallazgos/Generado.lean#L129",
+  "Argen.Hallazgos.cita6": "ArgenLEAN/Hallazgos/Generado.lean#L132",
+  "Argen.Hallazgos.cita7": "ArgenLEAN/Hallazgos/Generado.lean#L135",
+  "Argen.Hallazgos.cita8": "ArgenLEAN/Hallazgos/Generado.lean#L138",
+  "Argen.Hallazgos.cita9": "ArgenLEAN/Hallazgos/Generado.lean#L141",
+  "Argen.Hallazgos.errata0": "ArgenLEAN/Hallazgos/Generado.lean#L262",
+  "Argen.Hallazgos.errata1": "ArgenLEAN/Hallazgos/Generado.lean#L266",
+  "Argen.Hallazgos.errata2": "ArgenLEAN/Hallazgos/Generado.lean#L270",
+  "Argen.Hallazgos.errata3": "ArgenLEAN/Hallazgos/Generado.lean#L274",
+  "Argen.Hallazgos.errata_t16_sin_punto": "ArgenLEAN/Hallazgos/Generado.lean#L278",
+  "Argen.Hallazgos.fragmentosMuertos": "ArgenLEAN/Hallazgos/Generado.lean#L37",
+  "Argen.Hallazgos.fragmentos_estan": "ArgenLEAN/Hallazgos/Generado.lean#L47",
+  "Argen.Hallazgos.mayoria0": "ArgenLEAN/Hallazgos/Generado.lean#L191",
+  "Argen.Hallazgos.mayoria1": "ArgenLEAN/Hallazgos/Generado.lean#L194",
+  "Argen.Hallazgos.mayoria10": "ArgenLEAN/Hallazgos/Generado.lean#L221",
+  "Argen.Hallazgos.mayoria11": "ArgenLEAN/Hallazgos/Generado.lean#L224",
+  "Argen.Hallazgos.mayoria12": "ArgenLEAN/Hallazgos/Generado.lean#L227",
+  "Argen.Hallazgos.mayoria13": "ArgenLEAN/Hallazgos/Generado.lean#L230",
+  "Argen.Hallazgos.mayoria14": "ArgenLEAN/Hallazgos/Generado.lean#L233",
+  "Argen.Hallazgos.mayoria15": "ArgenLEAN/Hallazgos/Generado.lean#L236",
+  "Argen.Hallazgos.mayoria16": "ArgenLEAN/Hallazgos/Generado.lean#L239",
+  "Argen.Hallazgos.mayoria17": "ArgenLEAN/Hallazgos/Generado.lean#L242",
+  "Argen.Hallazgos.mayoria18": "ArgenLEAN/Hallazgos/Generado.lean#L245",
+  "Argen.Hallazgos.mayoria19": "ArgenLEAN/Hallazgos/Generado.lean#L248",
+  "Argen.Hallazgos.mayoria2": "ArgenLEAN/Hallazgos/Generado.lean#L197",
+  "Argen.Hallazgos.mayoria20": "ArgenLEAN/Hallazgos/Generado.lean#L251",
+  "Argen.Hallazgos.mayoria21": "ArgenLEAN/Hallazgos/Generado.lean#L254",
+  "Argen.Hallazgos.mayoria22": "ArgenLEAN/Hallazgos/Generado.lean#L257",
+  "Argen.Hallazgos.mayoria3": "ArgenLEAN/Hallazgos/Generado.lean#L200",
+  "Argen.Hallazgos.mayoria4": "ArgenLEAN/Hallazgos/Generado.lean#L203",
+  "Argen.Hallazgos.mayoria5": "ArgenLEAN/Hallazgos/Generado.lean#L206",
+  "Argen.Hallazgos.mayoria6": "ArgenLEAN/Hallazgos/Generado.lean#L209",
+  "Argen.Hallazgos.mayoria7": "ArgenLEAN/Hallazgos/Generado.lean#L212",
+  "Argen.Hallazgos.mayoria8": "ArgenLEAN/Hallazgos/Generado.lean#L215",
+  "Argen.Hallazgos.mayoria9": "ArgenLEAN/Hallazgos/Generado.lean#L218",
+  "Argen.Hallazgos.muerto0": "ArgenLEAN/Hallazgos/Generado.lean#L17",
+  "Argen.Hallazgos.muerto1": "ArgenLEAN/Hallazgos/Generado.lean#L20",
+  "Argen.Hallazgos.muerto2": "ArgenLEAN/Hallazgos/Generado.lean#L23",
+  "Argen.Hallazgos.muerto3": "ArgenLEAN/Hallazgos/Generado.lean#L26",
+  "Argen.Hallazgos.muerto4": "ArgenLEAN/Hallazgos/Generado.lean#L29",
+  "Argen.Hallazgos.muerto5": "ArgenLEAN/Hallazgos/Generado.lean#L32",
+  "Argen.Hallazgos.muerto6": "ArgenLEAN/Hallazgos/Generado.lean#L35",
+  "Argen.Hallazgos.por_mil_muerto": "ArgenLEAN/Hallazgos/Generado.lean#L60",
+  "Argen.Hallazgos.redundancia0": "ArgenLEAN/Hallazgos/Generado.lean#L65",
+  "Argen.Hallazgos.redundancia1": "ArgenLEAN/Hallazgos/Generado.lean#L69",
+  "Argen.Hallazgos.redundancia2": "ArgenLEAN/Hallazgos/Generado.lean#L73",
+  "Argen.Hallazgos.redundancia3": "ArgenLEAN/Hallazgos/Generado.lean#L77",
+  "Argen.Hallazgos.redundancia4": "ArgenLEAN/Hallazgos/Generado.lean#L81",
+  "Argen.Hallazgos.redundancia5": "ArgenLEAN/Hallazgos/Generado.lean#L85",
+  "Argen.Hallazgos.redundancia6": "ArgenLEAN/Hallazgos/Generado.lean#L89",
+  "Argen.Hallazgos.redundancia7": "ArgenLEAN/Hallazgos/Generado.lean#L93",
+  "Argen.Hallazgos.sitio_sin_dias": "ArgenLEAN/Hallazgos/Generado.lean#L186",
+  "Argen.Hallazgos.total_texto": "ArgenLEAN/Hallazgos/Generado.lean#L57",
+  "Argen.Hallazgos.transitoriasAgotadas": "ArgenLEAN/Hallazgos/Generado.lean#L53",
+  "Argen.Leyes.Mayoria": "ArgenLEAN/Model/Leyes.lean#L17",
+  "Argen.Leyes.Texto": "ArgenLEAN/Model/Leyes.lean#L27",
+  "Argen.Leyes.a_lo_sumo_tres": "ArgenLEAN/Model/Leyes.lean#L42",
+  "Argen.Leyes.alcanza": "ArgenLEAN/Model/Leyes.lean#L23",
+  "Argen.Leyes.dos_tercios_siempre_bastan": "ArgenLEAN/Model/Leyes.lean#L51",
+  "Argen.Leyes.empate_gana_origen": "ArgenLEAN/Model/Leyes.lean#L57",
+  "Argen.Leyes.intervenciones": "ArgenLEAN/Model/Leyes.lean#L38",
+  "Argen.Leyes.origen_prevalece": "ArgenLEAN/Model/Leyes.lean#L46",
+  "Argen.Leyes.resultado": "ArgenLEAN/Model/Leyes.lean#L34",
+  "Argen.Leyes.sin_dos_tercios_gana_revisora": "ArgenLEAN/Model/Leyes.lean#L61",
+  "Argen.Mayorias.Lectura": "ArgenLEAN/Model/Mayorias.lean#L34",
+  "Argen.Mayorias.absoluta": "ArgenLEAN/Model/Mayorias.lean#L19",
+  "Argen.Mayorias.atLeast": "ArgenLEAN/Model/Mayorias.lean#L16",
+  "Argen.Mayorias.congreso": "ArgenLEAN/Model/Mayorias.lean#L13",
+  "Argen.Mayorias.diputados": "ArgenLEAN/Model/Mayorias.lean#L11",
+  "Argen.Mayorias.diputados_solos_alcanzan": "ArgenLEAN/Model/Mayorias.lean#L53",
+  "Argen.Mayorias.dos_tercios_congreso": "ArgenLEAN/Model/Mayorias.lean#L26",
+  "Argen.Mayorias.dos_tercios_dip": "ArgenLEAN/Model/Mayorias.lean#L24",
+  "Argen.Mayorias.dos_tercios_dip_spec": "ArgenLEAN/Model/Mayorias.lean#L29",
+  "Argen.Mayorias.dos_tercios_sen": "ArgenLEAN/Model/Mayorias.lean#L25",
+  "Argen.Mayorias.dos_tercios_sen_spec": "ArgenLEAN/Model/Mayorias.lean#L30",
+  "Argen.Mayorias.minDip": "ArgenLEAN/Model/Mayorias.lean#L44",
+  "Argen.Mayorias.presentes_mitad": "ArgenLEAN/Model/Mayorias.lean#L49",
+  "Argen.Mayorias.quorum_dip": "ArgenLEAN/Model/Mayorias.lean#L21",
+  "Argen.Mayorias.quorum_sen": "ArgenLEAN/Model/Mayorias.lean#L22",
+  "Argen.Mayorias.senadores": "ArgenLEAN/Model/Mayorias.lean#L12",
+  "Argen.Reeleccion.cota_exhaustiva": "ArgenLEAN/Model/Reeleccion.lean#L45",
+  "Argen.Reeleccion.diez_periodos_siete": "ArgenLEAN/Model/Reeleccion.lean#L41",
+  "Argen.Reeleccion.dos_y_vuelve": "ArgenLEAN/Model/Reeleccion.lean#L38",
+  "Argen.Reeleccion.legal": "ArgenLEAN/Model/Reeleccion.lean#L16",
+  "Argen.Reeleccion.maximo": "ArgenLEAN/Model/Reeleccion.lean#L29",
+  "Argen.Reeleccion.patron": "ArgenLEAN/Model/Reeleccion.lean#L33",
+  "Argen.Reeleccion.patron_optimo": "ArgenLEAN/Model/Reeleccion.lean#L49",
+  "Argen.Reeleccion.periodos": "ArgenLEAN/Model/Reeleccion.lean#L21",
+  "Argen.Reeleccion.todas": "ArgenLEAN/Model/Reeleccion.lean#L24",
+  "Argen.Reeleccion.tres_seguidos_prohibido": "ArgenLEAN/Model/Reeleccion.lean#L37",
+  "Argen.Reeleccion.vice_cuenta": "ArgenLEAN/Model/Reeleccion.lean#L54",
+  "Argen.Senado.bancas": "ArgenLEAN/Model/Senado.lean#L23",
+  "Argen.Senado.barrida_es_dos_tercios": "ArgenLEAN/Model/Senado.lean#L28",
+  "Argen.Senado.barrida_spec": "ArgenLEAN/Model/Senado.lean#L31",
+  "Argen.Senado.distritos": "ArgenLEAN/Model/Senado.lean#L20",
+  "Argen.Senado.minorias_no_bloquean_sin_ausencias": "ArgenLEAN/Model/Senado.lean#L51",
+  "Argen.Senado.reparto3": "ArgenLEAN/Model/Senado.lean#L35",
+  "Argen.Senado.tercero_sin_bancas": "ArgenLEAN/Model/Senado.lean#L47",
+  "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas": "ArgenLEAN/Model/Senado.lean#L42",
+  "Argen.Senado.total_bancas": "ArgenLEAN/Model/Senado.lean#L25",
+  "Argen.Tratados.Umbral": "ArgenLEAN/Model/Tratados.lean#L20",
+  "Argen.Tratados.jerarquia": "ArgenLEAN/Model/Tratados.lean#L34",
+  "Argen.Tratados.ley_comun": "ArgenLEAN/Model/Tratados.lean#L31",
+  "Argen.Tratados.minoria_de_bloqueo": "ArgenLEAN/Model/Tratados.lean#L43",
+  "Argen.Tratados.trinquete": "ArgenLEAN/Model/Tratados.lean#L39",
+  "Argen.Tratados.votos": "ArgenLEAN/Model/Tratados.lean#L26",
+  "Argen.Veto.bloqueo": "ArgenLEAN/Model/Veto.lean#L28",
+  "Argen.Veto.cuerpo_completo": "ArgenLEAN/Model/Veto.lean#L25",
+  "Argen.Veto.insistencia": "ArgenLEAN/Model/Veto.lean#L20",
+  "Argen.Veto.mismo_numero": "ArgenLEAN/Model/Veto.lean#L33",
+  "Argen.Veto.quorum_con_oposicion": "ArgenLEAN/Model/Veto.lean#L39",
+  "Argen.Veto.quorum_justo_dip": "ArgenLEAN/Model/Veto.lean#L22",
+  "Argen.Veto.quorum_justo_sen": "ArgenLEAN/Model/Veto.lean#L23",
+  "Argen.bloques": "ArgenLEAN/Const.lean#L21",
+  "Argen.cantidad": "ArgenLEAN/Const.lean#L33",
+  "Argen.constitution": "ArgenLEAN/Const.lean#L18",
+  "Argen.total_bytes": "ArgenLEAN/Const.lean#L35"
+ },
+ "modelos": {
+  "Ballotage": {
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "94",
+    "97",
+    "98"
+   ],
+   "definiciones": [
+    {
+     "doc": "`a` y `b`: votos de la primera y la segunda fórmula; `v`: total de votos afirmativos válidamente emitidos.",
+     "lean": "def ganaArt97 (a v : Nat) : Bool := 100 * a > 45 * v",
+     "linea": 18,
+     "nombre": "Argen.Ballotage.ganaArt97"
+    },
+    {
+     "doc": null,
+     "lean": "def ganaArt98 (a b v : Nat) : Bool := 100 * a ≥ 40 * v && 100 * (a - b) > 10 * v",
+     "linea": 20,
+     "nombre": "Argen.Ballotage.ganaArt98"
+    },
+    {
+     "doc": null,
+     "lean": "def primeraVuelta (a b v : Nat) : Bool := ganaArt97 a v || ganaArt98 a b v",
+     "linea": 22,
+     "nombre": "Argen.Ballotage.primeraVuelta"
+    },
+    {
+     "doc": null,
+     "lean": "structure Eleccion where\n  anio : Nat\n  primero : Nat\n  segundo : Nat\n  balotaje : Bool\n  deriving Repr",
+     "linea": 61,
+     "nombre": "Argen.Ballotage.Eleccion"
+    },
+    {
+     "doc": null,
+     "lean": "def historial : List Eleccion := [\n  ⟨1995, 4994, 2930, false⟩,\n  ⟨1999, 4837, 3827, false⟩,\n  ⟨2003, 2445, 2225, true⟩,\n  ⟨2007, 4529, 2304, false⟩,\n  ⟨2011, 5411, 1681, false⟩,\n  ⟨2015, 3708, 3415, true⟩,\n  ⟨2019, 4824, 4028, false⟩,\n  ⟨2023, 3678, 2999, true⟩ ]",
+     "linea": 68,
+     "nombre": "Argen.Ballotage.historial"
+    }
+   ],
+   "intro": "Art. 97: gana en primera vuelta la fórmula con **más del 45 %** de los votos\nafirmativos válidamente emitidos. Art. 98: también gana con **40 % por lo menos**\ny una diferencia **mayor de diez puntos** sobre la segunda. Si no, hay segunda\nvuelta entre las dos más votadas (art. 96).\n\nLos porcentajes se calculan sobre votos *afirmativos*: los votos en blanco no\ncuentan. Todo se modela con números naturales (centésimas de punto o votos), sin\nracionales, multiplicando en cruz.",
+   "simulador": "balotaje",
+   "titulo": "Primera vuelta y balotaje (arts. 94, 97 y 98)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean"
+  },
+  "DNU": {
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "definiciones": [
+    {
+     "doc": null,
+     "lean": "inductive Regla where\n  | ambas\n  | una\n  deriving Repr, DecidableEq",
+     "linea": 21,
+     "nombre": "Argen.DNU.Regla"
+    },
+    {
+     "doc": "Una Cámara de `n` miembros rechaza el DNU si hay quórum y mayoría absoluta de presentes por el rechazo. `b` es el bloque oficialista, que puede ausentarse.",
+     "lean": "def puedeRechazar (n b : Nat) : Bool :=\n  -- sin el bloque, los demás forman quórum solos y votan; con el bloque presente\n  -- necesitan más de la mitad de n. Ambas condiciones coinciden: n - b ≥ n/2 + 1.\n  n - b ≥ absoluta n",
+     "linea": 28,
+     "nombre": "Argen.DNU.puedeRechazar"
+    },
+    {
+     "doc": null,
+     "lean": "def subsiste (r : Regla) (bDip bSen : Nat) : Bool :=\n  match r with\n  | .ambas => !(puedeRechazar diputados bDip && puedeRechazar senadores bSen)\n  | .una => !(puedeRechazar diputados bDip || puedeRechazar senadores bSen)",
+     "linea": 33,
+     "nombre": "Argen.DNU.subsiste"
+    }
+   ],
+   "intro": "La Constitución remite a una ley especial el trámite de control de los DNU. La\nLey 26.122 (2006) exige, para dejarlo sin efecto, el **rechazo de ambas Cámaras**\n(art. 24); el silencio no lo deroga. Mientras tanto, el art. 82 de la\nConstitución dice que la voluntad de cada Cámara debe ser expresa y excluye \"en\ntodos los casos, la sanción tácita o ficta\".\n\nEn septiembre y octubre de 2025 el Congreso tramitó una reforma para que baste\nel rechazo de una sola Cámara; a la última verificación pública (octubre de 2025)\nno tenía sanción definitiva. El modelo es paramétrico en la regla de rechazo, porque la ley puede cambiar:\n`ambas` (Ley 26.122, art. 24) o `una` (cualquiera de las Cámaras basta).",
+   "simulador": "dnu",
+   "titulo": "Decretos de necesidad y urgencia (art. 99 inc. 3, art. 82, Ley 26.122)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean"
+  },
+  "Diputados": {
+   "archivo": "ArgenLEAN/Model/Diputados.lean",
+   "articulos": [
+    "45"
+   ],
+   "definiciones": [
+    {
+     "doc": null,
+     "lean": "def base : Nat := 33000",
+     "linea": 17,
+     "nombre": "Argen.Diputados.base"
+    },
+    {
+     "doc": null,
+     "lean": "def fraccion : Nat := 16500",
+     "linea": 18,
+     "nombre": "Argen.Diputados.fraccion"
+    },
+    {
+     "doc": "Diputados de un distrito con `h` habitantes según la letra del art. 45.",
+     "lean": "def segunLetra (h : Nat) : Nat := h / base + (if h % base ≥ fraccion then 1 else 0)",
+     "linea": 21,
+     "nombre": "Argen.Diputados.segunLetra"
+    },
+    {
+     "doc": null,
+     "lean": "def poblacion2022 : Nat := 46044703",
+     "linea": 23,
+     "nombre": "Argen.Diputados.poblacion2022"
+    },
+    {
+     "doc": null,
+     "lean": "def bancas : Nat := 257",
+     "linea": 24,
+     "nombre": "Argen.Diputados.bancas"
+    }
+   ],
+   "intro": "\"El número de representantes será de uno por cada treinta y tres mil habitantes o\nfracción que no baje de dieciséis mil quinientos. Después de la realización de\ncada censo, el Congreso fijará la representación con arreglo al mismo, pudiendo\naumentar pero no disminuir la base expresada para cada diputado.\"\n\nLa Cámara tiene 257 bancas desde 1983, fijadas por el decreto-ley 22.847 sobre\nel censo de 1980. Ninguna ley posterior al censo actualizó la representación.\n\nPoblación del censo 2022 (INDEC, resultados provisionales): 46 044 703.",
+   "simulador": "diputados",
+   "titulo": "Cantidad de diputados (art. 45)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Diputados.lean"
+  },
+  "EstadoSitio": {
+   "archivo": "ArgenLEAN/Model/EstadoSitio.lean",
+   "articulos": [
+    "23",
+    "61",
+    "99"
+   ],
+   "definiciones": [
+    {
+     "doc": "Una sucesión de declaraciones, cada una con su término en días (> 0).",
+     "lean": "def total (ds : List Nat) : Nat := ds.foldr (· + ·) 0",
+     "linea": 14,
+     "nombre": "Argen.EstadoSitio.total"
+    },
+    {
+     "doc": null,
+     "lean": "def legales (ds : List Nat) : Bool := ds.all (· > 0)",
+     "linea": 16,
+     "nombre": "Argen.EstadoSitio.legales"
+    }
+   ],
+   "intro": "El estado de sitio se declara \"por un término limitado\" (art. 99 inc. 16) y lo\ndeclara o aprueba el Congreso. La Constitución no fija ningún número: ni días\npor declaración, ni cantidad de prórrogas, ni duración total. El modelo lo\nmuestra: cualquier horizonte se alcanza con declaraciones sucesivas de término\nfinito, cada una legal por separado.",
+   "simulador": null,
+   "titulo": "Estado de sitio sin techo (arts. 23, 61, 75 inc. 29, 99 inc. 16)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/EstadoSitio.lean"
+  },
+  "Leyes": {
+   "archivo": "ArgenLEAN/Model/Leyes.lean",
+   "articulos": [
+    "81"
+   ],
+   "definiciones": [
+    {
+     "doc": null,
+     "lean": "inductive Mayoria where\n  | absoluta\n  | dosTercios\n  deriving Repr, DecidableEq",
+     "linea": 17,
+     "nombre": "Argen.Leyes.Mayoria"
+    },
+    {
+     "doc": "`v` votos a favor de `p` presentes alcanzan la mayoría `m`.",
+     "lean": "def alcanza : Mayoria → Nat → Nat → Bool\n  | .absoluta, v, p => 2 * v > p\n  | .dosTercios, v, p => 3 * v ≥ 2 * p",
+     "linea": 23,
+     "nombre": "Argen.Leyes.alcanza"
+    },
+    {
+     "doc": null,
+     "lean": "inductive Texto where\n  | origen\n  | revisora\n  deriving Repr, DecidableEq",
+     "linea": 27,
+     "nombre": "Argen.Leyes.Texto"
+    },
+    {
+     "doc": "Tercera intervención: la revisora modificó con mayoría `m`; en la Cámara de origen `v` de `p` presentes votan por insistir en el texto original.",
+     "lean": "def resultado (m : Mayoria) (v p : Nat) : Texto :=\n  if alcanza m v p then .origen else .revisora",
+     "linea": 34,
+     "nombre": "Argen.Leyes.resultado"
+    },
+    {
+     "doc": "Intervenciones: origen, revisora, origen. Nunca hay una cuarta.",
+     "lean": "def intervenciones : Bool → Nat\n  | false => 2   -- la revisora aprueba sin cambios\n  | true => 3    -- la revisora modifica y vuelve a origen, que decide",
+     "linea": 38,
+     "nombre": "Argen.Leyes.intervenciones"
+    }
+   ],
+   "intro": "Un proyecto aprobado por la Cámara de origen pasa a la revisora. Si la revisora\nlo modifica, debe indicar si lo hizo por mayoría absoluta o por dos tercios de\nlos presentes. La Cámara de origen puede aceptar las modificaciones o insistir en\nsu texto original: con mayoría absoluta si la revisora usó mayoría absoluta, con\ndos tercios si la revisora usó dos tercios. La de origen no puede introducir\nnuevos cambios. Hay como máximo tres intervenciones.\n\nResultado verificado: la Cámara de origen **siempre** puede imponer su texto si\niguala la mayoría que usó la revisora. La revisora nunca gana con mayoría igual.",
+   "simulador": "leyes",
+   "titulo": "Formación de las leyes (art. 81)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Leyes.lean"
+  },
+  "Mayorias": {
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30",
+    "64"
+   ],
+   "definiciones": [
+    {
+     "doc": null,
+     "lean": "def diputados : Nat := 257",
+     "linea": 11,
+     "nombre": "Argen.Mayorias.diputados"
+    },
+    {
+     "doc": null,
+     "lean": "def senadores : Nat := 72",
+     "linea": 12,
+     "nombre": "Argen.Mayorias.senadores"
+    },
+    {
+     "doc": null,
+     "lean": "def congreso : Nat := diputados + senadores",
+     "linea": 13,
+     "nombre": "Argen.Mayorias.congreso"
+    },
+    {
+     "doc": "Menor `v` con `v / n ≥ p / q`, es decir `⌈n·p/q⌉`.",
+     "lean": "def atLeast (n p q : Nat) : Nat := (n * p + q - 1) / q",
+     "linea": 16,
+     "nombre": "Argen.Mayorias.atLeast"
+    },
+    {
+     "doc": "Mayoría absoluta: más de la mitad.",
+     "lean": "def absoluta (n : Nat) : Nat := n / 2 + 1",
+     "linea": 19,
+     "nombre": "Argen.Mayorias.absoluta"
+    },
+    {
+     "doc": null,
+     "lean": "inductive Lectura where\n  /-- 2/3 de los miembros de cada Cámara (lectura mayoritaria). -/\n  | totalidad\n  /-- 2/3 de los presentes, con quórum mínimo (precedente invocado en 1949). -/\n  | presentes\n  /-- 2/3 del Congreso como un solo cuerpo (329). -/\n  | congresoUnido\n  deriving Repr, DecidableEq",
+     "linea": 34,
+     "nombre": "Argen.Mayorias.Lectura"
+    },
+    {
+     "doc": "Votos afirmativos mínimos de diputados según cada lectura.",
+     "lean": "def minDip : Lectura → Nat\n  | .totalidad => atLeast diputados 2 3\n  | .presentes => atLeast (absoluta diputados) 2 3\n  | .congresoUnido => 0  -- los senadores pueden faltar si alcanzan los diputados",
+     "linea": 44,
+     "nombre": "Argen.Mayorias.minDip"
+    }
+   ],
+   "intro": "Composición: 257 diputados, 72 senadores (art. 54: tres por provincia y por la\nCiudad de Buenos Aires). Quórum: mayoría absoluta de sus miembros (art. 64).",
+   "simulador": "mayorias",
+   "titulo": "Mayorías y umbrales del Congreso (sin texto: aritmética pura)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean"
+  },
+  "Reeleccion": {
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "definiciones": [
+    {
+     "doc": null,
+     "lean": "def legal : List Bool → Bool\n  | true :: true :: true :: _ => false\n  | _ :: rest => legal rest\n  | [] => true",
+     "linea": 16,
+     "nombre": "Argen.Reeleccion.legal"
+    },
+    {
+     "doc": null,
+     "lean": "def periodos (c : List Bool) : Nat := c.countP id",
+     "linea": 21,
+     "nombre": "Argen.Reeleccion.periodos"
+    },
+    {
+     "doc": "Todas las carreras de `n` períodos.",
+     "lean": "def todas : Nat → List (List Bool)\n  | 0 => [[]]\n  | n + 1 => (todas n).flatMap (fun c => [true :: c, false :: c])",
+     "linea": 24,
+     "nombre": "Argen.Reeleccion.todas"
+    },
+    {
+     "doc": "Máximo de períodos ejercidos legalmente en una carrera de `n` períodos.",
+     "lean": "def maximo (n : Nat) : Nat :=\n  ((todas n).filter legal).foldl (fun m c => max m (periodos c)) 0",
+     "linea": 29,
+     "nombre": "Argen.Reeleccion.maximo"
+    },
+    {
+     "doc": "Dos mandatos, descanso, dos mandatos, descanso...",
+     "lean": "def patron : Nat → List Bool\n  | 0 => []\n  | n + 1 => (match n % 3 with | 2 => false | _ => true) :: patron n",
+     "linea": 33,
+     "nombre": "Argen.Reeleccion.patron"
+    }
+   ],
+   "intro": "\"El presidente y vicepresidente duran en sus funciones el término de cuatro años y\npodrán ser reelegidos o sucederse recíprocamente por un solo período consecutivo.\nSi han sido reelectos o se han sucedido recíprocamente no pueden ser elegidos\npara ninguno de ambos cargos, sino con el intervalo de un período.\"\n\nUna carrera es una lista de períodos: `true` si la persona ejerce la presidencia\no la vicepresidencia. La regla prohíbe tres períodos consecutivos y nada más: no\nhay tope total.",
+   "simulador": "reeleccion",
+   "titulo": "Reelección (art. 90)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean"
+  },
+  "Senado": {
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54"
+   ],
+   "definiciones": [
+    {
+     "doc": null,
+     "lean": "def distritos : Nat := 24",
+     "linea": 20,
+     "nombre": "Argen.Senado.distritos"
+    },
+    {
+     "doc": "Bancas que obtiene un partido que sale primero en `p` distritos y segundo en `s`.",
+     "lean": "def bancas (p s : Nat) : Nat := 2 * p + s",
+     "linea": 23,
+     "nombre": "Argen.Senado.bancas"
+    },
+    {
+     "doc": "Reparto de un distrito a partir de los votos de cada partido (lista ordenada por partido). Devuelve las bancas de cada uno: 2 al primero, 1 al segundo.",
+     "lean": "def reparto3 (a b c : Nat) : Nat × Nat × Nat :=\n  if a ≥ b ∧ a ≥ c then (2, (if b ≥ c then 1 else 0), (if b ≥ c then 0 else 1))\n  else if b ≥ c then ((if a ≥ c then 1 else 0), 2, (if a ≥ c then 0 else 1))\n  else ((if a ≥ b then 1 else 0), (if a ≥ b then 0 else 1), 2)",
+     "linea": 35,
+     "nombre": "Argen.Senado.reparto3"
+    }
+   ],
+   "intro": "Cada provincia y la Ciudad de Buenos Aires eligen tres senadores: dos para el\npartido con mayor número de votos y uno para el que le sigue. Son 24 distritos y\n72 bancas. El reparto no depende de cuántos votos se sacan, solo del orden.\n\nConsecuencia que el kernel verifica: un partido que sale primero en los 24\ndistritos obtiene **exactamente 48 bancas = 2/3 del Senado**, el umbral para\ninsistir sobre un veto (art. 83), acusar en juicio político (art. 59) o dar\nacuerdo a jueces de la Corte (art. 99 inc. 4), aunque haya ganado cada distrito\ncon apenas algo más de un tercio de los votos.",
+   "simulador": "senado",
+   "titulo": "Senado: dos bancas para el primero, una para el segundo (art. 54)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean"
+  },
+  "Tratados": {
+   "archivo": "ArgenLEAN/Model/Tratados.lean",
+   "articulos": [
+    "75"
+   ],
+   "definiciones": [
+    {
+     "doc": "Votos mínimos afirmativos en una Cámara de `n` miembros.",
+     "lean": "inductive Umbral where\n  | presentesConQuorum   -- mayoría de presentes, quórum justo\n  | absolutaTotalidad\n  | dosTerciosTotalidad\n  deriving Repr, DecidableEq",
+     "linea": 20,
+     "nombre": "Argen.Tratados.Umbral"
+    },
+    {
+     "doc": null,
+     "lean": "def votos (n : Nat) : Umbral → Nat\n  | .presentesConQuorum => absoluta (absoluta n)\n  | .absolutaTotalidad => absoluta n\n  | .dosTerciosTotalidad => atLeast n 2 3",
+     "linea": 26,
+     "nombre": "Argen.Tratados.votos"
+    }
+   ],
+   "intro": "- Un tratado común se aprueba por ley: mayoría de presentes con quórum.\n- Darle jerarquía constitucional a un tratado de derechos humanos posterior a 1994\n  exige dos tercios de la totalidad de los miembros de cada Cámara (inc. 22).\n- Denunciar uno con jerarquía constitucional exige *previamente* dos tercios de la\n  totalidad (inc. 22).\n- Un tratado de integración con Estados latinoamericanos se aprueba por mayoría\n  absoluta de la totalidad; con otros Estados, en dos pasos separados por 120 días\n  (inc. 24). Su denuncia exige mayoría absoluta de la totalidad.",
+   "simulador": null,
+   "titulo": "Tratados: aprobar es más fácil que denunciar (art. 75 incs. 22 y 24)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Tratados.lean"
+  },
+  "Veto": {
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83"
+   ],
+   "definiciones": [
+    {
+     "doc": "Votos mínimos para dos tercios de `p` presentes.",
+     "lean": "def insistencia (p : Nat) : Nat := atLeast p 2 3",
+     "linea": 20,
+     "nombre": "Argen.Veto.insistencia"
+    }
+   ],
+   "intro": "Art. 83: un proyecto vetado vuelve a la Cámara de origen, y es ley si \"ambas\nCámaras lo sancionan\" por \"mayoría de dos tercios de votos\". Dos tercios de\n*votos*, no de miembros. Art. 64: cada Cámara sesiona con la mayoría absoluta de\nsus miembros.\n\nEl kernel verifica que con quórum justo alcanzan 86 diputados (33 % de la Cámara)\ny 25 senadores (35 % del Senado) para insistir contra el veto, la misma cantidad\nque con el cuerpo completo alcanza para **bloquear** la insistencia.",
+   "simulador": "veto",
+   "titulo": "Veto e insistencia (art. 83) con quórum mínimo (art. 64)",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean"
+  }
+ },
+ "repo": "https://github.com/agustindelmonti/argenlean/blob/main/",
+ "teoremas": {
+  "Argen.Ballotage.art98_segundo_acotado": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "98"
+   ],
+   "corto": "art98_segundo_acotado",
+   "doc": "Si se gana por el art. 98, el segundo tiene menos del 35 % de los votos afirmativos (y menos del 30 % cuando el primero no supera el 40 %).",
+   "enunciado": "(a b v : Nat) (h : ganaArt98 a b v = true) (ha : 100 * a ≤ 45 * v) : 100 * b < 35 * v",
+   "explicacion": "Vale para cualquier elección: si alguien gana por el art. 98 sin superar el 45 %, el segundo tiene menos del 35 %.",
+   "lean": "theorem art98_segundo_acotado (a b v : Nat) (h : ganaArt98 a b v = true) (ha : 100 * a ≤ 45 * v) :\n    100 * b < 35 * v := by\n  simp [ganaArt98] at h\n  omega",
+   "linea": 40,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.art98_segundo_acotado",
+   "prueba": "Se despliegan las definiciones y se simplifica; la táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez.",
+   "seccion": "Bordes exactos",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L40"
+  },
+  "Argen.Ballotage.cuarenta_diez_justos": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "98"
+   ],
+   "corto": "cuarenta_diez_justos",
+   "doc": "40 % con exactamente diez puntos de ventaja tampoco alcanza (\"mayor de diez\").",
+   "enunciado": ": primeraVuelta 4000 3000 10000 = false",
+   "explicacion": "Con 40 % y exactamente 10 puntos de ventaja tampoco: el art. 98 pide una diferencia mayor de diez puntos.",
+   "lean": "theorem cuarenta_diez_justos : primeraVuelta 4000 3000 10000 = false := by decide",
+   "linea": 31,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.cuarenta_diez_justos",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Bordes exactos",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L31"
+  },
+  "Argen.Ballotage.cuarenta_diez_y_un_poco": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "98"
+   ],
+   "corto": "cuarenta_diez_y_un_poco",
+   "doc": null,
+   "enunciado": ": primeraVuelta 4000 2999 10000 = true",
+   "explicacion": "Con 40 % y 10,01 puntos de ventaja se gana.",
+   "lean": "theorem cuarenta_diez_y_un_poco : primeraVuelta 4000 2999 10000 = true := by decide",
+   "linea": 32,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.cuarenta_diez_y_un_poco",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Bordes exactos",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L32"
+  },
+  "Argen.Ballotage.cuarenta_y_cinco_justo": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "97"
+   ],
+   "corto": "cuarenta_y_cinco_justo",
+   "doc": "45 % justo no alcanza (hace falta *más* del 45 %), y sin diez puntos de ventaja va a segunda vuelta.",
+   "enunciado": ": primeraVuelta 4500 4400 10000 = false",
+   "explicacion": "Con 45 % exacto no se gana en primera vuelta: el art. 97 pide más del 45 %.",
+   "lean": "theorem cuarenta_y_cinco_justo : primeraVuelta 4500 4400 10000 = false := by decide",
+   "linea": 27,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.cuarenta_y_cinco_justo",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Bordes exactos",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L27"
+  },
+  "Argen.Ballotage.cuarenta_y_cinco_y_un_poco": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "97"
+   ],
+   "corto": "cuarenta_y_cinco_y_un_poco",
+   "doc": null,
+   "enunciado": ": primeraVuelta 4501 4400 10000 = true",
+   "explicacion": "Con 45,01 % sí se gana.",
+   "lean": "theorem cuarenta_y_cinco_y_un_poco : primeraVuelta 4501 4400 10000 = true := by decide",
+   "linea": 28,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.cuarenta_y_cinco_y_un_poco",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Bordes exactos",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L28"
+  },
+  "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "97",
+    "98"
+   ],
+   "corto": "gana_con_38_por_ciento_de_emitidos",
+   "doc": "1000 votantes: 380 a la primera, 260 a la segunda, 200 a otras, 160 en blanco. Sobre afirmativos: 45,2 %, gana. Sobre emitidos: 38 %.",
+   "enunciado": ": primeraVuelta 380 260 (380 + 260 + 200) = true ∧ 100 * 380 < 40 * 1000",
+   "explicacion": "Los votos en blanco no cuentan. Con suficientes blancos, una fórmula gana en primera vuelta con el 38 % de los votos emitidos.",
+   "lean": "theorem gana_con_38_por_ciento_de_emitidos :\n    primeraVuelta 380 260 (380 + 260 + 200) = true ∧ 100 * 380 < 40 * 1000 := by decide",
+   "linea": 52,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Votos en blanco",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L52"
+  },
+  "Argen.Ballotage.historial_consistente": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "94",
+    "97",
+    "98"
+   ],
+   "corto": "historial_consistente",
+   "doc": "La regla de los arts. 97 y 98 predice correctamente cada elección.",
+   "enunciado": ": historial.all (fun e => primeraVuelta e.primero e.segundo 10000 == !e.balotaje) = true",
+   "explicacion": "La regla de los arts. 97 y 98, escrita en Lean, predice bien si hubo balotaje en las ocho elecciones de 1995 a 2023 (con los porcentajes cargados en el archivo).",
+   "lean": "theorem historial_consistente :\n    historial.all (fun e => primeraVuelta e.primero e.segundo 10000 == !e.balotaje) = true := by\n  decide",
+   "linea": 79,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.historial_consistente",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Elecciones presidenciales 1995–2023",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L79"
+  },
+  "Argen.Ballotage.margen_2007": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "97"
+   ],
+   "corto": "margen_2007",
+   "doc": "2007: Cristina Fernández ganó por el art. 97 (45,29 %) por 29 centésimas.",
+   "enunciado": ": ganaArt97 4529 10000 = true ∧ ganaArt97 4500 10000 = false",
+   "explicacion": "En 2007 la fórmula ganadora superó el 45 % por 29 centésimas.",
+   "lean": "theorem margen_2007 : ganaArt97 4529 10000 = true ∧ ganaArt97 4500 10000 = false := by decide",
+   "linea": 84,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.margen_2007",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Elecciones presidenciales 1995–2023",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L84"
+  },
+  "Argen.Ballotage.mas_votos_no_basta": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Ballotage.lean",
+   "articulos": [
+    "94",
+    "97",
+    "98"
+   ],
+   "corto": "mas_votos_no_basta",
+   "doc": "No monotonía: con 40 % se gana y con 44 % no, según cuánto saque el segundo.",
+   "enunciado": ": primeraVuelta 4000 2900 10000 = true ∧ primeraVuelta 4400 3500 10000 = false",
+   "explicacion": "Más votos no siempre es mejor: 40 % contra 29 % gana en primera vuelta, y 44 % contra 35 % va a balotaje.",
+   "lean": "theorem mas_votos_no_basta :\n    primeraVuelta 4000 2900 10000 = true ∧ primeraVuelta 4400 3500 10000 = false := by decide",
+   "linea": 35,
+   "modelo": "Ballotage",
+   "nombre": "Argen.Ballotage.mas_votos_no_basta",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Bordes exactos",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Ballotage.lean#L35"
+  },
+  "Argen.DNU.diputados_umbral": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "corto": "diputados_umbral",
+   "doc": "En Diputados hacen falta 129 propios.",
+   "enunciado": ": subsiste .ambas 129 0 = true ∧ subsiste .ambas 128 0 = false",
+   "explicacion": "Si el bloque estuviera en Diputados, necesitaría 129 propios; con 128 la oposición rechaza.",
+   "lean": "theorem diputados_umbral : subsiste .ambas 129 0 = true ∧ subsiste .ambas 128 0 = false := by decide",
+   "linea": 45,
+   "modelo": "DNU",
+   "nombre": "Argen.DNU.diputados_umbral",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean#L45"
+  },
+  "Argen.DNU.ley_vs_dnu": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "corto": "ley_vs_dnu",
+   "doc": "Para sancionar una ley con el cuerpo completo, el Ejecutivo necesita 129 diputados **y** 37 senadores (166 legisladores). Para sostener un DNU le bastan 36 senadores: menos de un cuarto de eso.",
+   "enunciado": ": absoluta diputados + absoluta senadores = 166 ∧ 4 * 36 < 166",
+   "explicacion": "Para aprobar una ley el gobierno necesita 129 diputados y 37 senadores (166 en total). Para sostener un DNU le alcanzan 36: menos de un cuarto. Esto contrasta con el art. 82, que excluye «en todos los casos» la sanción tácita.",
+   "lean": "theorem ley_vs_dnu : absoluta diputados + absoluta senadores = 166 ∧ 4 * 36 < 166 := by decide",
+   "linea": 53,
+   "modelo": "DNU",
+   "nombre": "Argen.DNU.ley_vs_dnu",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean#L53"
+  },
+  "Argen.DNU.porcentaje": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "corto": "porcentaje",
+   "doc": "36 senadores son el 10,9 % de los 329 legisladores.",
+   "enunciado": ": 1000 * 36 / congreso = 109",
+   "explicacion": "Esos 36 senadores son el 10,9 % de los 329 legisladores.",
+   "lean": "theorem porcentaje : 1000 * 36 / congreso = 109 := by decide",
+   "linea": 48,
+   "modelo": "DNU",
+   "nombre": "Argen.DNU.porcentaje",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean#L48"
+  },
+  "Argen.DNU.treinta_y_cinco_no": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "corto": "treinta_y_cinco_no",
+   "doc": "35 no alcanzan.",
+   "enunciado": ": subsiste .ambas 0 35 = false",
+   "explicacion": "Con 35 senadores no alcanza: los otros 37 pueden sesionar y rechazar el decreto.",
+   "lean": "theorem treinta_y_cinco_no : subsiste .ambas 0 35 = false := by decide",
+   "linea": 42,
+   "modelo": "DNU",
+   "nombre": "Argen.DNU.treinta_y_cinco_no",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean#L42"
+  },
+  "Argen.DNU.treinta_y_seis_senadores": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "corto": "treinta_y_seis_senadores",
+   "doc": "Con la Ley 26.122, 36 senadores propios (y ningún diputado) sostienen un DNU.",
+   "enunciado": ": subsiste .ambas 0 36 = true",
+   "explicacion": "Con la regla de la Ley 26.122 (un DNU cae solo si lo rechazan las dos Cámaras), un bloque de 36 senadores alcanza para que el decreto siga vigente: sin ellos el Senado no junta quórum ni mayoría para rechazarlo.",
+   "lean": "theorem treinta_y_seis_senadores : subsiste .ambas 0 36 = true := by decide",
+   "linea": 39,
+   "modelo": "DNU",
+   "nombre": "Argen.DNU.treinta_y_seis_senadores",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean#L39"
+  },
+  "Argen.DNU.una_camara": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/DNU.lean",
+   "articulos": [
+    "99",
+    "82"
+   ],
+   "corto": "una_camara",
+   "doc": "Con la regla de una sola Cámara, hacen falta 129 diputados **y** 36 senadores.",
+   "enunciado": ": subsiste .una 129 36 = true ∧ subsiste .una 0 36 = false ∧ subsiste .una 129 35 = false",
+   "explicacion": "Si se cambiara la ley para que baste el rechazo de una sola Cámara, el gobierno necesitaría 129 diputados y además 36 senadores para sostener el decreto.",
+   "lean": "theorem una_camara : subsiste .una 129 36 = true ∧ subsiste .una 0 36 = false ∧\n    subsiste .una 129 35 = false := by decide",
+   "linea": 56,
+   "modelo": "DNU",
+   "nombre": "Argen.DNU.una_camara",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/DNU.lean#L56"
+  },
+  "Argen.Diputados.base_implicita": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Diputados.lean",
+   "articulos": [
+    "45"
+   ],
+   "corto": "base_implicita",
+   "doc": "La base que justificaría 257 bancas es de unos 179 000 habitantes: el Congreso puede aumentar la base (el art. 45 lo permite), pero nunca lo hizo por ley.",
+   "enunciado": ": segunLetra poblacion2022 > bancas ∧ poblacion2022 / 179162 = bancas",
+   "explicacion": "El art. 45 permite al Congreso aumentar la base. Una base de 179 162 habitantes explicaría las 257 bancas, pero ninguna ley la fijó.",
+   "lean": "theorem base_implicita : segunLetra poblacion2022 > bancas ∧ poblacion2022 / 179162 = bancas := by\n  decide",
+   "linea": 37,
+   "modelo": "Diputados",
+   "nombre": "Argen.Diputados.base_implicita",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Diputados.lean#L37"
+  },
+  "Argen.Diputados.fraccion_real": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Diputados.lean",
+   "articulos": [
+    "45"
+   ],
+   "corto": "fraccion_real",
+   "doc": "La Cámara real tiene menos de un quinto de eso.",
+   "enunciado": ": 5 * bancas < segunLetra poblacion2022",
+   "explicacion": "La Cámara real (257) tiene menos de la quinta parte de lo que pide la letra.",
+   "lean": "theorem fraccion_real : 5 * bancas < segunLetra poblacion2022 := by decide",
+   "linea": 30,
+   "modelo": "Diputados",
+   "nombre": "Argen.Diputados.fraccion_real",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Diputados.lean#L30"
+  },
+  "Argen.Diputados.habitantes_por_banca": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Diputados.lean",
+   "articulos": [
+    "45"
+   ],
+   "corto": "habitantes_por_banca",
+   "doc": "Habitantes por diputado hoy: más de 179 000, contra la base de 33 000.",
+   "enunciado": ": poblacion2022 / bancas = 179162",
+   "explicacion": "Hoy hay un diputado cada 179 162 habitantes, más de cinco veces la base del art. 45.",
+   "lean": "theorem habitantes_por_banca : poblacion2022 / bancas = 179162 := by decide",
+   "linea": 33,
+   "modelo": "Diputados",
+   "nombre": "Argen.Diputados.habitantes_por_banca",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Diputados.lean#L33"
+  },
+  "Argen.Diputados.letra_total": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Diputados.lean",
+   "articulos": [
+    "45"
+   ],
+   "corto": "letra_total",
+   "doc": "Aun sumando todo el país como un solo distrito, la letra da 1395 diputados.",
+   "enunciado": ": segunLetra poblacion2022 = 1395",
+   "explicacion": "El art. 45 manda un diputado cada 33 000 habitantes. Con la población del censo 2022 eso da 1395 diputados.",
+   "lean": "theorem letra_total : segunLetra poblacion2022 = 1395 := by decide",
+   "linea": 27,
+   "modelo": "Diputados",
+   "nombre": "Argen.Diputados.letra_total",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Diputados.lean#L27"
+  },
+  "Argen.EstadoSitio.sin_techo": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/EstadoSitio.lean",
+   "articulos": [
+    "23",
+    "61",
+    "99"
+   ],
+   "corto": "sin_techo",
+   "doc": "Para cualquier horizonte `h`, hay una sucesión legal de declaraciones de 30 días que lo cubre.",
+   "enunciado": "(h : Nat) : ∃ ds, legales ds = true ∧ total ds ≥ h",
+   "explicacion": "Para cualquier cantidad de días, hay una sucesión de estados de sitio de 30 días, cada uno legal, que la cubre. La Constitución no pone techo.",
+   "lean": "theorem sin_techo (h : Nat) : ∃ ds, legales ds = true ∧ total ds ≥ h := by\n  refine ⟨List.replicate h 30, ?_, ?_⟩\n  · simp [legales, List.all_replicate]\n  · induction h with\n    | zero => simp [total]\n    | succ n ih => simp [total, List.replicate_succ] at *; omega",
+   "linea": 20,
+   "modelo": "EstadoSitio",
+   "nombre": "Argen.EstadoSitio.sin_techo",
+   "prueba": "Por inducción: se prueba para 0 y se muestra que si vale para n vale para n + 1; se exhibe un ejemplo concreto que cumple lo pedido; se despliegan las definiciones y se simplifica; la táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/EstadoSitio.lean#L20"
+  },
+  "Argen.Hallazgos.aparece0": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "24",
+    "75",
+    "118"
+   ],
+   "corto": "aparece0",
+   "doc": "El juicio por jurados se promete tres veces desde 1853 y nunca se implementó en la justicia federal.",
+   "enunciado": ": (constitution.filter (fun a => a.speaks law!\"jurados\")).map (·.id) = [\"24\", \"75\", \"118\"]",
+   "explicacion": "Lean recorre las 148 disposiciones y prueba que «jurados» aparece exactamente en los arts. 24, 75 y 118, y en ninguna otra disposición. El juicio por jurados se promete tres veces desde 1853 y nunca se implementó en la justicia federal.",
+   "lean": "theorem aparece0 : (constitution.filter (fun a => a.speaks law!\"jurados\")).map (·.id) = [\"24\", \"75\", \"118\"] := by decide +kernel",
+   "linea": 97,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.aparece0",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L97"
+  },
+  "Argen.Hallazgos.aparece1": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "23",
+    "43",
+    "61",
+    "75",
+    "99"
+   ],
+   "corto": "aparece1",
+   "doc": "El estado de sitio aparece en cinco artículos, ninguno con un plazo máximo.",
+   "enunciado": ": (constitution.filter (fun a => a.speaks law!\"estado de sitio\")).map (·.id) = [\"23\", \"43\", \"61\", \"75\", \"99\"]",
+   "explicacion": "Lean recorre las 148 disposiciones y prueba que «estado de sitio» aparece exactamente en los arts. 23, 43, 61, 75 y 99, y en ninguna otra disposición. El estado de sitio aparece en cinco artículos, ninguno con un plazo máximo.",
+   "lean": "theorem aparece1 : (constitution.filter (fun a => a.speaks law!\"estado de sitio\")).map (·.id) = [\"23\", \"43\", \"61\", \"75\", \"99\"] := by decide +kernel",
+   "linea": 100,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.aparece1",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L100"
+  },
+  "Argen.Hallazgos.aparece2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "55"
+   ],
+   "corto": "aparece2",
+   "doc": "Única mención de una moneda: el peso fuerte, extinguido en 1881.",
+   "enunciado": ": (constitution.filter (fun a => a.speaks law!\"pesos fuertes\")).map (·.id) = [\"55\"]",
+   "explicacion": "Lean recorre las 148 disposiciones y prueba que «pesos fuertes» aparece exactamente en el art. 55, y en ninguna otra disposición. Única mención de una moneda: el peso fuerte, extinguido en 1881.",
+   "lean": "theorem aparece2 : (constitution.filter (fun a => a.speaks law!\"pesos fuertes\")).map (·.id) = [\"55\"] := by decide +kernel",
+   "linea": 103,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.aparece2",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L103"
+  },
+  "Argen.Hallazgos.aparece3": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "15"
+   ],
+   "corto": "aparece3",
+   "doc": "La esclavitud sigue en el texto.",
+   "enunciado": ": (constitution.filter (fun a => a.speaks law!\"esclavos\")).map (·.id) = [\"15\"]",
+   "explicacion": "Lean recorre las 148 disposiciones y prueba que «esclavos» aparece exactamente en el art. 15, y en ninguna otra disposición. La esclavitud sigue en el texto.",
+   "lean": "theorem aparece3 : (constitution.filter (fun a => a.speaks law!\"esclavos\")).map (·.id) = [\"15\"] := by decide +kernel",
+   "linea": 106,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.aparece3",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L106"
+  },
+  "Argen.Hallazgos.aparece4": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "3",
+    "10",
+    "15",
+    "20",
+    "23",
+    "35",
+    "61",
+    "75",
+    "118",
+    "120",
+    "T12"
+   ],
+   "corto": "aparece4",
+   "doc": "El art. 35 admite tres nombres; la Constitución usa \"Nación\" y en once disposiciones \"República\".",
+   "enunciado": ": (constitution.filter (fun a => a.speaks law!\"República\")).map (·.id) = [\"3\", \"10\", \"15\", \"20\", \"23\", \"35\", \"61\", \"75\", \"118\", \"120\", \"T12\"]",
+   "explicacion": "Lean recorre las 148 disposiciones y prueba que «República» aparece exactamente en el art. 3, el art. 10, el art. 15, el art. 20, el art. 23, el art. 35, el art. 61, el art. 75, el art. 118, el art. 120 y la disposición transitoria 12, y en ninguna otra disposición. El art. 35 admite tres nombres; la Constitución usa \"Nación\" y en once disposiciones \"República\".",
+   "lean": "theorem aparece4 : (constitution.filter (fun a => a.speaks law!\"República\")).map (·.id) = [\"3\", \"10\", \"15\", \"20\", \"23\", \"35\", \"61\", \"75\", \"118\", \"120\", \"T12\"] := by decide +kernel",
+   "linea": 109,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.aparece4",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L109"
+  },
+  "Argen.Hallazgos.art126_sin_trabajo": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "126"
+   ],
+   "corto": "art126_sin_trabajo",
+   "doc": "El art. 126 no prohíbe a las provincias un código del trabajo.",
+   "enunciado": "a126 lacks \"Trabajo\"",
+   "explicacion": "Prueba que la frase «Trabajo» no aparece en ningún lugar del art. 126. El art. 126 no prohíbe a las provincias un código del trabajo.",
+   "lean": "absent art126_sin_trabajo : a126 lacks \"Trabajo\"",
+   "linea": 183,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.art126_sin_trabajo",
+   "prueba": "El comando absent recorre el texto entero del artículo y el kernel verifica que la frase no aparece en ninguna posición.",
+   "seccion": "Citas con lectura",
+   "tipo": "absent",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L183"
+  },
+  "Argen.Hallazgos.art30_sin_totalidad": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "art30_sin_totalidad",
+   "doc": "El art. 30 no dice 'totalidad'; el art. 75 sí.",
+   "enunciado": "a30 lacks \"totalidad\"",
+   "explicacion": "Prueba que la frase «totalidad» no aparece en ningún lugar del art. 30. El art. 30 no dice 'totalidad'; el art. 75 sí.",
+   "lean": "absent art30_sin_totalidad : a30 lacks \"totalidad\"",
+   "linea": 180,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.art30_sin_totalidad",
+   "prueba": "El comando absent recorre el texto entero del artículo y el kernel verifica que la frase no aparece en ninguna posición.",
+   "seccion": "Citas con lectura",
+   "tipo": "absent",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L180"
+  },
+  "Argen.Hallazgos.bytes_fragmentos": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [],
+   "corto": "bytes_fragmentos",
+   "doc": null,
+   "enunciado": ": (fragmentosMuertos.map (·.2.len)).sum = 1339",
+   "explicacion": "Esos siete fragmentos suman 1339 bytes de texto.",
+   "lean": "theorem bytes_fragmentos : (fragmentosMuertos.map (·.2.len)).sum = 1339 := by decide +kernel",
+   "linea": 49,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.bytes_fragmentos",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L49"
+  },
+  "Argen.Hallazgos.bytes_transitorias": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [],
+   "corto": "bytes_transitorias",
+   "doc": null,
+   "enunciado": ": (transitoriasAgotadas.map (·.text.len)).sum = 7127",
+   "explicacion": "Las 14 disposiciones transitorias que ya se cumplieron o vencieron suman 7127 bytes.",
+   "lean": "theorem bytes_transitorias : (transitoriasAgotadas.map (·.text.len)).sum = 7127 := by decide +kernel",
+   "linea": 55,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.bytes_transitorias",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Disposiciones transitorias agotadas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L55"
+  },
+  "Argen.Hallazgos.cita0": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "cita0",
+   "doc": "Reforma constitucional: no dice si son los presentes, la totalidad o el Congreso reunido. Desde 1860 se discute.",
+   "enunciado": "a30 says \"dos terceras partes, al menos, de sus miembros\"",
+   "explicacion": "Prueba que el art. 30 contiene, letra por letra, la frase «dos terceras partes, al menos, de sus miembros». Reforma constitucional: no dice si son los presentes, la totalidad o el Congreso reunido. Desde 1860 se discute.",
+   "lean": "cite cita0 : a30 says \"dos terceras partes, al menos, de sus miembros\"",
+   "linea": 114,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita0",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L114"
+  },
+  "Argen.Hallazgos.cita1": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "cita1",
+   "doc": "Cuando la Constitución quiere decir 'totalidad', lo dice (art. 75 inc. 22). El art. 30 no lo dice.",
+   "enunciado": "a75 says \"dos terceras partes de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «dos terceras partes de la totalidad de los miembros de cada Cámara». Cuando la Constitución quiere decir 'totalidad', lo dice (art. 75 inc. 22). El art. 30 no lo dice.",
+   "lean": "cite cita1 : a75 says \"dos terceras partes de la totalidad de los miembros de cada Cámara\"",
+   "linea": 117,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita1",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L117"
+  },
+  "Argen.Hallazgos.cita10": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "89"
+   ],
+   "corto": "cita10",
+   "doc": "Por remisión al art. 55, la renta en pesos fuertes también se exige al presidente.",
+   "enunciado": "a89 says \"las demás calidades exigidas para ser elegido senador\"",
+   "explicacion": "Prueba que el art. 89 contiene, letra por letra, la frase «las demás calidades exigidas para ser elegido senador». Por remisión al art. 55, la renta en pesos fuertes también se exige al presidente.",
+   "lean": "cite cita10 : a89 says \"las demás calidades exigidas para ser elegido senador\"",
+   "linea": 144,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita10",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L144"
+  },
+  "Argen.Hallazgos.cita11": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "cita11",
+   "doc": "El Congreso dicta cinco códigos (art. 75 inc. 12)...",
+   "enunciado": "a75 says \"Códigos Civil, Comercial, Penal, de Minería, y del Trabajo y Seguridad Social\"",
+   "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «Códigos Civil, Comercial, Penal, de Minería, y del Trabajo y Seguridad Social». El Congreso dicta cinco códigos (art. 75 inc. 12)...",
+   "lean": "cite cita11 : a75 says \"Códigos Civil, Comercial, Penal, de Minería, y del Trabajo y Seguridad Social\"",
+   "linea": 147,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita11",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L147"
+  },
+  "Argen.Hallazgos.cita12": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "126"
+   ],
+   "corto": "cita12",
+   "doc": "...pero a las provincias solo se les prohíbe dictar cuatro (art. 126): el de Trabajo y Seguridad Social no figura. Además, desde 2015 el Civil y el Comercial son un solo código.",
+   "enunciado": "a126 says \"Códigos Civil, Comercial, Penal y de Minería\"",
+   "explicacion": "Prueba que el art. 126 contiene, letra por letra, la frase «Códigos Civil, Comercial, Penal y de Minería». ...pero a las provincias solo se les prohíbe dictar cuatro (art. 126): el de Trabajo y Seguridad Social no figura. Además, desde 2015 el Civil y el Comercial son un solo código.",
+   "lean": "cite cita12 : a126 says \"Códigos Civil, Comercial, Penal y de Minería\"",
+   "linea": 150,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita12",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L150"
+  },
+  "Argen.Hallazgos.cita13": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "cita13",
+   "doc": "El estado de sitio es 'por un término limitado', sin número.",
+   "enunciado": "a99 says \"por un término limitado\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «por un término limitado». El estado de sitio es 'por un término limitado', sin número.",
+   "lean": "cite cita13 : a99 says \"por un término limitado\"",
+   "linea": 153,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita13",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L153"
+  },
+  "Argen.Hallazgos.cita14": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "69"
+   ],
+   "corto": "cita14",
+   "doc": "Inmunidad de arresto salvo flagrancia en crimen con 'pena de muerte', abolida en Argentina en 2008.",
+   "enunciado": "a69 says \"pena de muerte\"",
+   "explicacion": "Prueba que el art. 69 contiene, letra por letra, la frase «pena de muerte». Inmunidad de arresto salvo flagrancia en crimen con 'pena de muerte', abolida en Argentina en 2008.",
+   "lean": "cite cita14 : a69 says \"pena de muerte\"",
+   "linea": 156,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita14",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L156"
+  },
+  "Argen.Hallazgos.cita15": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "25"
+   ],
+   "corto": "cita15",
+   "doc": "Preferencia por la inmigración europea.",
+   "enunciado": "a25 says \"fomentará la inmigración europea\"",
+   "explicacion": "Prueba que el art. 25 contiene, letra por letra, la frase «fomentará la inmigración europea». Preferencia por la inmigración europea.",
+   "lean": "cite cita15 : a25 says \"fomentará la inmigración europea\"",
+   "linea": 159,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita15",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L159"
+  },
+  "Argen.Hallazgos.cita16": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "2"
+   ],
+   "corto": "cita16",
+   "doc": "Sostén del culto católico.",
+   "enunciado": "a2 says \"sostiene el culto católico apostólico romano\"",
+   "explicacion": "Prueba que el art. 2 contiene, letra por letra, la frase «sostiene el culto católico apostólico romano». Sostén del culto católico.",
+   "lean": "cite cita16 : a2 says \"sostiene el culto católico apostólico romano\"",
+   "linea": 162,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita16",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L162"
+  },
+  "Argen.Hallazgos.cita17": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "73"
+   ],
+   "corto": "cita17",
+   "doc": "Inhabilidad de los religiosos de órdenes.",
+   "enunciado": "a73 says \"Los eclesiásticos regulares no pueden ser miembros del Congreso\"",
+   "explicacion": "Prueba que el art. 73 contiene, letra por letra, la frase «Los eclesiásticos regulares no pueden ser miembros del Congreso». Inhabilidad de los religiosos de órdenes.",
+   "lean": "cite cita17 : a73 says \"Los eclesiásticos regulares no pueden ser miembros del Congreso\"",
+   "linea": 165,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita17",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L165"
+  },
+  "Argen.Hallazgos.cita18": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "21"
+   ],
+   "corto": "cita18",
+   "doc": "Servicio de armas obligatorio; el servicio militar obligatorio se suspendió en 1994.",
+   "enunciado": "a21 says \"Todo ciudadano argentino está obligado a armarse\"",
+   "explicacion": "Prueba que el art. 21 contiene, letra por letra, la frase «Todo ciudadano argentino está obligado a armarse». Servicio de armas obligatorio; el servicio militar obligatorio se suspendió en 1994.",
+   "lean": "cite cita18 : a21 says \"Todo ciudadano argentino está obligado a armarse\"",
+   "linea": 168,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita18",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L168"
+  },
+  "Argen.Hallazgos.cita19": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "24"
+   ],
+   "corto": "cita19",
+   "doc": "Mandato al Congreso de 1853, incumplido a nivel federal.",
+   "enunciado": "a24 says \"el establecimiento del juicio por jurados\"",
+   "explicacion": "Prueba que el art. 24 contiene, letra por letra, la frase «el establecimiento del juicio por jurados». Mandato al Congreso de 1853, incumplido a nivel federal.",
+   "lean": "cite cita19 : a24 says \"el establecimiento del juicio por jurados\"",
+   "linea": 171,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita19",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L171"
+  },
+  "Argen.Hallazgos.cita2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "83"
+   ],
+   "corto": "cita2",
+   "doc": "Insistencia contra el veto: dos tercios de votos, no de miembros.",
+   "enunciado": "a83 says \"mayoría de dos tercios de votos\"",
+   "explicacion": "Prueba que el art. 83 contiene, letra por letra, la frase «mayoría de dos tercios de votos». Insistencia contra el veto: dos tercios de votos, no de miembros.",
+   "lean": "cite cita2 : a83 says \"mayoría de dos tercios de votos\"",
+   "linea": 120,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita2",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L120"
+  },
+  "Argen.Hallazgos.cita20": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "T6"
+   ],
+   "corto": "cita20",
+   "doc": "Plazo vencido para la ley de coparticipación.",
+   "enunciado": "t6 says \"antes de la finalización del año 1996\"",
+   "explicacion": "Prueba que la disposición transitoria 6 contiene, letra por letra, la frase «antes de la finalización del año 1996». Plazo vencido para la ley de coparticipación.",
+   "lean": "cite cita20 : t6 says \"antes de la finalización del año 1996\"",
+   "linea": 174,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita20",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L174"
+  },
+  "Argen.Hallazgos.cita21": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "T15"
+   ],
+   "corto": "cita21",
+   "doc": "Se eligió en 1996.",
+   "enunciado": "t15 says \"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.\"",
+   "explicacion": "Prueba que la disposición transitoria 15 contiene, letra por letra, la frase «El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.». Se eligió en 1996.",
+   "lean": "cite cita21 : t15 says \"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.\"",
+   "linea": 177,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita21",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L177"
+  },
+  "Argen.Hallazgos.cita3": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "82"
+   ],
+   "corto": "cita3",
+   "doc": "Pero un DNU sigue vigente mientras ambas Cámaras no lo rechacen (Ley 26.122, art. 24).",
+   "enunciado": "a82 says \"se excluye, en todos los casos, la sanción tácita o ficta\"",
+   "explicacion": "Prueba que el art. 82 contiene, letra por letra, la frase «se excluye, en todos los casos, la sanción tácita o ficta». Pero un DNU sigue vigente mientras ambas Cámaras no lo rechacen (Ley 26.122, art. 24).",
+   "lean": "cite cita3 : a82 says \"se excluye, en todos los casos, la sanción tácita o ficta\"",
+   "linea": 123,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita3",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L123"
+  },
+  "Argen.Hallazgos.cita4": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "cita4",
+   "doc": "Materias prohibidas para los DNU.",
+   "enunciado": "a99 says \"materia penal, tributaria, electoral o de régimen de los partidos políticos\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «materia penal, tributaria, electoral o de régimen de los partidos políticos». Materias prohibidas para los DNU.",
+   "lean": "cite cita4 : a99 says \"materia penal, tributaria, electoral o de régimen de los partidos políticos\"",
+   "linea": 126,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita4",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L126"
+  },
+  "Argen.Hallazgos.cita5": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "97"
+   ],
+   "corto": "cita5",
+   "doc": "Primera vuelta: más del 45 %.",
+   "enunciado": "a97 says \"más del cuarenta y cinco por ciento de los votos afirmativos válidamente emitidos\"",
+   "explicacion": "Prueba que el art. 97 contiene, letra por letra, la frase «más del cuarenta y cinco por ciento de los votos afirmativos válidamente emitidos». Primera vuelta: más del 45 %.",
+   "lean": "cite cita5 : a97 says \"más del cuarenta y cinco por ciento de los votos afirmativos válidamente emitidos\"",
+   "linea": 129,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita5",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L129"
+  },
+  "Argen.Hallazgos.cita6": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "98"
+   ],
+   "corto": "cita6",
+   "doc": "Primera vuelta con 40 %: diez puntos de ventaja estrictos.",
+   "enunciado": "a98 says \"una diferencia mayor de diez puntos porcentuales\"",
+   "explicacion": "Prueba que el art. 98 contiene, letra por letra, la frase «una diferencia mayor de diez puntos porcentuales». Primera vuelta con 40 %: diez puntos de ventaja estrictos.",
+   "lean": "cite cita6 : a98 says \"una diferencia mayor de diez puntos porcentuales\"",
+   "linea": 132,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita6",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L132"
+  },
+  "Argen.Hallazgos.cita7": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "cita7",
+   "doc": "Reelección: un período consecutivo, sin tope total.",
+   "enunciado": "a90 says \"por un solo período consecutivo\"",
+   "explicacion": "Prueba que el art. 90 contiene, letra por letra, la frase «por un solo período consecutivo». Reelección: un período consecutivo, sin tope total.",
+   "lean": "cite cita7 : a90 says \"por un solo período consecutivo\"",
+   "linea": 135,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita7",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L135"
+  },
+  "Argen.Hallazgos.cita8": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "54"
+   ],
+   "corto": "cita8",
+   "doc": "Dos bancas al primero, una al segundo.",
+   "enunciado": "a54 says \"correspondiendo dos bancas al partido político que obtenga el mayor número de votos\"",
+   "explicacion": "Prueba que el art. 54 contiene, letra por letra, la frase «correspondiendo dos bancas al partido político que obtenga el mayor número de votos». Dos bancas al primero, una al segundo.",
+   "lean": "cite cita8 : a54 says \"correspondiendo dos bancas al partido político que obtenga el mayor número de votos\"",
+   "linea": 138,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita8",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L138"
+  },
+  "Argen.Hallazgos.cita9": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "45"
+   ],
+   "corto": "cita9",
+   "doc": "Con el censo 2022 la letra da 1395 diputados; hay 257.",
+   "enunciado": "a45 says \"uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos\"",
+   "explicacion": "Prueba que el art. 45 contiene, letra por letra, la frase «uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos». Con el censo 2022 la letra da 1395 diputados; hay 257.",
+   "lean": "cite cita9 : a45 says \"uno por cada treinta y tres mil habitantes o fracción que no baje de dieciséis mil quinientos\"",
+   "linea": 141,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.cita9",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Citas con lectura",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L141"
+  },
+  "Argen.Hallazgos.errata0": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "T11"
+   ],
+   "corto": "errata0",
+   "doc": "Las otras 16 transitorias usan el femenino (Primera, Segunda...). La undécima dice 'Undécimo'.",
+   "enunciado": ": Says t11 (law!\"Undécimo.\") ∧ t11.speaks (law!\"Undécima.\") = false",
+   "explicacion": "Prueba que la disposición transitoria 11 dice «Undécimo.» y no «Undécima.». Las otras 16 transitorias usan el femenino (Primera, Segunda...). La undécima dice 'Undécimo'.",
+   "lean": "theorem errata0 : Says t11 (law!\"Undécimo.\") ∧ t11.speaks (law!\"Undécima.\") = false :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩",
+   "linea": 262,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.errata0",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Erratas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L262"
+  },
+  "Argen.Hallazgos.errata1": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "123"
+   ],
+   "corto": "errata1",
+   "doc": "Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA) que usan los 130 encabezados.",
+   "enunciado": ": Says a123 (law!\"Artículo 5° \") ∧ a123.speaks (law!\"Artículo 5º \") = false",
+   "explicacion": "Prueba que el art. 123 dice «Artículo 5° » y no «Artículo 5º ». Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA) que usan los 130 encabezados.",
+   "lean": "theorem errata1 : Says a123 (law!\"Artículo 5° \") ∧ a123.speaks (law!\"Artículo 5º \") = false :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩",
+   "linea": 266,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.errata1",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Erratas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L266"
+  },
+  "Argen.Hallazgos.errata2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "T15"
+   ],
+   "corto": "errata2",
+   "doc": "Falta el punto final del tercer párrafo.",
+   "enunciado": ": Says t15 (law!\"de esta Constitución\\nHasta tanto\") ∧ t15.speaks (law!\"de esta Constitución.\\nHasta tanto\") = false",
+   "explicacion": "Prueba que la disposición transitoria 15 dice «de esta Constitución\\nHasta tanto» y no «de esta Constitución.\\nHasta tanto». Falta el punto final del tercer párrafo.",
+   "lean": "theorem errata2 : Says t15 (law!\"de esta Constitución\\nHasta tanto\") ∧ t15.speaks (law!\"de esta Constitución.\\nHasta tanto\") = false :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩",
+   "linea": 270,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.errata2",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Erratas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L270"
+  },
+  "Argen.Hallazgos.errata3": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "T12"
+   ],
+   "corto": "errata3",
+   "doc": "Falta puntuación entre dos oraciones.",
+   "enunciado": ": Says t12 (law!\"el 8 de julio de 1995 hasta esa fecha\") ∧ t12.speaks (law!\"el 8 de julio de 1995; hasta esa fecha\") = false",
+   "explicacion": "Prueba que la disposición transitoria 12 dice «el 8 de julio de 1995 hasta esa fecha» y no «el 8 de julio de 1995; hasta esa fecha». Falta puntuación entre dos oraciones.",
+   "lean": "theorem errata3 : Says t12 (law!\"el 8 de julio de 1995 hasta esa fecha\") ∧ t12.speaks (law!\"el 8 de julio de 1995; hasta esa fecha\") = false :=\n  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩",
+   "linea": 274,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.errata3",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Erratas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L274"
+  },
+  "Argen.Hallazgos.errata_t16_sin_punto": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "T16"
+   ],
+   "corto": "errata_t16_sin_punto",
+   "doc": "La transitoria decimosexta termina sin punto final.",
+   "enunciado": ": t16.text.slice (t16.text.len - 1) 1 ≠ law!\".\"",
+   "explicacion": "La disposición transitoria decimosexta termina sin punto final: el último carácter del texto no es un punto.",
+   "lean": "theorem errata_t16_sin_punto : t16.text.slice (t16.text.len - 1) 1 ≠ law!\".\" := by decide +kernel",
+   "linea": 278,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.errata_t16_sin_punto",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Erratas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L278"
+  },
+  "Argen.Hallazgos.fragmentos_estan": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [],
+   "corto": "fragmentos_estan",
+   "doc": null,
+   "enunciado": ": fragmentosMuertos.all (fun (a, q) => a.speaks q) = true",
+   "explicacion": "Los siete fragmentos marcados como derecho muerto (esclavos, primera Legislatura, primera Corte, pesos fuertes) están, letra por letra, en el texto vigente.",
+   "lean": "theorem fragmentos_estan : fragmentosMuertos.all (fun (a, q) => a.speaks q) = true := by decide +kernel",
+   "linea": 47,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.fragmentos_estan",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L47"
+  },
+  "Argen.Hallazgos.mayoria0": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "mayoria0",
+   "doc": "Declarar la necesidad de reforma (base: miembros (sin calificar)).",
+   "enunciado": "a30 says \"dos terceras partes, al menos, de sus miembros\"",
+   "explicacion": "Prueba que el art. 30 contiene, letra por letra, la frase «dos terceras partes, al menos, de sus miembros». Declarar la necesidad de reforma (base: miembros (sin calificar)).",
+   "lean": "cite mayoria0 : a30 says \"dos terceras partes, al menos, de sus miembros\"",
+   "linea": 191,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria0",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L191"
+  },
+  "Argen.Hallazgos.mayoria1": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "39"
+   ],
+   "corto": "mayoria1",
+   "doc": "Ley de iniciativa popular (base: totalidad).",
+   "enunciado": "a39 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 39 contiene, letra por letra, la frase «mayoría absoluta de la totalidad de los miembros de cada Cámara». Ley de iniciativa popular (base: totalidad).",
+   "lean": "cite mayoria1 : a39 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "linea": 194,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria1",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L194"
+  },
+  "Argen.Hallazgos.mayoria10": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "mayoria10",
+   "doc": "Integración con Estados no latinoamericanos, 1.er paso (inc. 24) (base: presentes).",
+   "enunciado": "a75 says \"mayoría absoluta de los miembros presentes de cada Cámara\"",
+   "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «mayoría absoluta de los miembros presentes de cada Cámara». Integración con Estados no latinoamericanos, 1.er paso (inc. 24) (base: presentes).",
+   "lean": "cite mayoria10 : a75 says \"mayoría absoluta de los miembros presentes de cada Cámara\"",
+   "linea": 221,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria10",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L221"
+  },
+  "Argen.Hallazgos.mayoria11": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "77"
+   ],
+   "corto": "mayoria11",
+   "doc": "Leyes electorales y de partidos políticos (base: total).",
+   "enunciado": "a77 says \"mayoría absoluta del total de los miembros de las Cámaras\"",
+   "explicacion": "Prueba que el art. 77 contiene, letra por letra, la frase «mayoría absoluta del total de los miembros de las Cámaras». Leyes electorales y de partidos políticos (base: total).",
+   "lean": "cite mayoria11 : a77 says \"mayoría absoluta del total de los miembros de las Cámaras\"",
+   "linea": 224,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria11",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L224"
+  },
+  "Argen.Hallazgos.mayoria12": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "79"
+   ],
+   "corto": "mayoria12",
+   "doc": "Aprobación en particular en comisión (base: total).",
+   "enunciado": "a79 says \"mayoría absoluta del total de sus miembros\"",
+   "explicacion": "Prueba que el art. 79 contiene, letra por letra, la frase «mayoría absoluta del total de sus miembros». Aprobación en particular en comisión (base: total).",
+   "lean": "cite mayoria12 : a79 says \"mayoría absoluta del total de sus miembros\"",
+   "linea": 227,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria12",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L227"
+  },
+  "Argen.Hallazgos.mayoria13": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "mayoria13",
+   "doc": "Revisora e insistencia de origen (base: presentes).",
+   "enunciado": "a81 says \"mayoría absoluta de los presentes\"",
+   "explicacion": "Prueba que el art. 81 contiene, letra por letra, la frase «mayoría absoluta de los presentes». Revisora e insistencia de origen (base: presentes).",
+   "lean": "cite mayoria13 : a81 says \"mayoría absoluta de los presentes\"",
+   "linea": 230,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria13",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L230"
+  },
+  "Argen.Hallazgos.mayoria14": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "mayoria14",
+   "doc": "Revisora e insistencia de origen (agravada) (base: presentes).",
+   "enunciado": "a81 says \"dos terceras partes de los presentes\"",
+   "explicacion": "Prueba que el art. 81 contiene, letra por letra, la frase «dos terceras partes de los presentes». Revisora e insistencia de origen (agravada) (base: presentes).",
+   "lean": "cite mayoria14 : a81 says \"dos terceras partes de los presentes\"",
+   "linea": 233,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria14",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L233"
+  },
+  "Argen.Hallazgos.mayoria15": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "83"
+   ],
+   "corto": "mayoria15",
+   "doc": "Insistir contra el veto (base: votos).",
+   "enunciado": "a83 says \"mayoría de dos tercios de votos\"",
+   "explicacion": "Prueba que el art. 83 contiene, letra por letra, la frase «mayoría de dos tercios de votos». Insistir contra el veto (base: votos).",
+   "lean": "cite mayoria15 : a83 says \"mayoría de dos tercios de votos\"",
+   "linea": 236,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria15",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L236"
+  },
+  "Argen.Hallazgos.mayoria16": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "85"
+   ],
+   "corto": "mayoria16",
+   "doc": "Ley de la Auditoría General de la Nación (base: miembros (sin calificar)).",
+   "enunciado": "a85 says \"mayoría absoluta de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 85 contiene, letra por letra, la frase «mayoría absoluta de los miembros de cada Cámara». Ley de la Auditoría General de la Nación (base: miembros (sin calificar)).",
+   "lean": "cite mayoria16 : a85 says \"mayoría absoluta de los miembros de cada Cámara\"",
+   "linea": 239,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria16",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L239"
+  },
+  "Argen.Hallazgos.mayoria17": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "86"
+   ],
+   "corto": "mayoria17",
+   "doc": "Designar y remover al Defensor del Pueblo (base: presentes).",
+   "enunciado": "a86 says \"dos terceras partes de los miembros presentes de cada una de las Cámaras\"",
+   "explicacion": "Prueba que el art. 86 contiene, letra por letra, la frase «dos terceras partes de los miembros presentes de cada una de las Cámaras». Designar y remover al Defensor del Pueblo (base: presentes).",
+   "lean": "cite mayoria17 : a86 says \"dos terceras partes de los miembros presentes de cada una de las Cámaras\"",
+   "linea": 242,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria17",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L242"
+  },
+  "Argen.Hallazgos.mayoria18": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "mayoria18",
+   "doc": "Ley de trámite de los DNU (inc. 3) (base: totalidad).",
+   "enunciado": "a99 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «mayoría absoluta de la totalidad de los miembros de cada Cámara». Ley de trámite de los DNU (inc. 3) (base: totalidad).",
+   "lean": "cite mayoria18 : a99 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "linea": 245,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria18",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L245"
+  },
+  "Argen.Hallazgos.mayoria19": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "99"
+   ],
+   "corto": "mayoria19",
+   "doc": "Acuerdo del Senado para jueces de la Corte (inc. 4) (base: presentes).",
+   "enunciado": "a99 says \"dos tercios de sus miembros presentes\"",
+   "explicacion": "Prueba que el art. 99 contiene, letra por letra, la frase «dos tercios de sus miembros presentes». Acuerdo del Senado para jueces de la Corte (inc. 4) (base: presentes).",
+   "lean": "cite mayoria19 : a99 says \"dos tercios de sus miembros presentes\"",
+   "linea": 248,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria19",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L248"
+  },
+  "Argen.Hallazgos.mayoria2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "40"
+   ],
+   "corto": "mayoria2",
+   "doc": "Ley de consulta popular (base: totalidad).",
+   "enunciado": "a40 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 40 contiene, letra por letra, la frase «mayoría absoluta de la totalidad de los miembros de cada Cámara». Ley de consulta popular (base: totalidad).",
+   "lean": "cite mayoria2 : a40 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "linea": 197,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria2",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L197"
+  },
+  "Argen.Hallazgos.mayoria20": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "101"
+   ],
+   "corto": "mayoria20",
+   "doc": "Interpelar al jefe de gabinete para una moción de censura (base: totalidad).",
+   "enunciado": "a101 says \"mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras\"",
+   "explicacion": "Prueba que el art. 101 contiene, letra por letra, la frase «mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras». Interpelar al jefe de gabinete para una moción de censura (base: totalidad).",
+   "lean": "cite mayoria20 : a101 says \"mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras\"",
+   "linea": 251,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria20",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L251"
+  },
+  "Argen.Hallazgos.mayoria21": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "101"
+   ],
+   "corto": "mayoria21",
+   "doc": "Remover al jefe de gabinete (base: miembros (sin calificar)).",
+   "enunciado": "a101 says \"mayoría absoluta de los miembros de cada una de las Cámaras\"",
+   "explicacion": "Prueba que el art. 101 contiene, letra por letra, la frase «mayoría absoluta de los miembros de cada una de las Cámaras». Remover al jefe de gabinete (base: miembros (sin calificar)).",
+   "lean": "cite mayoria21 : a101 says \"mayoría absoluta de los miembros de cada una de las Cámaras\"",
+   "linea": 254,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria21",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L254"
+  },
+  "Argen.Hallazgos.mayoria22": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "114"
+   ],
+   "corto": "mayoria22",
+   "doc": "Ley del Consejo de la Magistratura (base: totalidad).",
+   "enunciado": "a114 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 114 contiene, letra por letra, la frase «mayoría absoluta de la totalidad de los miembros de cada Cámara». Ley del Consejo de la Magistratura (base: totalidad).",
+   "lean": "cite mayoria22 : a114 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "linea": 257,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria22",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L257"
+  },
+  "Argen.Hallazgos.mayoria3": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "53"
+   ],
+   "corto": "mayoria3",
+   "doc": "Acusar en juicio político (base: presentes).",
+   "enunciado": "a53 says \"dos terceras partes de sus miembros presentes\"",
+   "explicacion": "Prueba que el art. 53 contiene, letra por letra, la frase «dos terceras partes de sus miembros presentes». Acusar en juicio político (base: presentes).",
+   "lean": "cite mayoria3 : a53 says \"dos terceras partes de sus miembros presentes\"",
+   "linea": 200,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria3",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L200"
+  },
+  "Argen.Hallazgos.mayoria4": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "59"
+   ],
+   "corto": "mayoria4",
+   "doc": "Condenar en juicio político (base: presentes).",
+   "enunciado": "a59 says \"dos tercios de los miembros presentes\"",
+   "explicacion": "Prueba que el art. 59 contiene, letra por letra, la frase «dos tercios de los miembros presentes». Condenar en juicio político (base: presentes).",
+   "lean": "cite mayoria4 : a59 says \"dos tercios de los miembros presentes\"",
+   "linea": 203,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria4",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L203"
+  },
+  "Argen.Hallazgos.mayoria5": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "66"
+   ],
+   "corto": "mayoria5",
+   "doc": "Corregir, remover o excluir a un legislador (base: votos).",
+   "enunciado": "a66 says \"dos tercios de votos\"",
+   "explicacion": "Prueba que el art. 66 contiene, letra por letra, la frase «dos tercios de votos». Corregir, remover o excluir a un legislador (base: votos).",
+   "lean": "cite mayoria5 : a66 says \"dos tercios de votos\"",
+   "linea": 206,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria5",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L206"
+  },
+  "Argen.Hallazgos.mayoria6": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "66"
+   ],
+   "corto": "mayoria6",
+   "doc": "Aceptar la renuncia de un legislador (base: presentes).",
+   "enunciado": "a66 says \"mayoría de uno sobre la mitad de los presentes\"",
+   "explicacion": "Prueba que el art. 66 contiene, letra por letra, la frase «mayoría de uno sobre la mitad de los presentes». Aceptar la renuncia de un legislador (base: presentes).",
+   "lean": "cite mayoria6 : a66 says \"mayoría de uno sobre la mitad de los presentes\"",
+   "linea": 209,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria6",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L209"
+  },
+  "Argen.Hallazgos.mayoria7": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "70"
+   ],
+   "corto": "mayoria7",
+   "doc": "Suspender a un legislador querellado (base: votos).",
+   "enunciado": "a70 says \"dos tercios de votos\"",
+   "explicacion": "Prueba que el art. 70 contiene, letra por letra, la frase «dos tercios de votos». Suspender a un legislador querellado (base: votos).",
+   "lean": "cite mayoria7 : a70 says \"dos tercios de votos\"",
+   "linea": 212,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria7",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L212"
+  },
+  "Argen.Hallazgos.mayoria8": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "mayoria8",
+   "doc": "Ley convenio de coparticipación (inc. 2) (base: totalidad).",
+   "enunciado": "a75 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «mayoría absoluta de la totalidad de los miembros de cada Cámara». Ley convenio de coparticipación (inc. 2) (base: totalidad).",
+   "lean": "cite mayoria8 : a75 says \"mayoría absoluta de la totalidad de los miembros de cada Cámara\"",
+   "linea": 215,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria8",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L215"
+  },
+  "Argen.Hallazgos.mayoria9": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "mayoria9",
+   "doc": "Jerarquía constitucional de tratados (inc. 22) (base: totalidad).",
+   "enunciado": "a75 says \"dos terceras partes de la totalidad de los miembros de cada Cámara\"",
+   "explicacion": "Prueba que el art. 75 contiene, letra por letra, la frase «dos terceras partes de la totalidad de los miembros de cada Cámara». Jerarquía constitucional de tratados (inc. 22) (base: totalidad).",
+   "lean": "cite mayoria9 : a75 says \"dos terceras partes de la totalidad de los miembros de cada Cámara\"",
+   "linea": 218,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.mayoria9",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Mayorías: 23 umbrales, 18 redacciones distintas",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L218"
+  },
+  "Argen.Hallazgos.muerto0": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "15"
+   ],
+   "corto": "muerto0",
+   "doc": "Libera a los esclavos que existían al jurarse la Constitución (1853) y manda indemnizar a sus dueños.",
+   "enunciado": "a15 says \"los pocos que hoy existen quedan libres desde la jura de esta Constitución; y una ley especial reglará las indemnizaciones a que dé lugar esta declaración\"",
+   "explicacion": "Prueba que el art. 15 contiene, letra por letra, la frase «los pocos que hoy existen quedan libres desde la jura de esta Constitución; y una ley especial reglará las indemnizaciones a que dé lugar esta declaración». Libera a los esclavos que existían al jurarse la Constitución (1853) y manda indemnizar a sus dueños.",
+   "lean": "cite muerto0 : a15 says \"los pocos que hoy existen quedan libres desde la jura de esta Constitución; y una ley especial reglará las indemnizaciones a que dé lugar esta declaración\"",
+   "linea": 17,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto0",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L17"
+  },
+  "Argen.Hallazgos.muerto1": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "46"
+   ],
+   "corto": "muerto1",
+   "doc": "Reparte los diputados de la primera Legislatura (1854) entre las 14 provincias de entonces.",
+   "enunciado": "a46 says \"Artículo 46.- Los diputados para la primera Legislatura se nombrarán en la proporción siguiente: por la provincia de Buenos Aires doce: por la de Córdoba seis: por la de Catamarca tres: por la de Corrientes cuatro: por la de Entre Ríos dos: por la de Jujuy dos: por la de Mendoza tres: por la de La Rioja dos: por la de Salta tres: por la de Santiago cuatro: por la de San Juan dos: por la de Santa Fe dos: por la de San Luis dos: y por la de Tucumán tres.\"",
+   "explicacion": "Prueba que el art. 46 contiene, letra por letra, la frase «Artículo 46.- Los diputados para la primera Legislatura se nombrarán en la proporción siguiente: por la provincia de Buenos Aires doce: por la de Córdoba seis: por la de Catamarca tres: por la de Corrientes cuatro: por la de Entre Ríos dos: por la de Jujuy dos: por la de Mendoza tres: por la de La Rioja dos: por la de Salta tres: por la de Santiago cuatro: por la de San Juan dos: por la de Santa Fe dos: por la de San Luis dos: y por la de Tucumán tres.». Reparte los diputados de la primera Legislatura (1854) entre las 14 provincias de entonces.",
+   "lean": "cite muerto1 : a46 says \"Artículo 46.- Los diputados para la primera Legislatura se nombrarán en la proporción siguiente: por la provincia de Buenos Aires doce: por la de Córdoba seis: por la de Catamarca tres: por la de Corrientes cuatro: por la de Entre Ríos dos: por la de Jujuy dos: por la de Mendoza tres: por la de La Rioja dos: por la de Salta tres: por la de Santiago cuatro: por la de San Juan dos: por la de Santa Fe dos: por la de San Luis dos: y por la de Tucumán tres.\"",
+   "linea": 20,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto1",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L20"
+  },
+  "Argen.Hallazgos.muerto2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "47"
+   ],
+   "corto": "muerto2",
+   "doc": "Manda hacer un censo para la segunda Legislatura, que se reunió en 1856.",
+   "enunciado": "a47 says \"Para la segunda Legislatura deberá realizarse el censo general, y arreglarse a él el número de diputados\"",
+   "explicacion": "Prueba que el art. 47 contiene, letra por letra, la frase «Para la segunda Legislatura deberá realizarse el censo general, y arreglarse a él el número de diputados». Manda hacer un censo para la segunda Legislatura, que se reunió en 1856.",
+   "lean": "cite muerto2 : a47 says \"Para la segunda Legislatura deberá realizarse el censo general, y arreglarse a él el número de diputados\"",
+   "linea": 23,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto2",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L23"
+  },
+  "Argen.Hallazgos.muerto3": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "49"
+   ],
+   "corto": "muerto3",
+   "doc": "Regla de una sola vez para la primera elección de diputados.",
+   "enunciado": "a49 says \"Por esta vez las Legislaturas de las provincias reglarán los medios de hacer efectiva la elección directa de los diputados de la Nación\"",
+   "explicacion": "Prueba que el art. 49 contiene, letra por letra, la frase «Por esta vez las Legislaturas de las provincias reglarán los medios de hacer efectiva la elección directa de los diputados de la Nación». Regla de una sola vez para la primera elección de diputados.",
+   "lean": "cite muerto3 : a49 says \"Por esta vez las Legislaturas de las provincias reglarán los medios de hacer efectiva la elección directa de los diputados de la Nación\"",
+   "linea": 26,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto3",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L26"
+  },
+  "Argen.Hallazgos.muerto4": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "50"
+   ],
+   "corto": "muerto4",
+   "doc": "Sorteo de los diputados de la primera Legislatura que salen en el primer bienio.",
+   "enunciado": "a50 says \"a cuyo efecto los nombrados para la primera Legislatura, luego que se reúnan, sortearán los que deban salir en el primer período\"",
+   "explicacion": "Prueba que el art. 50 contiene, letra por letra, la frase «a cuyo efecto los nombrados para la primera Legislatura, luego que se reúnan, sortearán los que deban salir en el primer período». Sorteo de los diputados de la primera Legislatura que salen en el primer bienio.",
+   "lean": "cite muerto4 : a50 says \"a cuyo efecto los nombrados para la primera Legislatura, luego que se reúnan, sortearán los que deban salir en el primer período\"",
+   "linea": 29,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto4",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L29"
+  },
+  "Argen.Hallazgos.muerto5": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "112"
+   ],
+   "corto": "muerto5",
+   "doc": "Juramento de los primeros jueces de la Corte Suprema, que se instaló en 1863.",
+   "enunciado": "a112 says \"En la primera instalación de la Corte Suprema, los individuos nombrados prestarán juramento en manos del Presidente de la Nación, de desempeñar sus obligaciones, administrando justicia bien y legalmente, y en conformidad a lo que prescribe la Constitución.\"",
+   "explicacion": "Prueba que el art. 112 contiene, letra por letra, la frase «En la primera instalación de la Corte Suprema, los individuos nombrados prestarán juramento en manos del Presidente de la Nación, de desempeñar sus obligaciones, administrando justicia bien y legalmente, y en conformidad a lo que prescribe la Constitución.». Juramento de los primeros jueces de la Corte Suprema, que se instaló en 1863.",
+   "lean": "cite muerto5 : a112 says \"En la primera instalación de la Corte Suprema, los individuos nombrados prestarán juramento en manos del Presidente de la Nación, de desempeñar sus obligaciones, administrando justicia bien y legalmente, y en conformidad a lo que prescribe la Constitución.\"",
+   "linea": 32,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto5",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L32"
+  },
+  "Argen.Hallazgos.muerto6": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "55"
+   ],
+   "corto": "muerto6",
+   "doc": "Exige a senadores (y por el art. 89 al presidente) una renta en pesos fuertes, moneda extinguida en 1881. Es inaplicable y nunca se exige.",
+   "enunciado": "a55 says \"disfrutar de una renta anual de dos mil pesos fuertes o de una entrada equivalente\"",
+   "explicacion": "Prueba que el art. 55 contiene, letra por letra, la frase «disfrutar de una renta anual de dos mil pesos fuertes o de una entrada equivalente». Exige a senadores (y por el art. 89 al presidente) una renta en pesos fuertes, moneda extinguida en 1881. Es inaplicable y nunca se exige.",
+   "lean": "cite muerto6 : a55 says \"disfrutar de una renta anual de dos mil pesos fuertes o de una entrada equivalente\"",
+   "linea": 35,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.muerto6",
+   "prueba": "El comando cite busca esos bytes exactos dentro del texto oficial y el kernel de Lean verifica la búsqueda (decide +kernel). Si la frase no estuviera, con una sola tilde de diferencia, el proyecto no compilaría y Lean mostraría el texto real.",
+   "seccion": "Derecho muerto en el articulado",
+   "tipo": "cite",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L35"
+  },
+  "Argen.Hallazgos.por_mil_muerto": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [],
+   "corto": "por_mil_muerto",
+   "doc": "Derecho muerto: 10.7 % de los bytes del texto.",
+   "enunciado": ": (1339 + 7127) * 1000 / 79367 = 106",
+   "explicacion": "Fragmentos muertos más transitorias agotadas son 106 de cada 1000 bytes: el 10,6 % del texto vigente regula cosas que ya no pueden ocurrir.",
+   "lean": "theorem por_mil_muerto : (1339 + 7127) * 1000 / 79367 = 106 := by decide",
+   "linea": 60,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.por_mil_muerto",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Disposiciones transitorias agotadas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L60"
+  },
+  "Argen.Hallazgos.redundancia0": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "60",
+    "115"
+   ],
+   "corto": "redundancia0",
+   "doc": "Efecto del juicio político (art. 60) y del jurado de enjuiciamiento (art. 115): la misma frase dos veces.",
+   "enunciado": ": Says a60 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\") ∧ Says a115 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\")",
+   "explicacion": "Prueba que la misma frase, «sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios», está escrita en el art. 60 y otra vez en el art. 115. Efecto del juicio político (art. 60) y del jurado de enjuiciamiento (art. 115): la misma frase dos veces.",
+   "lean": "theorem redundancia0 : Says a60 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\") ∧ Says a115 (law!\"sujeta a acusación, juicio y castigo conforme a las leyes ante los tribunales ordinarios\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 65,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia0",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L65"
+  },
+  "Argen.Hallazgos.redundancia1": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "48",
+    "55"
+   ],
+   "corto": "redundancia1",
+   "doc": "Requisito de origen o residencia, idéntico para diputados y senadores.",
+   "enunciado": ": Says a48 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\") ∧ Says a55 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\")",
+   "explicacion": "Prueba que la misma frase, «y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.», está escrita en el art. 48 y otra vez en el art. 55. Requisito de origen o residencia, idéntico para diputados y senadores.",
+   "lean": "theorem redundancia1 : Says a48 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\") ∧ Says a55 (law!\"y ser natural de la provincia que lo elija, o con dos años de residencia inmediata en ella.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 69,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia1",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L69"
+  },
+  "Argen.Hallazgos.redundancia2": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "100",
+    "104"
+   ],
+   "corto": "redundancia2",
+   "doc": "La memoria anual de los ministros: art. 104 (1853) y art. 100 inc. 10 (1994) la piden dos veces.",
+   "enunciado": ": Says a100 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\") ∧ Says a104 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\")",
+   "explicacion": "Prueba que la misma frase, «una memoria detallada del estado de la Nación en lo relativo a los negocios de», está escrita en el art. 100 y otra vez en el art. 104. La memoria anual de los ministros: art. 104 (1853) y art. 100 inc. 10 (1994) la piden dos veces.",
+   "lean": "theorem redundancia2 : Says a100 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\") ∧ Says a104 (law!\"una memoria detallada del estado de la Nación en lo relativo a los negocios de\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 73,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia2",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L73"
+  },
+  "Argen.Hallazgos.redundancia3": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "100",
+    "106"
+   ],
+   "corto": "redundancia3",
+   "doc": "Ministros y jefe de gabinete pueden ir al Congreso y debatir sin votar: art. 106 (1853) y art. 100 inc. 9 (1994).",
+   "enunciado": ": Says a100 (law!\"pero no votar.\") ∧ Says a106 (law!\"pero no votar.\")",
+   "explicacion": "Prueba que la misma frase, «pero no votar.», está escrita en el art. 100 y otra vez en el art. 106. Ministros y jefe de gabinete pueden ir al Congreso y debatir sin votar: art. 106 (1853) y art. 100 inc. 9 (1994).",
+   "lean": "theorem redundancia3 : Says a100 (law!\"pero no votar.\") ∧ Says a106 (law!\"pero no votar.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 77,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia3",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L77"
+  },
+  "Argen.Hallazgos.redundancia4": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "99",
+    "100"
+   ],
+   "corto": "redundancia4",
+   "doc": "El trámite de los DNU se describe en el art. 99 inc. 3 y otra vez en el art. 100 inc. 13.",
+   "enunciado": ": Says a99 (law!\"a consideración de la Comisión Bicameral Permanente\") ∧ Says a100 (law!\"a consideración de la Comisión Bicameral Permanente\")",
+   "explicacion": "Prueba que la misma frase, «a consideración de la Comisión Bicameral Permanente», está escrita en el art. 99 y otra vez en el art. 100. El trámite de los DNU se describe en el art. 99 inc. 3 y otra vez en el art. 100 inc. 13.",
+   "lean": "theorem redundancia4 : Says a99 (law!\"a consideración de la Comisión Bicameral Permanente\") ∧ Says a100 (law!\"a consideración de la Comisión Bicameral Permanente\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 81,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia4",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L81"
+  },
+  "Argen.Hallazgos.redundancia5": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "75",
+    "125"
+   ],
+   "corto": "redundancia5",
+   "doc": "El programa económico de 1853 (ferrocarriles, canales, colonización) está dos veces: para la Nación y para las provincias.",
+   "enunciado": ": Says a75 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\") ∧ Says a125 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\")",
+   "explicacion": "Prueba que la misma frase, «la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad», está escrita en el art. 75 y otra vez en el art. 125. El programa económico de 1853 (ferrocarriles, canales, colonización) está dos veces: para la Nación y para las provincias.",
+   "lean": "theorem redundancia5 : Says a75 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\") ∧ Says a125 (law!\"la inmigración, la construcción de ferrocarriles y canales navegables, la colonización de tierras de propiedad\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 85,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia5",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L85"
+  },
+  "Argen.Hallazgos.redundancia6": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "81",
+    "83"
+   ],
+   "corto": "redundancia6",
+   "doc": "Regla de no repetir un proyecto rechazado en el mismo año.",
+   "enunciado": ": Says a81 (law!\"podrá repetirse en las sesiones de aquel año.\") ∧ Says a83 (law!\"podrá repetirse en las sesiones de aquel año.\")",
+   "explicacion": "Prueba que la misma frase, «podrá repetirse en las sesiones de aquel año.», está escrita en el art. 81 y otra vez en el art. 83. Regla de no repetir un proyecto rechazado en el mismo año.",
+   "lean": "theorem redundancia6 : Says a81 (law!\"podrá repetirse en las sesiones de aquel año.\") ∧ Says a83 (law!\"podrá repetirse en las sesiones de aquel año.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 89,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia6",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L89"
+  },
+  "Argen.Hallazgos.redundancia7": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "97",
+    "98"
+   ],
+   "corto": "redundancia7",
+   "doc": "Los dos supuestos de victoria en primera vuelta repiten la misma consecuencia.",
+   "enunciado": ": Says a97 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\") ∧ Says a98 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\")",
+   "explicacion": "Prueba que la misma frase, «sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.», está escrita en el art. 97 y otra vez en el art. 98. Los dos supuestos de victoria en primera vuelta repiten la misma consecuencia.",
+   "lean": "theorem redundancia7 : Says a97 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\") ∧ Says a98 (law!\"sus integrantes serán proclamados como Presidente y vicepresidente de la Nación.\") := by\n  refine ⟨?_, ?_⟩ <;> exact Article.speaks_iff.mp (by decide +kernel)",
+   "linea": 93,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.redundancia7",
+   "prueba": "Se prueba cada parte de la conjunción (∧) por separado; el kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar; la búsqueda de bytes en el texto se traduce a la afirmación «el artículo dice tal frase».",
+   "seccion": "Redundancias",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L93"
+  },
+  "Argen.Hallazgos.sitio_sin_dias": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [
+    "23",
+    "61"
+   ],
+   "corto": "sitio_sin_dias",
+   "doc": "Ninguna disposición sobre estado de sitio fija días.",
+   "enunciado": ": a23.speaks law!\"días\" = false ∧ a61.speaks law!\"días\" = false",
+   "explicacion": "Ni el art. 23 ni el art. 61, que regulan el estado de sitio, contienen la palabra «días»: no hay plazo máximo escrito.",
+   "lean": "theorem sitio_sin_dias : a23.speaks law!\"días\" = false ∧ a61.speaks law!\"días\" = false := by decide +kernel",
+   "linea": 186,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.sitio_sin_dias",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": "Citas con lectura",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L186"
+  },
+  "Argen.Hallazgos.total_texto": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Hallazgos/Generado.lean",
+   "articulos": [],
+   "corto": "total_texto",
+   "doc": null,
+   "enunciado": ": (constitution.map (·.text.len)).sum = 79367",
+   "explicacion": "Repite, para este archivo, que el texto completo mide 79 367 bytes.",
+   "lean": "theorem total_texto : (constitution.map (·.text.len)).sum = 79367 := total_bytes",
+   "linea": 57,
+   "modelo": null,
+   "nombre": "Argen.Hallazgos.total_texto",
+   "prueba": "Es exactamente el teorema total_bytes, ya probado en otro archivo.",
+   "seccion": "Disposiciones transitorias agotadas",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Hallazgos/Generado.lean#L57"
+  },
+  "Argen.Leyes.a_lo_sumo_tres": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/Leyes.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "a_lo_sumo_tres",
+   "doc": null,
+   "enunciado": "(cambia : Bool) : intervenciones cambia ≤ 3",
+   "explicacion": "Un proyecto pasa como máximo tres veces por las Cámaras: origen, revisora y origen.",
+   "lean": "theorem a_lo_sumo_tres (cambia : Bool) : intervenciones cambia ≤ 3 := by\n  cases cambia <;> decide",
+   "linea": 42,
+   "modelo": "Leyes",
+   "nombre": "Argen.Leyes.a_lo_sumo_tres",
+   "prueba": "Se revisa por separado cada caso posible; Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Leyes.lean#L42"
+  },
+  "Argen.Leyes.dos_tercios_siempre_bastan": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/Leyes.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "dos_tercios_siempre_bastan",
+   "doc": "Dos tercios en origen siempre bastan, sea cual sea la mayoría de la revisora.",
+   "enunciado": "(m : Mayoria) (v p : Nat) (hp : 0 < p) (h : alcanza .dosTercios v p = true) : resultado m v p = .origen",
+   "explicacion": "Dos tercios en la Cámara de origen siempre alcanzan, sea cual sea la mayoría de la revisora.",
+   "lean": "theorem dos_tercios_siempre_bastan (m : Mayoria) (v p : Nat) (hp : 0 < p)\n    (h : alcanza .dosTercios v p = true) : resultado m v p = .origen := by\n  cases m <;> simp [resultado, alcanza] at * <;> omega",
+   "linea": 51,
+   "modelo": "Leyes",
+   "nombre": "Argen.Leyes.dos_tercios_siempre_bastan",
+   "prueba": "Se revisa por separado cada caso posible; se despliegan las definiciones y se simplifica; la táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Leyes.lean#L51"
+  },
+  "Argen.Leyes.empate_gana_origen": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Leyes.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "empate_gana_origen",
+   "doc": "Asimetría: con dos tercios en la revisora (172 de 257 diputados) y dos tercios en origen (48 de 72 senadores), gana el Senado si fue Cámara de origen.",
+   "enunciado": ": resultado .dosTercios 48 72 = .origen",
+   "explicacion": "Si las dos Cámaras votan con dos tercios, gana la de origen: 48 senadores le ganan a 172 diputados.",
+   "lean": "theorem empate_gana_origen : resultado .dosTercios 48 72 = .origen := by decide",
+   "linea": 57,
+   "modelo": "Leyes",
+   "nombre": "Argen.Leyes.empate_gana_origen",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Leyes.lean#L57"
+  },
+  "Argen.Leyes.origen_prevalece": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/Leyes.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "origen_prevalece",
+   "doc": "La Cámara de origen prevalece si iguala la mayoría de la revisora.",
+   "enunciado": "(m : Mayoria) (v p : Nat) (h : alcanza m v p = true) : resultado m v p = .origen",
+   "explicacion": "Para cualquier votación: si la Cámara de origen iguala la mayoría que usó la revisora, impone su texto.",
+   "lean": "theorem origen_prevalece (m : Mayoria) (v p : Nat) (h : alcanza m v p = true) :\n    resultado m v p = .origen := by\n  simp [resultado, h]",
+   "linea": 46,
+   "modelo": "Leyes",
+   "nombre": "Argen.Leyes.origen_prevalece",
+   "prueba": "Se despliegan las definiciones y se simplifica.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Leyes.lean#L46"
+  },
+  "Argen.Leyes.sin_dos_tercios_gana_revisora": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Leyes.lean",
+   "articulos": [
+    "81"
+   ],
+   "corto": "sin_dos_tercios_gana_revisora",
+   "doc": "Con 47 senadores (65 %) el Senado de origen ya no puede insistir frente a dos tercios de la revisora.",
+   "enunciado": ": resultado .dosTercios 47 72 = .revisora",
+   "explicacion": "Con 47 senadores (65 %) el Senado de origen ya no puede insistir frente a dos tercios de Diputados.",
+   "lean": "theorem sin_dos_tercios_gana_revisora : resultado .dosTercios 47 72 = .revisora := by decide",
+   "linea": 61,
+   "modelo": "Leyes",
+   "nombre": "Argen.Leyes.sin_dos_tercios_gana_revisora",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Leyes.lean#L61"
+  },
+  "Argen.Mayorias.diputados_solos_alcanzan": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "diputados_solos_alcanzan",
+   "doc": "Bajo la lectura \"Congreso unido\", la Cámara de Diputados sola alcanza los 2/3: podría declararse la necesidad de reforma sin un solo voto del Senado.",
+   "enunciado": ": atLeast congreso 2 3 ≤ diputados",
+   "explicacion": "Si el art. 30 se leyera como dos tercios del Congreso reunido (220 de 329), los 257 diputados solos alcanzarían: el Senado quedaría afuera de la decisión.",
+   "lean": "theorem diputados_solos_alcanzan : atLeast congreso 2 3 ≤ diputados := by decide",
+   "linea": 53,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.diputados_solos_alcanzan",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Art. 30: tres lecturas de \"dos terceras partes, al menos, de sus miembros\"",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L53"
+  },
+  "Argen.Mayorias.dos_tercios_congreso": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "dos_tercios_congreso",
+   "doc": null,
+   "enunciado": ": atLeast congreso 2 3 = 220",
+   "explicacion": "Dos tercios de los 329 legisladores juntos son 220.",
+   "lean": "theorem dos_tercios_congreso : atLeast congreso 2 3 = 220 := by decide",
+   "linea": 26,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.dos_tercios_congreso",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L26"
+  },
+  "Argen.Mayorias.dos_tercios_dip": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "dos_tercios_dip",
+   "doc": null,
+   "enunciado": ": atLeast diputados 2 3 = 172",
+   "explicacion": "Dos tercios de la Cámara de Diputados completa son 172 bancas.",
+   "lean": "theorem dos_tercios_dip : atLeast diputados 2 3 = 172 := by decide",
+   "linea": 24,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.dos_tercios_dip",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L24"
+  },
+  "Argen.Mayorias.dos_tercios_dip_spec": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "dos_tercios_dip_spec",
+   "doc": "Especificación concreta: 172 es exactamente el mínimo para 2/3 de 257.",
+   "enunciado": "(v : Nat) : 2 * 257 ≤ 3 * v ↔ 172 ≤ v",
+   "explicacion": "No es solo una cuenta: para cualquier número de votos v, «v es al menos dos tercios de 257» equivale exactamente a «v ≥ 172». Así se descarta que 171 alcance.",
+   "lean": "theorem dos_tercios_dip_spec (v : Nat) : 2 * 257 ≤ 3 * v ↔ 172 ≤ v := by omega",
+   "linea": 29,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.dos_tercios_dip_spec",
+   "prueba": "La táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L29"
+  },
+  "Argen.Mayorias.dos_tercios_sen": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "dos_tercios_sen",
+   "doc": null,
+   "enunciado": ": atLeast senadores 2 3 = 48",
+   "explicacion": "Dos tercios del Senado completo son 48 bancas.",
+   "lean": "theorem dos_tercios_sen : atLeast senadores 2 3 = 48 := by decide",
+   "linea": 25,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.dos_tercios_sen",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L25"
+  },
+  "Argen.Mayorias.dos_tercios_sen_spec": {
+   "alcance": "general",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "dos_tercios_sen_spec",
+   "doc": null,
+   "enunciado": "(v : Nat) : 2 * 72 ≤ 3 * v ↔ 48 ≤ v",
+   "explicacion": "Lo mismo para el Senado: cualquier cantidad de votos llega a dos tercios de 72 si y solo si es 48 o más.",
+   "lean": "theorem dos_tercios_sen_spec (v : Nat) : 2 * 72 ≤ 3 * v ↔ 48 ≤ v := by omega",
+   "linea": 30,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.dos_tercios_sen_spec",
+   "prueba": "La táctica omega cierra la aritmética: decide sumas, restas y comparaciones con constantes para todos los números a la vez.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L30"
+  },
+  "Argen.Mayorias.presentes_mitad": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "30"
+   ],
+   "corto": "presentes_mitad",
+   "doc": null,
+   "enunciado": ": minDip .presentes = 86 ∧ minDip .totalidad = 172",
+   "explicacion": "El art. 30 pide «dos terceras partes, al menos, de sus miembros» para declarar la necesidad de reformar la Constitución. Si se cuentan los presentes con quórum justo bastan 86 diputados; si se cuentan todos los miembros, 172. La letra no decide entre las dos.",
+   "lean": "theorem presentes_mitad : minDip .presentes = 86 ∧ minDip .totalidad = 172 := by decide",
+   "linea": 49,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.presentes_mitad",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": "Art. 30: tres lecturas de \"dos terceras partes, al menos, de sus miembros\"",
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L49"
+  },
+  "Argen.Mayorias.quorum_dip": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "64"
+   ],
+   "corto": "quorum_dip",
+   "doc": null,
+   "enunciado": ": absoluta diputados = 129",
+   "explicacion": "Para que Diputados pueda sesionar hace falta la mitad más uno de sus 257 miembros: 129 (art. 64).",
+   "lean": "theorem quorum_dip : absoluta diputados = 129 := by decide",
+   "linea": 21,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.quorum_dip",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L21"
+  },
+  "Argen.Mayorias.quorum_sen": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Mayorias.lean",
+   "articulos": [
+    "64"
+   ],
+   "corto": "quorum_sen",
+   "doc": null,
+   "enunciado": ": absoluta senadores = 37",
+   "explicacion": "El Senado sesiona con 37 de sus 72 miembros.",
+   "lean": "theorem quorum_sen : absoluta senadores = 37 := by decide",
+   "linea": 22,
+   "modelo": "Mayorias",
+   "nombre": "Argen.Mayorias.quorum_sen",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Mayorias.lean#L22"
+  },
+  "Argen.Reeleccion.cota_exhaustiva": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "cota_exhaustiva",
+   "doc": "La cota exacta es `n - n / 3`: verificada por búsqueda exhaustiva sobre las 2¹⁰ carreras posibles para cada `n ≤ 10`.",
+   "enunciado": ": (List.range 11).all (fun n => maximo n == n - n / 3) = true",
+   "explicacion": "Para horizontes de 0 a 10 períodos, el máximo legal es siempre n − n/3. Se revisaron todas las carreras posibles (hasta 1024 por horizonte).",
+   "lean": "theorem cota_exhaustiva : (List.range 11).all (fun n => maximo n == n - n / 3) = true := by\n  decide +kernel",
+   "linea": 45,
+   "modelo": "Reeleccion",
+   "nombre": "Argen.Reeleccion.cota_exhaustiva",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L45"
+  },
+  "Argen.Reeleccion.diez_periodos_siete": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "diez_periodos_siete",
+   "doc": "En 40 años (10 períodos) se pueden ejercer 7 períodos: 28 años.",
+   "enunciado": ": maximo 10 = 7",
+   "explicacion": "En 40 años (10 períodos) una misma persona puede ejercer 7 períodos: 28 años. Lean lo comprueba probando todas las combinaciones.",
+   "lean": "theorem diez_periodos_siete : maximo 10 = 7 := by decide +kernel",
+   "linea": 41,
+   "modelo": "Reeleccion",
+   "nombre": "Argen.Reeleccion.diez_periodos_siete",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L41"
+  },
+  "Argen.Reeleccion.dos_y_vuelve": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "dos_y_vuelve",
+   "doc": null,
+   "enunciado": ": legal [true, true, false, true, true] = true",
+   "explicacion": "Dos períodos, uno de descanso y otros dos sí están permitidos.",
+   "lean": "theorem dos_y_vuelve : legal [true, true, false, true, true] = true := by decide",
+   "linea": 38,
+   "modelo": "Reeleccion",
+   "nombre": "Argen.Reeleccion.dos_y_vuelve",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L38"
+  },
+  "Argen.Reeleccion.patron_optimo": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "patron_optimo",
+   "doc": "El patrón \"dos y descanso\" es legal y alcanza la cota para todo horizonte probado.",
+   "enunciado": ": (List.range 31).all (fun n => legal (patron n) && periodos (patron n) == n - n / 3) = true",
+   "explicacion": "El patrón «dos mandatos y un descanso» es legal y alcanza ese máximo en todos los horizontes hasta 30 períodos.",
+   "lean": "theorem patron_optimo : (List.range 31).all\n    (fun n => legal (patron n) && periodos (patron n) == n - n / 3) = true := by\n  decide +kernel",
+   "linea": 49,
+   "modelo": "Reeleccion",
+   "nombre": "Argen.Reeleccion.patron_optimo",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L49"
+  },
+  "Argen.Reeleccion.tres_seguidos_prohibido": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "tres_seguidos_prohibido",
+   "doc": null,
+   "enunciado": ": legal [true, true, true] = false",
+   "explicacion": "Tres períodos seguidos (como presidente o vice) no están permitidos.",
+   "lean": "theorem tres_seguidos_prohibido : legal [true, true, true] = false := by decide",
+   "linea": 37,
+   "modelo": "Reeleccion",
+   "nombre": "Argen.Reeleccion.tres_seguidos_prohibido",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L37"
+  },
+  "Argen.Reeleccion.vice_cuenta": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Reeleccion.lean",
+   "articulos": [
+    "90"
+   ],
+   "corto": "vice_cuenta",
+   "doc": "La vicepresidencia cuenta: presidente → vice → presidente es tres períodos consecutivos.",
+   "enunciado": ": legal [true, true, true] = false",
+   "explicacion": "La vicepresidencia cuenta: presidente, vice y otra vez presidente son tres períodos consecutivos.",
+   "lean": "theorem vice_cuenta : legal [true, true, true] = false := by decide",
+   "linea": 54,
+   "modelo": "Reeleccion",
+   "nombre": "Argen.Reeleccion.vice_cuenta",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Reeleccion.lean#L54"
+  },
+  "Argen.Senado.barrida_es_dos_tercios": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54",
+    "83",
+    "59"
+   ],
+   "corto": "barrida_es_dos_tercios",
+   "doc": "Ganar los 24 distritos da exactamente los dos tercios del cuerpo.",
+   "enunciado": ": bancas distritos 0 = atLeast senadores 2 3",
+   "explicacion": "Un partido que sale primero en los 24 distritos obtiene 48 bancas, que son justo los dos tercios del Senado.",
+   "lean": "theorem barrida_es_dos_tercios : bancas distritos 0 = atLeast senadores 2 3 := by decide",
+   "linea": 28,
+   "modelo": "Senado",
+   "nombre": "Argen.Senado.barrida_es_dos_tercios",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean#L28"
+  },
+  "Argen.Senado.barrida_spec": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54"
+   ],
+   "corto": "barrida_spec",
+   "doc": "Con dos tercios propios, el oficialismo no necesita a nadie más: 48 de 72.",
+   "enunciado": ": 3 * bancas distritos 0 = 2 * senadores",
+   "explicacion": "Otra forma de decir lo mismo, sin redondeos: 3 × 48 = 2 × 72.",
+   "lean": "theorem barrida_spec : 3 * bancas distritos 0 = 2 * senadores := by decide",
+   "linea": 31,
+   "modelo": "Senado",
+   "nombre": "Argen.Senado.barrida_spec",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean#L31"
+  },
+  "Argen.Senado.minorias_no_bloquean_sin_ausencias": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54"
+   ],
+   "corto": "minorias_no_bloquean_sin_ausencias",
+   "doc": "Con el cuerpo completo hacen falta 25 senadores para bloquear una decisión de 2/3. Si un partido gana los 24 distritos, las 24 primeras minorías juntas no llegan.",
+   "enunciado": ": bancas 0 distritos < senadores - atLeast senadores 2 3 + 1",
+   "explicacion": "Para bloquear una decisión que exige dos tercios hacen falta 25 senadores. Si un partido gana todos los distritos, los 24 segundos juntos no llegan.",
+   "lean": "theorem minorias_no_bloquean_sin_ausencias : bancas 0 distritos < senadores - atLeast senadores 2 3 + 1 := by\n  decide",
+   "linea": 51,
+   "modelo": "Senado",
+   "nombre": "Argen.Senado.minorias_no_bloquean_sin_ausencias",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean#L51"
+  },
+  "Argen.Senado.tercero_sin_bancas": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54"
+   ],
+   "corto": "tercero_sin_bancas",
+   "doc": "El tercer partido no obtiene ninguna banca aunque tenga 33 % en todos lados: un tercio del electorado sin representación en el Senado.",
+   "enunciado": ": (reparto3 34 33 33).2.2 = 0",
+   "explicacion": "En ese mismo escenario el tercer partido, con un tercio de los votos en todo el país, no obtiene ninguna banca.",
+   "lean": "theorem tercero_sin_bancas : (reparto3 34 33 33).2.2 = 0 := by decide",
+   "linea": 47,
+   "modelo": "Senado",
+   "nombre": "Argen.Senado.tercero_sin_bancas",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean#L47"
+  },
+  "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54"
+   ],
+   "corto": "tercio_de_votos_dos_tercios_de_bancas",
+   "doc": "Tres partidos casi empatados (34 %, 33 %, 33 %) en cada distrito: el primero se lleva 2 de cada 3 bancas con un tercio de los votos.",
+   "enunciado": ": reparto3 34 33 33 = (2, 1, 0) ∧ 24 * (reparto3 34 33 33).1 = 48",
+   "explicacion": "Si en cada distrito los votos quedan 34 %, 33 % y 33 %, el primero se lleva 2 de las 3 bancas. Repetido en los 24 distritos, un tercio de los votos da dos tercios del Senado.",
+   "lean": "theorem tercio_de_votos_dos_tercios_de_bancas :\n    reparto3 34 33 33 = (2, 1, 0) ∧ 24 * (reparto3 34 33 33).1 = 48 := by decide",
+   "linea": 42,
+   "modelo": "Senado",
+   "nombre": "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean#L42"
+  },
+  "Argen.Senado.total_bancas": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Senado.lean",
+   "articulos": [
+    "54"
+   ],
+   "corto": "total_bancas",
+   "doc": null,
+   "enunciado": ": bancas distritos 0 + bancas 0 distritos = senadores",
+   "explicacion": "Dos bancas por distrito para el primero y una para el segundo, en 24 distritos, suman las 72 bancas del Senado.",
+   "lean": "theorem total_bancas : bancas distritos 0 + bancas 0 distritos = senadores := by decide",
+   "linea": 25,
+   "modelo": "Senado",
+   "nombre": "Argen.Senado.total_bancas",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Senado.lean#L25"
+  },
+  "Argen.Tratados.jerarquia": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Tratados.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "jerarquia",
+   "doc": null,
+   "enunciado": ": votos diputados .dosTerciosTotalidad = 172 ∧ votos senadores .dosTerciosTotalidad = 48",
+   "explicacion": "Darle jerarquía constitucional, o denunciarlo después, exige 172 diputados y 48 senadores.",
+   "lean": "theorem jerarquia : votos diputados .dosTerciosTotalidad = 172 ∧ votos senadores .dosTerciosTotalidad = 48 := by\n  decide",
+   "linea": 34,
+   "modelo": "Tratados",
+   "nombre": "Argen.Tratados.jerarquia",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Tratados.lean#L34"
+  },
+  "Argen.Tratados.ley_comun": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Tratados.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "ley_comun",
+   "doc": null,
+   "enunciado": ": votos diputados .presentesConQuorum = 65 ∧ votos senadores .presentesConQuorum = 19",
+   "explicacion": "Con quórum justo, un tratado se aprueba con 65 diputados y 19 senadores.",
+   "lean": "theorem ley_comun : votos diputados .presentesConQuorum = 65 ∧ votos senadores .presentesConQuorum = 19 := by\n  decide",
+   "linea": 31,
+   "modelo": "Tratados",
+   "nombre": "Argen.Tratados.ley_comun",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Tratados.lean#L31"
+  },
+  "Argen.Tratados.minoria_de_bloqueo": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Tratados.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "minoria_de_bloqueo",
+   "doc": "Una minoría de 86 diputados o 25 senadores impide la denuncia para siempre.",
+   "enunciado": ": diputados - votos diputados .dosTerciosTotalidad + 1 = 86 ∧ senadores - votos senadores .dosTerciosTotalidad + 1 = 25",
+   "explicacion": "86 diputados o 25 senadores alcanzan para impedir la denuncia.",
+   "lean": "theorem minoria_de_bloqueo :\n    diputados - votos diputados .dosTerciosTotalidad + 1 = 86 ∧\n    senadores - votos senadores .dosTerciosTotalidad + 1 = 25 := by decide",
+   "linea": 43,
+   "modelo": "Tratados",
+   "nombre": "Argen.Tratados.minoria_de_bloqueo",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Tratados.lean#L43"
+  },
+  "Argen.Tratados.trinquete": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Tratados.lean",
+   "articulos": [
+    "75"
+   ],
+   "corto": "trinquete",
+   "doc": "Aprobar un tratado de derechos humanos (65 diputados, 19 senadores) cuesta menos de la mitad de votos que denunciarlo una vez que tiene jerarquía (172 y 48).",
+   "enunciado": ": 2 * votos diputados .presentesConQuorum < votos diputados .dosTerciosTotalidad ∧ 2 * votos senadores .presentesConQuorum < votos senadores .dosTerciosTotalidad",
+   "explicacion": "Aprobar un tratado de derechos humanos cuesta menos de la mitad de votos que denunciarlo una vez que tiene jerarquía constitucional.",
+   "lean": "theorem trinquete : 2 * votos diputados .presentesConQuorum < votos diputados .dosTerciosTotalidad ∧\n    2 * votos senadores .presentesConQuorum < votos senadores .dosTerciosTotalidad := by decide",
+   "linea": 39,
+   "modelo": "Tratados",
+   "nombre": "Argen.Tratados.trinquete",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Tratados.lean#L39"
+  },
+  "Argen.Veto.bloqueo": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83"
+   ],
+   "corto": "bloqueo",
+   "doc": "Minoría de bloqueo con cuerpo completo: 86 diputados o 25 senadores.",
+   "enunciado": ": diputados - insistencia diputados + 1 = 86 ∧ senadores - insistencia senadores + 1 = 25",
+   "explicacion": "Con las Cámaras completas, 86 diputados o 25 senadores alcanzan para impedir la insistencia.",
+   "lean": "theorem bloqueo : diputados - insistencia diputados + 1 = 86 ∧\n    senadores - insistencia senadores + 1 = 25 := by decide",
+   "linea": 28,
+   "modelo": "Veto",
+   "nombre": "Argen.Veto.bloqueo",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean#L28"
+  },
+  "Argen.Veto.cuerpo_completo": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83"
+   ],
+   "corto": "cuerpo_completo",
+   "doc": null,
+   "enunciado": ": insistencia diputados = 172 ∧ insistencia senadores = 48",
+   "explicacion": "Con las Cámaras completas hacen falta 172 diputados y 48 senadores.",
+   "lean": "theorem cuerpo_completo : insistencia diputados = 172 ∧ insistencia senadores = 48 := by decide",
+   "linea": 25,
+   "modelo": "Veto",
+   "nombre": "Argen.Veto.cuerpo_completo",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean#L25"
+  },
+  "Argen.Veto.mismo_numero": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83"
+   ],
+   "corto": "mismo_numero",
+   "doc": "El mismo número sirve para insistir (con quórum justo) y para bloquear (con cuerpo completo): el resultado depende de quién se sienta.",
+   "enunciado": ": insistencia (absoluta diputados) = diputados - insistencia diputados + 1 ∧ insistencia (absoluta senadores) = senadores - insistencia senadores + 1",
+   "explicacion": "El mismo número (86 y 25) sirve para insistir si hay quórum justo y para bloquear si están todos. El resultado depende de quién se sienta.",
+   "lean": "theorem mismo_numero : insistencia (absoluta diputados) = diputados - insistencia diputados + 1 ∧\n    insistencia (absoluta senadores) = senadores - insistencia senadores + 1 := by decide",
+   "linea": 33,
+   "modelo": "Veto",
+   "nombre": "Argen.Veto.mismo_numero",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean#L33"
+  },
+  "Argen.Veto.quorum_con_oposicion": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83"
+   ],
+   "corto": "quorum_con_oposicion",
+   "doc": "Para insistir con quórum, el bloque opositor tiene que retirarse: si los 86 afirmativos están solos, hacen falta otros 43 presentes que no voten en contra más de 43 veces. Con 129 presentes, 86 a favor y 43 en contra alcanza.",
+   "enunciado": ": 3 * 86 ≥ 2 * (86 + 43) ∧ 86 + 43 = absoluta diputados",
+   "explicacion": "Con 129 presentes, 86 a favor y 43 en contra ya son dos tercios: la oposición puede estar presente y perder igual.",
+   "lean": "theorem quorum_con_oposicion : 3 * 86 ≥ 2 * (86 + 43) ∧ 86 + 43 = absoluta diputados := by decide",
+   "linea": 39,
+   "modelo": "Veto",
+   "nombre": "Argen.Veto.quorum_con_oposicion",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean#L39"
+  },
+  "Argen.Veto.quorum_justo_dip": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83",
+    "64"
+   ],
+   "corto": "quorum_justo_dip",
+   "doc": null,
+   "enunciado": ": insistencia (absoluta diputados) = 86",
+   "explicacion": "Para insistir contra un veto el art. 83 pide dos tercios de los votos. Con quórum justo (129 presentes) son 86 diputados.",
+   "lean": "theorem quorum_justo_dip : insistencia (absoluta diputados) = 86 := by decide",
+   "linea": 22,
+   "modelo": "Veto",
+   "nombre": "Argen.Veto.quorum_justo_dip",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean#L22"
+  },
+  "Argen.Veto.quorum_justo_sen": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Model/Veto.lean",
+   "articulos": [
+    "83",
+    "64"
+   ],
+   "corto": "quorum_justo_sen",
+   "doc": null,
+   "enunciado": ": insistencia (absoluta senadores) = 25",
+   "explicacion": "En el Senado, con quórum justo (37), alcanzan 25 senadores.",
+   "lean": "theorem quorum_justo_sen : insistencia (absoluta senadores) = 25 := by decide",
+   "linea": 23,
+   "modelo": "Veto",
+   "nombre": "Argen.Veto.quorum_justo_sen",
+   "prueba": "Lean hace la cuenta y comprueba que da lo afirmado (decide), como una calculadora con garantía.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Model/Veto.lean#L23"
+  },
+  "Argen.cantidad": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Const.lean",
+   "articulos": [],
+   "corto": "cantidad",
+   "doc": null,
+   "enunciado": ": constitution.length = 148",
+   "explicacion": "La Constitución cargada tiene 148 disposiciones: preámbulo, 130 artículos (1 a 129 más el 14 bis) y 17 transitorias.",
+   "lean": "theorem cantidad : constitution.length = 148 := by decide +kernel",
+   "linea": 33,
+   "modelo": null,
+   "nombre": "Argen.cantidad",
+   "prueba": "El kernel de Lean calcula la afirmación directamente (decide +kernel), sin confiar en ningún programa auxiliar.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Const.lean#L33"
+  },
+  "Argen.total_bytes": {
+   "alcance": "concreto",
+   "archivo": "ArgenLEAN/Const.lean",
+   "articulos": [],
+   "corto": "total_bytes",
+   "doc": null,
+   "enunciado": ": (constitution.map (·.text.len)).sum = 79367",
+   "explicacion": "El texto completo ocupa 79 367 bytes. Si alguien cambia una letra del texto oficial, este número cambia y el proyecto no compila.",
+   "lean": "theorem total_bytes : (constitution.map (·.text.len)).sum = 79367 := by\n  simp [constitution, bloquePreambulo_bytes, bloqueDeclaraciones_bytes, bloqueNuevosDerechos_bytes, bloqueLegislativo_bytes, bloqueEjecutivo_bytes, bloqueJudicial_bytes, bloqueMinisterioPublico_bytes, bloqueProvincias_bytes, bloqueTransitorias_bytes]",
+   "linea": 35,
+   "modelo": null,
+   "nombre": "Argen.total_bytes",
+   "prueba": "Se despliegan las definiciones y se simplifica.",
+   "seccion": null,
+   "tipo": "theorem",
+   "url": "https://github.com/agustindelmonti/argenlean/blob/main/ArgenLEAN/Const.lean#L35"
+  }
+ }
+}
