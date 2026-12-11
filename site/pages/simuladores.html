@@ -15,22 +15,22 @@
 .sim .cita a{color:inherit}
 .sim .lede{margin:.2em 0 1em}
 .ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px 22px;margin:14px 0}
-.ctrl label{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;color:var(--mut,#6b6b70)}
+.ctrl label{display:flex;justify-content:space-between;align-items:end;gap:8px;font-size:.9rem;color:var(--mut,#6b6b70)}
 .ctrl input[type=number]{width:6.5em;font:inherit;font-variant-numeric:tabular-nums;padding:2px 6px;border:1px solid var(--line,#e4e1da);border-radius:6px;background:var(--bg,#fbfaf7);color:var(--fg,#1d1d1f);text-align:right}
 .ctrl input[type=range]{width:100%;accent-color:var(--acc,#2b6cb0)}
-.seg{display:inline-flex;border:1.5px solid var(--tinta);border-radius:var(--r);overflow:hidden;flex-wrap:wrap}
-.seg button{font:inherit;font-size:.88rem;border:0;background:transparent;color:var(--fg,#1d1d1f);padding:6px 12px;cursor:pointer;border-right:1px solid var(--line,#e4e1da)}
-.seg button:last-child{border-right:0}
-@media (max-width:600px){.seg{display:flex;flex-direction:column;width:100%}.seg button{border-right:0;border-bottom:1px solid var(--linea);text-align:left}.seg button:last-child{border-bottom:0}}
-.seg button[aria-pressed=true]{background:var(--tinta);color:var(--papel)}
-.verdict{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:0;margin:16px 0 10px;font-weight:700;font-size:1.05rem;border:0;border-top:2.5px solid}
+.seg{display:inline-flex;gap:6px;flex-wrap:wrap}
+.seg button{font:600 .88rem var(--ui);border:1px solid var(--linea-2);border-radius:var(--r);background:transparent;color:var(--tinta);padding:8px 12px;cursor:pointer}
+.seg button:hover{border-color:var(--tinta)}
+@media (max-width:600px){.seg{display:flex;flex-direction:column;width:100%}.seg button{text-align:left}}
+.seg button[aria-pressed=true]{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.verdict{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--r);margin:16px 0 10px;font-weight:700;font-size:1.05rem;border:0}
 .verdict .ico{width:26px;height:26px;flex:none}
 .verdict.ok{color:var(--lean,#1f7a4d);border-color:var(--lean,#1f7a4d);background:color-mix(in srgb,var(--lean,#1f7a4d) 8%,transparent)}
 .verdict.no{color:var(--dead,#b03a2e);border-color:var(--dead,#b03a2e);background:color-mix(in srgb,var(--dead,#b03a2e) 8%,transparent)}
 .verdict.mid{color:var(--read,#9a6b00);border-color:var(--read,#9a6b00);background:color-mix(in srgb,var(--read,#9a6b00) 8%,transparent)}
 .verdict span.sub{display:block;font-weight:400;color:var(--fg,#1d1d1f);font-size:.92rem}
 .why{font-size:.93rem;margin:6px 0}
-.why{list-style:none;padding:0}.why li{margin:4px 0;padding-left:1.5em;position:relative}
+.why{list-style:none;padding:0;text-wrap:pretty}.why li{margin:4px 0;padding-left:1.5em;position:relative}
 .why li::before{content:"";position:absolute;left:0;top:.3em;width:1em;height:1em;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .why li.si::before{color:var(--celeste-osc);--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
 .why li.no::before{color:var(--lacre);--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
@@ -76,7 +76,7 @@ table.maj td.r.ok{color:var(--lean,#1f7a4d)}table.maj td.r.no{color:var(--dead,#
 __NAV__
 <main>
 <h1>¿Alcanza?</h1>
-<p class="entrada">Mové bancas y votos y mirá qué pasa. Cada simulador aplica la regla tal como está escrita en la Constitución, con las mismas cuentas que demostramos para todos los casos. Los botones de cada simulador cargan esos casos demostrados. Ojo: siguen la <b>letra</b>, no los reglamentos de las Cámaras ni los fallos judiciales.</p>
+<p class="entrada">Mové bancas y votos y mirá si alcanza. Las reglas siguen la letra de la Constitución, no los reglamentos de las Cámaras.</p>
 <div class="toc" role="navigation" aria-label="Simuladores">
 <a href="#mayorias">Reforma (art. 30)</a><a href="#veto">Veto (art. 83)</a><a href="#leyes">Formación de leyes (art. 81)</a><a href="#dnu">DNU</a><a href="#reeleccion">Reelección (art. 90)</a><a href="#quorum">Quórum y mayorías</a><a href="#senado">Senado (art. 54)</a><a href="#diputados">Diputados (art. 45)</a><a href="#balotaje">Balotaje (arts. 97-98)</a>
 </div>
@@ -129,7 +129,7 @@ __NAV__
 <p class="cita"><a href="constitucion.html#art-90">Art. 90</a>: presidente y vice «podrán ser reelegidos o sucederse recíprocamente por un solo período consecutivo», y después necesitan «el intervalo de un período».</p>
 <p class="lede">Tocá cada período de cuatro años para marcar si la persona ejerce la presidencia o la vicepresidencia. La regla prohíbe tres períodos seguidos, y nada más: no hay tope total.</p>
 <div class="cells" id="re-cells"></div>
-<div class="chips" style="display:flex;gap:6px;flex-wrap:wrap"><button class="chip" data-re="patron">Dos y descanso (óptimo)</button><button class="chip" data-re="todo">Todos los períodos</button><button class="chip" data-re="nada">Limpiar</button></div>
+<div class="chips" style="display:flex;gap:6px;flex-wrap:wrap"><button class="chip" data-re="patron">Dos y descanso: el máximo</button><button class="chip" data-re="todo">Todos los períodos</button><button class="chip" data-re="nada">Limpiar</button></div>
 <div id="re-out"></div>
 <div class="thm" data-thm="re"></div>
 </section>
@@ -168,7 +168,7 @@ __NAV__
 <div class="thm" data-thm="bal"></div>
 </section>
 
-<p class="note">Las cuentas se hacen con números enteros, como en la votación real (por ejemplo, dos tercios de <i>n</i> es ⌈2n/3⌉ y mayoría absoluta es ⌊n/2⌋ + 1). Si algo de lo que ves acá no coincide con lo demostrado, es un error del simulador: <a href="https://github.com/agustindelmonti/argenlean/issues">avisanos</a>.</p>
+<p class="note">¿Un resultado no cierra? <a href="https://github.com/agustindelmonti/argenlean/issues">Avisanos</a>.</p>
 __PIE__
 </main>
 
@@ -281,7 +281,7 @@ const li = (ok, txt) => `<li class="${ok ? "si" : "no"}">${txt}</li>`;
 function thm(group, intro, refs, presets) {
   const el = document.querySelector(`[data-thm="${group}"]`);
   el.innerHTML = (presets.length ? `<div class="casos"><b>Casos demostrados</b><div class="chips">${presets.map((p, i) => `<button class="chip" data-i="${i}">${p[0]}</button>`).join("")}</div></div>` : "") +
-    `<p class="prueba">Esta regla y sus resultados están demostrados para todos los casos. <a href="como-funciona.html#simuladores">Cómo lo sabemos</a></p>`;
+    "";
   el.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => load(presets[+b.dataset.i][1])));
 }
 
@@ -409,7 +409,7 @@ function rRe() {
   $("re-out").innerHTML = verdict(ok ? "ok" : "no", ok ? "Carrera permitida por el art. 90" : `Prohibido: tres períodos seguidos (${bad + 1}, ${bad + 2} y ${bad + 3})`,
       ok ? (k === mx ? `Es el máximo posible: ${k} de ${N} períodos, ${4 * k} años en 40.` : `${k} períodos (${4 * k} años). El máximo legal en ${N} períodos es ${mx}.`)
          : "Ser vice cuenta igual que ser presidente: «sucederse recíprocamente».") +
-    `<div class="kv"><div><b>${k}</b><span>períodos ejercidos</span></div><div><b>${mx}</b><span>máximo legal en ${N} (n − n/3)</span></div><div><b>${4 * mx}</b><span>años sobre 40 sin violar la regla</span></div></div>`;
+    `<div class="kv"><div><b>${k}</b><span>períodos ejercidos</span></div><div><b>${mx}</b><span>máximo permitido en ${N} períodos</span></div><div><b>${4 * mx}</b><span>años sobre 40 sin violar la regla</span></div></div>`;
 }
 S.re = R.patron(N);
 

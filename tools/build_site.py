@@ -57,11 +57,13 @@ def nav(active):
     return (f'<nav aria-label="Principal"><div><a href="index.html" class="brand">{SOLITO}'
             f'<b>Argen<span>LEAN</span></b></a>{links}{tec}</div></nav>')
 M = data["manifest"]["source"]
-PIE = (f'<footer><p>Texto oficial de la Constitución Nacional (Ley 24.430) tomado de InfoLEG el {M["retrieved"]}. '
-       'ArgenLEAN no es una edición oficial ni asesoramiento legal: las interpretaciones están marcadas como tales.</p>'
+MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+_a, _m, _d = (int(x) for x in M["retrieved"][:10].split("-"))
+PIE = (f'<footer><p>Texto oficial de la Constitución Nacional (Ley 24.430), tomado de InfoLEG el {_d} de {MESES[_m-1]} de {_a}. '
+       'No es una edición oficial ni asesoramiento legal.</p>'
        '<p><a href="como-funciona.html">Cómo funciona</a> · '
-       '<a href="https://github.com/agustindelmonti/ArgenLEAN">Código abierto</a> (Apache 2.0) · '
-       'Tipografías Archivo y Alegreya (SIL OFL), diseñadas en la Argentina.</p></footer>')
+       '<a href="https://github.com/agustindelmonti/ArgenLEAN">Código abierto</a> · '
+       'Tipografías: Archivo y Alegreya.</p></footer>')
 dist = SITE / "dist"
 dist.mkdir(parents=True, exist_ok=True)
 for slug, _ in present:
