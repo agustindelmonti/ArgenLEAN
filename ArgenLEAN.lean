@@ -16,3 +16,6 @@ import ArgenLEAN.Model.EstadoSitio
 import ArgenLEAN.Const
 import ArgenLEAN.Hallazgos.Generado
 import ArgenLEAN.Hallazgos.Referencias
+import ArgenLEAN.Reglas.Umbral
+import ArgenLEAN.Reglas.Clausulas
+import ArgenLEAN.Reglas.Conexion

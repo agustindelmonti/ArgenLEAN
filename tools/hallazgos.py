@@ -115,31 +115,41 @@ CITAS = [
     ("T15", "El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco.", "mandato", "Leído", "Se eligió en 1996."),
 ]
 
-# Mayorías: cada redacción tal cual aparece. base: sobre qué se cuenta.
+# Mayorías especiales: (art, inciso o None, para qué, frase tal cual, fracción, base).
+# La fracción y la base son nuestra lectura de la frase; Lean la vuelve a leer con
+# `Argen.Reglas.clasificar` y el build falla si no coinciden (ver Reglas/Clausulas.lean).
+# fracción: "mitad" (más de la mitad) o "dosTercios"; base: totalidad, presentes, votos o
+# miembros (sin calificar).
 MAYORIAS = [
-    ("30", "Declarar la necesidad de reforma", "dos terceras partes, al menos, de sus miembros", "miembros (sin calificar)"),
-    ("39", "Ley de iniciativa popular", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "totalidad"),
-    ("40", "Ley de consulta popular", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "totalidad"),
-    ("53", "Acusar en juicio político", "dos terceras partes de sus miembros presentes", "presentes"),
-    ("59", "Condenar en juicio político", "dos tercios de los miembros presentes", "presentes"),
-    ("66", "Corregir, remover o excluir a un legislador", "dos tercios de votos", "votos"),
-    ("66", "Aceptar la renuncia de un legislador", "mayoría de uno sobre la mitad de los presentes", "presentes"),
-    ("70", "Suspender a un legislador querellado", "dos tercios de votos", "votos"),
-    ("75", "Ley convenio de coparticipación (inc. 2)", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "totalidad"),
-    ("75", "Jerarquía constitucional de tratados (inc. 22)", "dos terceras partes de la totalidad de los miembros de cada Cámara", "totalidad"),
-    ("75", "Integración con Estados no latinoamericanos, 1.er paso (inc. 24)", "mayoría absoluta de los miembros presentes de cada Cámara", "presentes"),
-    ("77", "Leyes electorales y de partidos políticos", "mayoría absoluta del total de los miembros de las Cámaras", "total"),
-    ("79", "Aprobación en particular en comisión", "mayoría absoluta del total de sus miembros", "total"),
-    ("81", "Revisora e insistencia de origen", "mayoría absoluta de los presentes", "presentes"),
-    ("81", "Revisora e insistencia de origen (agravada)", "dos terceras partes de los presentes", "presentes"),
-    ("83", "Insistir contra el veto", "mayoría de dos tercios de votos", "votos"),
-    ("85", "Ley de la Auditoría General de la Nación", "mayoría absoluta de los miembros de cada Cámara", "miembros (sin calificar)"),
-    ("86", "Designar y remover al Defensor del Pueblo", "dos terceras partes de los miembros presentes de cada una de las Cámaras", "presentes"),
-    ("99", "Ley de trámite de los DNU (inc. 3)", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "totalidad"),
-    ("99", "Acuerdo del Senado para jueces de la Corte (inc. 4)", "dos tercios de sus miembros presentes", "presentes"),
-    ("101", "Interpelar al jefe de gabinete para una moción de censura", "mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras", "totalidad"),
-    ("101", "Remover al jefe de gabinete", "mayoría absoluta de los miembros de cada una de las Cámaras", "miembros (sin calificar)"),
-    ("114", "Ley del Consejo de la Magistratura", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "totalidad"),
+    ("30", None, "Declarar la necesidad de reforma", "dos terceras partes, al menos, de sus miembros", "dosTercios", "miembros"),
+    ("39", None, "Ley de iniciativa popular", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
+    ("40", None, "Ley de consulta popular", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
+    ("53", None, "Acusar en juicio político", "dos terceras partes de sus miembros presentes", "dosTercios", "presentes"),
+    ("59", None, "Condenar en juicio político", "dos tercios de los miembros presentes", "dosTercios", "presentes"),
+    ("66", None, "Corregir, remover o excluir a un legislador", "dos tercios de votos", "dosTercios", "votos"),
+    ("66", None, "Aceptar la renuncia de un legislador", "mayoría de uno sobre la mitad de los presentes", "mitad", "presentes"),
+    ("70", None, "Suspender a un legislador querellado", "dos tercios de votos", "dosTercios", "votos"),
+    ("75", 2, "Ley convenio de coparticipación", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
+    ("75", 3, "Asignaciones específicas de recursos coparticipables", "por ley especial aprobada por la mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
+    ("75", 22, "Denunciar un tratado con jerarquía constitucional", "previa aprobación de las dos terceras partes de la totalidad de los miembros de cada Cámara", "dosTercios", "totalidad"),
+    ("75", 22, "Dar jerarquía constitucional a otro tratado de derechos humanos", "dos terceras partes de la totalidad de los miembros de cada Cámara para gozar de la jerarquía constitucional", "dosTercios", "totalidad"),
+    ("75", 24, "Aprobar un tratado de integración latinoamericano", "con Estados de Latinoamérica requerirá la mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
+    ("75", 24, "Tratado de integración con otros Estados, 1.er paso", "mayoría absoluta de los miembros presentes de cada Cámara", "mitad", "presentes"),
+    ("75", 24, "Tratado de integración con otros Estados, 2.º paso", "mayoría absoluta de la totalidad de los miembros de cada Cámara, después de ciento veinte días", "mitad", "totalidad"),
+    ("75", 24, "Denunciar un tratado de integración", "mayoría absoluta de la totalidad da los miembros de cada Cámara", "mitad", "totalidad"),
+    ("77", None, "Leyes electorales y de partidos políticos", "mayoría absoluta del total de los miembros de las Cámaras", "mitad", "totalidad"),
+    ("79", None, "Delegar en comisión la aprobación en particular", "puede delegar en sus comisiones la aprobación en particular del proyecto, con el voto de la mayoría absoluta del total de sus miembros", "mitad", "totalidad"),
+    ("79", None, "Aprobación en particular en comisión", "La aprobación en comisión requerirá el voto de la mayoría absoluta del total de sus miembros", "mitad", "totalidad"),
+    ("81", None, "Revisora e insistencia de origen", "mayoría absoluta de los presentes", "mitad", "presentes"),
+    ("81", None, "Revisora e insistencia de origen (agravada)", "dos terceras partes de los presentes", "dosTercios", "presentes"),
+    ("83", None, "Insistir contra el veto", "mayoría de dos tercios de votos", "dosTercios", "votos"),
+    ("85", None, "Ley de la Auditoría General de la Nación", "mayoría absoluta de los miembros de cada Cámara", "mitad", "miembros"),
+    ("86", None, "Designar y remover al Defensor del Pueblo", "dos terceras partes de los miembros presentes de cada una de las Cámaras", "dosTercios", "presentes"),
+    ("99", 3, "Ley de trámite de los DNU", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
+    ("99", 4, "Acuerdo del Senado para jueces de la Corte", "dos tercios de sus miembros presentes", "dosTercios", "presentes"),
+    ("101", None, "Interpelar al jefe de gabinete para una moción de censura", "mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras", "mitad", "totalidad"),
+    ("101", None, "Remover al jefe de gabinete", "mayoría absoluta de los miembros de cada una de las Cámaras", "mitad", "miembros"),
+    ("114", None, "Ley del Consejo de la Magistratura", "mayoría absoluta de la totalidad de los miembros de cada Cámara", "mitad", "totalidad"),
 ]
 
 # Posibles erratas en el texto de InfoLEG (no cotejado con el Boletín Oficial).
@@ -156,6 +166,15 @@ ERRATAS = [
 ]
 
 
+def inciso_texto(d, k):
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    from gen_lean import incisos
+    n, o, l = incisos(d)[k - 1]
+    assert n == k
+    return d["text"].encode()[o:o + l].decode()
+
+
 def ident(i):
     if i == "Preambulo": return "preambulo"
     if i.startswith("T"): return "t" + i[1:]
@@ -164,6 +183,83 @@ def ident(i):
 
 def lit(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n") + '"'
+
+
+def nombre_clausula(i, inc, vistos):
+    base = ident(i) + (f"i{inc}" if inc is not None else "")
+    vistos[base] = vistos.get(base, 0) + 1
+    return base if vistos[base] == 1 else f"{base}_{vistos[base]}"
+
+
+def escribir_clausulas(may):
+    """Reglas/Clausulas.lean: cada mayoría como dato tipado, atado a su cita."""
+    L = ["import ArgenLEAN.Const", "import ArgenLEAN.Kernel.Cite", "import ArgenLEAN.Reglas.Umbral", "/-!",
+         "# Mayorías especiales: de la frase al umbral", "",
+         "Generado por `tools/hallazgos.py`. Cada cláusula tiene la frase tal cual está en la",
+         "Constitución (y su inciso, si lo tiene) y el umbral que nosotros leímos en ella.",
+         "Tres teoremas atan las dos cosas:", "",
+         "- `citadas`: cada frase está en su artículo o inciso (si cambia el texto, no compila);",
+         "- `leidas`: `clasificar`, un lector chico escrito en Lean, saca de cada frase el mismo",
+         "  umbral que escribimos a mano (si una frase dijera «tres quintos», no compila);",
+         "- los modelos de `Model/` toman sus umbrales de acá (ver `Reglas/Conexion.lean`).", "",
+         "`clasificar` reconoce palabras clave, no entiende castellano: «dos tercios» y «dos",
+         "terceras partes» dan lo mismo; «totalidad», «total» (y la errata «totalidad da los",
+         "miembros») también. Una redacción que no use esas palabras no se reconoce: el build",
+         "falla y hay que ampliar el lector a la vista.", "-/", "",
+         "namespace Argen.Reglas", "", "open Argen", "",
+         "/-- La fracción que pide una frase de mayoría. -/",
+         "def fraccionDe (q : Text) : Option Fraccion :=",
+         "  if q.contains law!\"dos tercios\" || q.contains law!\"dos terceras partes\" then some .dosTercios",
+         "  else if q.contains law!\"mayoría absoluta\" || q.contains law!\"mayoría de uno sobre la mitad\" then some .mitad",
+         "  else none", "",
+         "/-- Sobre qué se cuenta. El orden importa: «la totalidad de los miembros presentes» no aparece. -/",
+         "def baseDe (q : Text) : Option Base :=",
+         "  if q.contains law!\"totalidad\" || q.contains law!\"del total\" then some .totalidad",
+         "  else if q.contains law!\"presentes\" then some .presentes",
+         "  else if q.contains law!\"votos\" then some .votos",
+         "  else if q.contains law!\"miembros\" then some .miembros",
+         "  else none", "",
+         "def clasificar (q : Text) : Option Umbral :=",
+         "  match fraccionDe q, baseDe q with",
+         "  | some f, some b => some ⟨f, b⟩",
+         "  | _, _ => none", "",
+         "structure Clausula where",
+         "  que : String",
+         "  art : Article",
+         "  inciso : Option Nat",
+         "  frase : Text",
+         "  umbral : Umbral", "",
+         "def Clausula.citada (c : Clausula) : Bool :=",
+         "  match c.inciso with",
+         "  | some k => c.art.incSpeaks k c.frase",
+         "  | none => c.art.speaks c.frase", "",
+         "def Clausula.leida (c : Clausula) : Bool := clasificar c.frase == some c.umbral", "",
+         "namespace Clausulas", ""]
+    vistos = {}
+    nombres = []
+    for m in may:
+        nm = nombre_clausula(m["art"], m["inc"], vistos)
+        m["lean"] = "Argen.Reglas.Clausulas." + nm
+        nombres.append(nm)
+        inc = f"some {m['inc']}" if m["inc"] is not None else "none"
+        L.append(f"/-- {m['que']} (art. {m['art']}{' inc. ' + str(m['inc']) if m['inc'] is not None else ''}). -/")
+        L.append(f"def {nm} : Clausula := ⟨{lit(m["que"])}, Argen.{ident(m["art"])}, {inc}, law!{lit(m['cita'])}, ⟨.{m['frac']}, .{m['base']}⟩⟩\n")
+    L.append("end Clausulas\n")
+    L.append("def clausulas : List Clausula := [" + ", ".join("Clausulas." + n for n in nombres) + "]\n")
+    L.append("/-- Cada frase está en su artículo o inciso. -/")
+    L.append("theorem citadas : clausulas.all (·.citada) = true := by decide +kernel\n")
+    L.append("/-- El lector `clasificar` saca de cada frase el umbral que escribimos a mano. -/")
+    L.append("theorem leidas : clausulas.all (·.leida) = true := by decide +kernel\n")
+    L.append(f"theorem cuantas : clausulas.length = {len(may)} := by decide\n")
+    distintos = len(set((m["frac"], m["base"]) for m in may))
+    L.append(f"/-- Las {len(may)} frases, escritas de muchas formas, piden solo {distintos} umbrales distintos. -/")
+    L.append(f"theorem umbrales_distintos : (clausulas.map (·.umbral)).eraseDups.length = {distintos} := by decide\n")
+    amb = [m["art"] for m in may if m["base"] == "miembros"]
+    L.append("/-- Las que dicen «miembros» sin aclarar si son los presentes o la totalidad. -/")
+    L.append("theorem sin_calificar : (clausulas.filter (·.umbral.base == .miembros)).map (·.art.id) = [" + ", ".join(lit(a) for a in amb) + "] := by decide\n")
+    L.append("end Argen.Reglas\n")
+    (ROOT / "ArgenLEAN" / "Reglas" / "Clausulas.lean").write_text("\n".join(L))
+    return distintos
 
 
 def main():
@@ -232,20 +328,24 @@ def main():
     L.append("absent art30_sin_totalidad : a30 lacks \"totalidad\"\n")
     L.append("/-- El art. 126 no prohíbe a las provincias un código del trabajo. -/")
     L.append("absent art126_sin_trabajo : a126 lacks \"Trabajo\"\n")
-    L.append("/-- Los arts. 23 y 61 no dicen «días». Los arts. 75 y 99 también tratan el estado de sitio, pero")
-    L.append("    dicen «días» en otros incisos: hasta que el texto se divida en incisos no se pueden chequear. -/")
-    L.append("theorem sitio_sin_dias : a23.speaks law!\"días\" = false ∧ a61.speaks law!\"días\" = false := by decide +kernel\n")
+    L.append("/-- Ninguna de las cinco disposiciones que tratan el estado de sitio (arts. 23, 43 y 61 enteros;")
+    L.append("    art. 75 inc. 29 y art. 99 inc. 16) dice «días», «meses» ni «plazo». Es un chequeo literal: no")
+    L.append("    descarta un plazo dicho de otra forma. -/")
+    L.append("theorem sitio_sin_plazo : [law!\"días\", law!\"meses\", law!\"plazo\"].all (fun w =>")
+    L.append("    !a23.speaks w && !a43.speaks w && !a61.speaks w && !a75.incSpeaks 29 w && !a99.incSpeaks 16 w) = true := by")
+    L.append("  decide +kernel\n")
+    L.append("/-- Esos incisos sí hablan del estado de sitio. -/")
+    L.append("cite sitio_75_29 : a75 inc 29 says \"estado de sitio\"\n")
+    L.append("cite sitio_99_16 : a99 inc 16 says \"estado de sitio\"\n")
     # mayorías
-    L.append(f"/-! ## Mayorías especiales: {len(MAYORIAS)} relevadas (selección nuestra, no exhaustiva)")
-    L.append("")
-    L.append("Cada cita prueba que la frase está en el artículo, no en el inciso que dice el comentario:")
-    L.append("el texto todavía no está dividido en incisos. -/\n")
     may = []
-    for k, (i, que, q, base) in enumerate(MAYORIAS):
+    for k, (i, inc, que, q, frac, base) in enumerate(MAYORIAS):
         assert q in docs[i]["text"], (i, q)
-        L.append(f"/-- {que} (base: {base}). -/")
-        L.append(f"cite mayoria{k} : {ident(i)} says {lit(q)}\n")
-        may.append({"art": i, "que": que, "cita": q, "base": base})
+        if inc is not None:
+            assert q in inciso_texto(docs[i], inc), (i, inc, q)
+        may.append({"art": i, "inc": inc, "que": que, "cita": q, "frac": frac, "base": base})
+    # Las cláusulas viven en Reglas/Clausulas.lean (ver escribir_clausulas).
+    umbrales = escribir_clausulas(may)
     # erratas
     L.append("/-! ## Erratas -/\n")
     err = []
@@ -275,7 +375,8 @@ def main():
     data = {"total_bytes": total, "muerto": {"fragmentos": muertos, "bytes_fragmentos": bm,
             "transitorias": [{"id": t, "estado": e, "nota": n, "bytes": len(docs[t]["text"].encode())} for t, e, n in TRANSITORIAS],
             "bytes_transitorias": bt, "por_mil": pct},
-            "redundancias": reds, "apariciones": apar, "citas": citas, "erratas": err, "mayorias": may}
+            "redundancias": reds, "apariciones": apar, "citas": citas, "erratas": err, "mayorias": may,
+            "umbrales_distintos": umbrales}
     (ROOT / "data" / "hallazgos.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     print("muerto", bm, bt, total, pct / 10, "%")
 

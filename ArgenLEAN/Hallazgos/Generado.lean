@@ -187,83 +187,17 @@ absent art30_sin_totalidad : a30 lacks "totalidad"
 /-- El art. 126 no prohíbe a las provincias un código del trabajo. -/
 absent art126_sin_trabajo : a126 lacks "Trabajo"
 
-/-- Los arts. 23 y 61 no dicen «días». Los arts. 75 y 99 también tratan el estado de sitio, pero
-    dicen «días» en otros incisos: hasta que el texto se divida en incisos no se pueden chequear. -/
-theorem sitio_sin_dias : a23.speaks law!"días" = false ∧ a61.speaks law!"días" = false := by decide +kernel
+/-- Ninguna de las cinco disposiciones que tratan el estado de sitio (arts. 23, 43 y 61 enteros;
+    art. 75 inc. 29 y art. 99 inc. 16) dice «días», «meses» ni «plazo». Es un chequeo literal: no
+    descarta un plazo dicho de otra forma. -/
+theorem sitio_sin_plazo : [law!"días", law!"meses", law!"plazo"].all (fun w =>
+    !a23.speaks w && !a43.speaks w && !a61.speaks w && !a75.incSpeaks 29 w && !a99.incSpeaks 16 w) = true := by
+  decide +kernel
 
-/-! ## Mayorías especiales: 23 relevadas (selección nuestra, no exhaustiva)
+/-- Esos incisos sí hablan del estado de sitio. -/
+cite sitio_75_29 : a75 inc 29 says "estado de sitio"
 
-Cada cita prueba que la frase está en el artículo, no en el inciso que dice el comentario:
-el texto todavía no está dividido en incisos. -/
-
-/-- Declarar la necesidad de reforma (base: miembros (sin calificar)). -/
-cite mayoria0 : a30 says "dos terceras partes, al menos, de sus miembros"
-
-/-- Ley de iniciativa popular (base: totalidad). -/
-cite mayoria1 : a39 says "mayoría absoluta de la totalidad de los miembros de cada Cámara"
-
-/-- Ley de consulta popular (base: totalidad). -/
-cite mayoria2 : a40 says "mayoría absoluta de la totalidad de los miembros de cada Cámara"
-
-/-- Acusar en juicio político (base: presentes). -/
-cite mayoria3 : a53 says "dos terceras partes de sus miembros presentes"
-
-/-- Condenar en juicio político (base: presentes). -/
-cite mayoria4 : a59 says "dos tercios de los miembros presentes"
-
-/-- Corregir, remover o excluir a un legislador (base: votos). -/
-cite mayoria5 : a66 says "dos tercios de votos"
-
-/-- Aceptar la renuncia de un legislador (base: presentes). -/
-cite mayoria6 : a66 says "mayoría de uno sobre la mitad de los presentes"
-
-/-- Suspender a un legislador querellado (base: votos). -/
-cite mayoria7 : a70 says "dos tercios de votos"
-
-/-- Ley convenio de coparticipación (inc. 2) (base: totalidad). -/
-cite mayoria8 : a75 says "mayoría absoluta de la totalidad de los miembros de cada Cámara"
-
-/-- Jerarquía constitucional de tratados (inc. 22) (base: totalidad). -/
-cite mayoria9 : a75 says "dos terceras partes de la totalidad de los miembros de cada Cámara"
-
-/-- Integración con Estados no latinoamericanos, 1.er paso (inc. 24) (base: presentes). -/
-cite mayoria10 : a75 says "mayoría absoluta de los miembros presentes de cada Cámara"
-
-/-- Leyes electorales y de partidos políticos (base: total). -/
-cite mayoria11 : a77 says "mayoría absoluta del total de los miembros de las Cámaras"
-
-/-- Aprobación en particular en comisión (base: total). -/
-cite mayoria12 : a79 says "mayoría absoluta del total de sus miembros"
-
-/-- Revisora e insistencia de origen (base: presentes). -/
-cite mayoria13 : a81 says "mayoría absoluta de los presentes"
-
-/-- Revisora e insistencia de origen (agravada) (base: presentes). -/
-cite mayoria14 : a81 says "dos terceras partes de los presentes"
-
-/-- Insistir contra el veto (base: votos). -/
-cite mayoria15 : a83 says "mayoría de dos tercios de votos"
-
-/-- Ley de la Auditoría General de la Nación (base: miembros (sin calificar)). -/
-cite mayoria16 : a85 says "mayoría absoluta de los miembros de cada Cámara"
-
-/-- Designar y remover al Defensor del Pueblo (base: presentes). -/
-cite mayoria17 : a86 says "dos terceras partes de los miembros presentes de cada una de las Cámaras"
-
-/-- Ley de trámite de los DNU (inc. 3) (base: totalidad). -/
-cite mayoria18 : a99 says "mayoría absoluta de la totalidad de los miembros de cada Cámara"
-
-/-- Acuerdo del Senado para jueces de la Corte (inc. 4) (base: presentes). -/
-cite mayoria19 : a99 says "dos tercios de sus miembros presentes"
-
-/-- Interpelar al jefe de gabinete para una moción de censura (base: totalidad). -/
-cite mayoria20 : a101 says "mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras"
-
-/-- Remover al jefe de gabinete (base: miembros (sin calificar)). -/
-cite mayoria21 : a101 says "mayoría absoluta de los miembros de cada una de las Cámaras"
-
-/-- Ley del Consejo de la Magistratura (base: totalidad). -/
-cite mayoria22 : a114 says "mayoría absoluta de la totalidad de los miembros de cada Cámara"
+cite sitio_99_16 : a99 inc 16 says "estado de sitio"
 
 /-! ## Erratas -/
 

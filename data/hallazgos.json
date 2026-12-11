@@ -476,141 +476,265 @@
  "mayorias": [
   {
    "art": "30",
+   "inc": null,
    "que": "Declarar la necesidad de reforma",
    "cita": "dos terceras partes, al menos, de sus miembros",
-   "base": "miembros (sin calificar)"
+   "frac": "dosTercios",
+   "base": "miembros",
+   "lean": "Argen.Reglas.Clausulas.a30"
   },
   {
    "art": "39",
+   "inc": null,
    "que": "Ley de iniciativa popular",
    "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara",
-   "base": "totalidad"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a39"
   },
   {
    "art": "40",
+   "inc": null,
    "que": "Ley de consulta popular",
    "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara",
-   "base": "totalidad"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a40"
   },
   {
    "art": "53",
+   "inc": null,
    "que": "Acusar en juicio político",
    "cita": "dos terceras partes de sus miembros presentes",
-   "base": "presentes"
+   "frac": "dosTercios",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a53"
   },
   {
    "art": "59",
+   "inc": null,
    "que": "Condenar en juicio político",
    "cita": "dos tercios de los miembros presentes",
-   "base": "presentes"
+   "frac": "dosTercios",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a59"
   },
   {
    "art": "66",
+   "inc": null,
    "que": "Corregir, remover o excluir a un legislador",
    "cita": "dos tercios de votos",
-   "base": "votos"
+   "frac": "dosTercios",
+   "base": "votos",
+   "lean": "Argen.Reglas.Clausulas.a66"
   },
   {
    "art": "66",
+   "inc": null,
    "que": "Aceptar la renuncia de un legislador",
    "cita": "mayoría de uno sobre la mitad de los presentes",
-   "base": "presentes"
+   "frac": "mitad",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a66_2"
   },
   {
    "art": "70",
+   "inc": null,
    "que": "Suspender a un legislador querellado",
    "cita": "dos tercios de votos",
-   "base": "votos"
+   "frac": "dosTercios",
+   "base": "votos",
+   "lean": "Argen.Reglas.Clausulas.a70"
   },
   {
    "art": "75",
-   "que": "Ley convenio de coparticipación (inc. 2)",
+   "inc": 2,
+   "que": "Ley convenio de coparticipación",
    "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara",
-   "base": "totalidad"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i2"
   },
   {
    "art": "75",
-   "que": "Jerarquía constitucional de tratados (inc. 22)",
-   "cita": "dos terceras partes de la totalidad de los miembros de cada Cámara",
-   "base": "totalidad"
+   "inc": 3,
+   "que": "Asignaciones específicas de recursos coparticipables",
+   "cita": "por ley especial aprobada por la mayoría absoluta de la totalidad de los miembros de cada Cámara",
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i3"
   },
   {
    "art": "75",
-   "que": "Integración con Estados no latinoamericanos, 1.er paso (inc. 24)",
+   "inc": 22,
+   "que": "Denunciar un tratado con jerarquía constitucional",
+   "cita": "previa aprobación de las dos terceras partes de la totalidad de los miembros de cada Cámara",
+   "frac": "dosTercios",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i22"
+  },
+  {
+   "art": "75",
+   "inc": 22,
+   "que": "Dar jerarquía constitucional a otro tratado de derechos humanos",
+   "cita": "dos terceras partes de la totalidad de los miembros de cada Cámara para gozar de la jerarquía constitucional",
+   "frac": "dosTercios",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i22_2"
+  },
+  {
+   "art": "75",
+   "inc": 24,
+   "que": "Aprobar un tratado de integración latinoamericano",
+   "cita": "con Estados de Latinoamérica requerirá la mayoría absoluta de la totalidad de los miembros de cada Cámara",
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i24"
+  },
+  {
+   "art": "75",
+   "inc": 24,
+   "que": "Tratado de integración con otros Estados, 1.er paso",
    "cita": "mayoría absoluta de los miembros presentes de cada Cámara",
-   "base": "presentes"
+   "frac": "mitad",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a75i24_2"
+  },
+  {
+   "art": "75",
+   "inc": 24,
+   "que": "Tratado de integración con otros Estados, 2.º paso",
+   "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara, después de ciento veinte días",
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i24_3"
+  },
+  {
+   "art": "75",
+   "inc": 24,
+   "que": "Denunciar un tratado de integración",
+   "cita": "mayoría absoluta de la totalidad da los miembros de cada Cámara",
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a75i24_4"
   },
   {
    "art": "77",
+   "inc": null,
    "que": "Leyes electorales y de partidos políticos",
    "cita": "mayoría absoluta del total de los miembros de las Cámaras",
-   "base": "total"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a77"
   },
   {
    "art": "79",
+   "inc": null,
+   "que": "Delegar en comisión la aprobación en particular",
+   "cita": "puede delegar en sus comisiones la aprobación en particular del proyecto, con el voto de la mayoría absoluta del total de sus miembros",
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a79"
+  },
+  {
+   "art": "79",
+   "inc": null,
    "que": "Aprobación en particular en comisión",
-   "cita": "mayoría absoluta del total de sus miembros",
-   "base": "total"
+   "cita": "La aprobación en comisión requerirá el voto de la mayoría absoluta del total de sus miembros",
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a79_2"
   },
   {
    "art": "81",
+   "inc": null,
    "que": "Revisora e insistencia de origen",
    "cita": "mayoría absoluta de los presentes",
-   "base": "presentes"
+   "frac": "mitad",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a81"
   },
   {
    "art": "81",
+   "inc": null,
    "que": "Revisora e insistencia de origen (agravada)",
    "cita": "dos terceras partes de los presentes",
-   "base": "presentes"
+   "frac": "dosTercios",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a81_2"
   },
   {
    "art": "83",
+   "inc": null,
    "que": "Insistir contra el veto",
    "cita": "mayoría de dos tercios de votos",
-   "base": "votos"
+   "frac": "dosTercios",
+   "base": "votos",
+   "lean": "Argen.Reglas.Clausulas.a83"
   },
   {
    "art": "85",
+   "inc": null,
    "que": "Ley de la Auditoría General de la Nación",
    "cita": "mayoría absoluta de los miembros de cada Cámara",
-   "base": "miembros (sin calificar)"
+   "frac": "mitad",
+   "base": "miembros",
+   "lean": "Argen.Reglas.Clausulas.a85"
   },
   {
    "art": "86",
+   "inc": null,
    "que": "Designar y remover al Defensor del Pueblo",
    "cita": "dos terceras partes de los miembros presentes de cada una de las Cámaras",
-   "base": "presentes"
+   "frac": "dosTercios",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a86"
   },
   {
    "art": "99",
-   "que": "Ley de trámite de los DNU (inc. 3)",
+   "inc": 3,
+   "que": "Ley de trámite de los DNU",
    "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara",
-   "base": "totalidad"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a99i3"
   },
   {
    "art": "99",
-   "que": "Acuerdo del Senado para jueces de la Corte (inc. 4)",
+   "inc": 4,
+   "que": "Acuerdo del Senado para jueces de la Corte",
    "cita": "dos tercios de sus miembros presentes",
-   "base": "presentes"
+   "frac": "dosTercios",
+   "base": "presentes",
+   "lean": "Argen.Reglas.Clausulas.a99i4"
   },
   {
    "art": "101",
+   "inc": null,
    "que": "Interpelar al jefe de gabinete para una moción de censura",
    "cita": "mayoría absoluta de la totalidad de los miembros de cualquiera de las Cámaras",
-   "base": "totalidad"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a101"
   },
   {
    "art": "101",
+   "inc": null,
    "que": "Remover al jefe de gabinete",
    "cita": "mayoría absoluta de los miembros de cada una de las Cámaras",
-   "base": "miembros (sin calificar)"
+   "frac": "mitad",
+   "base": "miembros",
+   "lean": "Argen.Reglas.Clausulas.a101_2"
   },
   {
    "art": "114",
+   "inc": null,
    "que": "Ley del Consejo de la Magistratura",
    "cita": "mayoría absoluta de la totalidad de los miembros de cada Cámara",
-   "base": "totalidad"
+   "frac": "mitad",
+   "base": "totalidad",
+   "lean": "Argen.Reglas.Clausulas.a114"
   }
- ]
+ ],
+ "umbrales_distintos": 7
 }

@@ -16,8 +16,8 @@ prueba lo contrario: esas palabras no aparecen en la disposición.
 
 Las dos son comparaciones literales de bytes contra la copia de InfoLEG en
 `Const/`: distinguen mayúsculas y tildes, no reconocen una frase dicha con otras
-palabras y no saben de incisos (`cite` prueba que la frase está en el artículo,
-no en qué parte). Ningún modelo de `Model/` usa todavía estas citas.
+palabras y `cite … inc k` y `absent … inc k` hacen lo mismo dentro del inciso `k`
+(`SaysInc`); `SaysInc.says` prueba que lo que dice un inciso lo dice el artículo. Ningún modelo de `Model/` usa todavía estas citas.
 -/
 open Lean Elab Command Meta Term
 
@@ -38,6 +38,8 @@ unsafe def evalWordsUnsafe (a : Expr) : MetaM String := do
 
 @[implemented_by evalWordsUnsafe] opaque evalWords (a : Expr) : MetaM String
 
+syntax (name := citeIncCmd) (docComment)? "cite " ident " : " term:max " inc " num " says " str : command
+syntax (name := absentIncCmd) (docComment)? "absent " ident " : " term:max " inc " num " lacks " str : command
 syntax (name := citeCmd) (docComment)? "cite " ident " : " term:max " says " str : command
 syntax (name := absentCmd) (docComment)? "absent " ident " : " term:max " lacks " str : command
 
@@ -56,5 +58,15 @@ elab_rules : command
 elab_rules : command
   | `($[$doc:docComment]? absent $n : $a lacks $q) => do
     elabCommand (← `($[$doc:docComment]? theorem $n : Article.speaks $a (law!$q) = false := by decide +kernel))
+
+/-- `cite n : a75 inc 22 says "…"`: la frase está en el inciso 22 (`SaysInc`). -/
+elab_rules : command
+  | `($[$doc:docComment]? cite $n : $a inc $k says $q) => do
+    elabCommand (← `($[$doc:docComment]? theorem $n : SaysInc $a $k (law!$q) :=
+      Article.incSpeaks_iff.mp (by decide +kernel)))
+
+elab_rules : command
+  | `($[$doc:docComment]? absent $n : $a inc $k lacks $q) => do
+    elabCommand (← `($[$doc:docComment]? theorem $n : Article.incSpeaks $a $k (law!$q) = false := by decide +kernel))
 
 end Argen

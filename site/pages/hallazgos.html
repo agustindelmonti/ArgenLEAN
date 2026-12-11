@@ -51,7 +51,7 @@ __NAV__
 <div id="trans"></div>
 
 <h2 id="mayorias">Mayorías especiales</h2>
-<p>Relevamos <span id="nmay"></span> mayorías especiales; la lista no es exhaustiva. Se cuentan sobre cuatro bases distintas: la totalidad (o «el total») de los miembros, los presentes, los votos, y en tres casos (arts. 30, 85 y 101) solo «miembros», sin aclarar si son los presentes o todos. Que esos tres sean ambiguos es nuestra lectura.</p>
+<p>Relevamos <span id="nmay"></span> mayorías especiales; la lista no es exhaustiva. Escritas de muchas formas, piden solo <span id="numb"></span> umbrales distintos: más de la mitad o dos tercios, contados sobre la totalidad de los miembros, los presentes o los votos. En tres casos (arts. 30, 85 y 101) dice solo «miembros», sin aclarar si son los presentes o todos. La computadora comprueba cada frase y la vuelve a leer para confirmar el umbral; que esos tres sean ambiguos es nuestra lectura.</p>
 <div id="may"></div>
 
 <h2 id="modelos">Reglas puestas a prueba</h2>
@@ -96,9 +96,11 @@ $('deadbar').innerHTML=`<div class="bar"><div style="width:${fb/T*100}%;backgrou
 $('deadfrag').innerHTML='<div class="tabla-wrap"><table><tr><th>Dónde</th><th>Texto</th><th>Por qué</th><th>Desde</th></tr>'+H.muerto.fragmentos.map(m=>`<tr><td>${link(m.id)}</td><td class="q">«${esc(m.cita.length>220?m.cita.slice(0,220)+'…':m.cita)}»</td><td>${esc(m.motivo)}</td><td class="n">${m.desde}</td></tr>`).join('')+'</table></div>';
 const est={vigente:'<span class="badge b-viva">vigente</span>',agotada:'<span class="badge b-dead">agotada</span>',incumplida:'<span class="badge b-inc">incumplida</span>'};
 $('trans').innerHTML='<div class="tabla-wrap"><table><tr><th>Transitoria</th><th>Estado</th><th>Qué dice / qué pasó</th><th class="n">Caracteres</th></tr>'+H.muerto.transitorias.map(t=>`<tr><td>${link(t.id)}</td><td>${est[t.estado]}</td><td>${esc(t.nota)}</td><td class="n">${fmt(t.bytes)}</td></tr>`).join('')+'</table><p class="mut">El estado de cada transitoria es una interpretación nuestra.</p>';
-$('nmay').textContent=H.mayorias.length;
-const bcol={'totalidad':'b-lean','total':'b-lean','presentes':'b-read','votos':'b-read','miembros (sin calificar)':'b-dead'};
-$('may').innerHTML='<div class="tabla-wrap"><table><tr><th>Art.</th><th>Para qué</th><th>Redacción exacta</th><th>Base</th></tr>'+H.mayorias.map(m=>`<tr><td>${link(m.art)}</td><td>${esc(m.que)}</td><td class="q">«${esc(m.cita)}»</td><td><span class="badge ${bcol[m.base]}">${m.base}</span></td></tr>`).join('')+'</table></div>';
+$('nmay').textContent=H.mayorias.length;$('numb').textContent=H.umbrales_distintos;
+const bcol={'totalidad':'b-lean','presentes':'b-read','votos':'b-read','miembros':'b-dead'};
+const bnom={'totalidad':'totalidad','presentes':'presentes','votos':'votos','miembros':'«miembros», sin aclarar'};
+const fnom={'mitad':'más de la mitad','dosTercios':'dos tercios'};
+$('may').innerHTML='<div class="tabla-wrap"><table><tr><th>Art.</th><th>Para qué</th><th>Redacción exacta</th><th>Umbral</th></tr>'+H.mayorias.map(m=>`<tr><td>${link(m.art)}${m.inc?' inc. '+m.inc:''}</td><td>${esc(m.que)}</td><td class="q">«${esc(m.cita)}»</td><td>${fnom[m.frac]} de <span class="badge ${bcol[m.base]}">${bnom[m.base]}</span></td></tr>`).join('')+'</table></div>';
 $('modelos-list').innerHTML=D.modelos.map(m=>`<div class="art"><h3>${esc(m.titulo)} ${sup}</h3><p style="font-family:inherit">${m.texto}</p></div>`).join('');
 $('red').innerHTML='<div class="tabla-wrap"><table><tr><th>Dónde</th><th>Pasaje repetido</th><th>Nota</th></tr>'+H.redundancias.map(r=>`<tr><td>${r.ids.map(link).join(', ')} ${ok}</td><td class="q">«${esc(r.cita)}»</td><td>${esc(r.nota)}</td></tr>`).join('')+'</table></div>';
 $('apar').innerHTML='<h3>Apariciones exactas</h3><table><tr><th>Frase</th><th>Aparece exactamente en</th><th>Nota</th></tr>'+H.apariciones.map(a=>`<tr><td class="q">«${esc(a.frase)}» ${ok}</td><td>${a.ids.map(link).join(', ')}</td><td>${esc(a.nota)}</td></tr>`).join('')+'</table></div>';
@@ -115,7 +117,7 @@ const page=(slug,hash,label,fb)=>P.has(slug)?`<a href="${slug}.html${hash?'#'+ha
 const sim=(h,fb)=>page('simuladores',h,'Probalo en el simulador',fb);
 const trans=H.muerto.transitorias;
 const may=H.mayorias.length;
-const sinCal=H.mayorias.filter(m=>m.base==='miembros (sin calificar)').map(m=>m.art);
+const sinCal=H.mayorias.filter(m=>m.base==='miembros').map(m=>m.art);
 const t6=trans.find(t=>t.id==='T6');
 const jur=H.apariciones.find(a=>a.frase==='jurados');
 // Cada KPI: id, número, unidad, título, frase llana, artículos, links extra, nivel, teorema, color.

@@ -18,6 +18,15 @@ inductive Parte where
   | transitoria  -- Disposiciones transitorias Primera–Decimoséptima
   deriving Repr, DecidableEq
 
+/-- Un inciso numerado, como rango de bytes dentro del texto de su artículo: no
+    duplica el texto, así que una cita en el inciso es una cita en el artículo. -/
+structure Inciso where
+  num : Nat
+  /-- Offset del primer byte («22. …») dentro de `Article.text`. -/
+  ini : Nat
+  len : Nat
+  deriving Repr, DecidableEq
+
 structure Article where
   /-- "1", "14bis", "75", "T6", "Preambulo" -/
   id : String
@@ -26,6 +35,8 @@ structure Article where
   /-- Título / sección / capítulo, p. ej. "Segunda Parte · Título I · Sección I · Capítulo V". -/
   seccion : String
   text : Text
+  /-- Incisos numerados (arts. 75, 99, 100 y 114). Vacío en los demás. -/
+  incisos : List Inciso := []
 
 /-- Día de sanción (yyyymmdd). -/
 def sancion : Nat := 19940822

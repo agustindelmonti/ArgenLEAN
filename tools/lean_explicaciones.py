@@ -79,7 +79,16 @@ EXPLICA = {
     "Argen.Hallazgos.bytes_transitorias": "Las 13 disposiciones transitorias que marcamos como agotadas suman 6304 bytes. La sexta (coparticipación) no se cuenta: está incumplida.",
     "Argen.Hallazgos.total_texto": "Repite, para este archivo, que el texto completo mide 79 367 bytes.",
     "Argen.Hallazgos.por_mil_muerto": "Fragmentos muertos más transitorias agotadas son 96 de cada 1000 bytes (9,6 %). La cuenta usa las dos sumas anteriores; qué cuenta como muerto lo decidimos nosotros.",
-    "Argen.Hallazgos.sitio_sin_dias": "Ni el art. 23 ni el art. 61 contienen la palabra «días». Los arts. 75 y 99 también hablan del estado de sitio, pero dicen «días» en otros incisos, así que todavía no se pueden chequear.",
+    "Argen.Hallazgos.sitio_sin_plazo": "Ninguna de las cinco disposiciones sobre estado de sitio (arts. 23, 43 y 61, art. 75 inc. 29 y art. 99 inc. 16) dice «días», «meses» ni «plazo». Es un chequeo literal.",
+    "Argen.Reglas.citadas": "Cada una de las mayorías especiales relevadas está, letra por letra, en su artículo o inciso.",
+    "Argen.Reglas.leidas": "Un lector chico escrito en Lean vuelve a leer cada frase de mayoría y saca la fracción y la base: coinciden con las que escribimos a mano.",
+    "Argen.Reglas.umbrales_distintos": "Las mayorías especiales, escritas de muchas formas, piden muy pocos umbrales distintos.",
+    "Argen.Reglas.sin_calificar": "Solo los arts. 30, 85 y 101 dicen «miembros» sin aclarar si son los presentes o la totalidad.",
+    "Argen.Reglas.veto_presentes_86": "Leyendo «votos» como los presentes, con quórum justo hacen falta 86 diputados para insistir contra un veto, y con menos no alcanza.",
+    "Argen.Reglas.veto_emitidos_1": "Leyendo «votos» como solo los emitidos, si todos los demás se abstienen un voto afirmativo ya son dos tercios. Es una lectura extrema; por eso es una variante.",
+    "Argen.Reglas.veto_172_siempre": "Con quórum, 172 diputados insisten contra un veto con cualquier lectura.",
+    "Argen.Reglas.reforma_172_siempre": "Con quórum, 172 diputados alcanzan para declarar la necesidad de reforma con cualquier lectura por Cámara.",
+    "Argen.Leyes.sin_mayoria_depende": "Si la Cámara de origen no junta mayoría absoluta frente a una corrección por mayoría absoluta, el art. 81 no dice qué pasa: el resultado depende de la lectura.",
     "Argen.Hallazgos.errata_t16_sin_punto": "La disposición transitoria decimosexta termina sin punto final: el último carácter del texto no es un punto.",
     "Argen.total_bytes": "El texto completo ocupa 79 367 bytes. Si alguien cambia una letra del texto oficial, este número cambia y el proyecto no compila.",
 }
@@ -99,6 +108,7 @@ MODELO_ARTS = {
 
 # Teoremas de modelos con artículos propios (reemplaza MODELO_ARTS para ese teorema).
 TEOREMA_ARTS = {
+    "Argen.Hallazgos.sitio_sin_plazo": ["23", "43", "61", "75", "99"],
     "Argen.Mayorias.quorum_dip": ["64"], "Argen.Mayorias.quorum_sen": ["64"],
     "Argen.Mayorias.dos_tercios_dip": ["30"], "Argen.Mayorias.dos_tercios_sen": ["30"],
     "Argen.Mayorias.dos_tercios_congreso": ["30"],

@@ -64,4 +64,54 @@ theorem empate_gana_origen : resultado .dosTercios 48 72 = .origen := by decide
     tercios de la revisora. -/
 theorem sin_dos_tercios_gana_revisora : resultado .dosTercios 47 72 = .revisora := by decide
 
+/-! ## La lectura escondida, como variante
+
+Si la revisora corrigió por mayoría absoluta y la Cámara de origen no junta mayoría
+absoluta ni para aceptar ni para insistir, el art. 81 no dice qué pasa. `resultado`
+asume que queda el texto de la revisora (como en el caso de dos tercios). La otra
+lectura posible es que el proyecto no avanza. -/
+
+inductive Lectura81 where
+  /-- Queda el texto de la revisora (lo que asume `resultado`). -/
+  | revisora
+  /-- El proyecto no avanza. -/
+  | noAvanza
+  deriving Repr, DecidableEq
+
+inductive Salida where
+  | origen
+  | revisora
+  | noAvanza
+  deriving Repr, DecidableEq
+
+def resultadoL (l : Lectura81) (m : Mayoria) (v p : Nat) : Salida :=
+  if alcanza m v p then .origen
+  else match m, l with
+    | .dosTercios, _ => .revisora   -- el art. 81 lo dice expresamente
+    | .absoluta, .revisora => .revisora
+    | .absoluta, .noAvanza => .noAvanza
+
+/-- **Robusto.** Con la mayoría que corresponde, la Cámara de origen impone su texto
+    con cualquier lectura. -/
+theorem origen_prevalece_siempre (l : Lectura81) (m : Mayoria) (v p : Nat)
+    (h : alcanza m v p = true) : resultadoL l m v p = .origen := by
+  simp [resultadoL, h]
+
+/-- **Robusto.** Si la revisora corrigió por dos tercios y la de origen no los junta,
+    queda la versión de la revisora con cualquier lectura. -/
+theorem dos_tercios_revisora_siempre (l : Lectura81) (v p : Nat)
+    (h : alcanza .dosTercios v p = false) : resultadoL l .dosTercios v p = .revisora := by
+  simp [resultadoL, h]
+
+/-- **Dependiente de la lectura.** Con 64 de 129 presentes en origen, frente a una
+    corrección por mayoría absoluta, el resultado depende de cómo se lea el art. 81. -/
+theorem sin_mayoria_depende :
+    resultadoL .revisora .absoluta 64 129 = .revisora ∧
+    resultadoL .noAvanza .absoluta 64 129 = .noAvanza := by decide
+
+/-- `resultado` es la lectura `revisora`. -/
+theorem resultado_es_lectura_revisora (m : Mayoria) (v p : Nat) :
+    (resultado m v p = .origen ↔ resultadoL .revisora m v p = .origen) := by
+  by_cases h : alcanza m v p = true <;> cases m <;> simp_all [resultado, resultadoL]
+
 end Argen.Leyes

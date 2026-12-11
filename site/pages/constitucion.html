@@ -203,7 +203,7 @@ function rangos(d,qn){const R=[],t=d.text;
  (HX[d.id]?.erratas||[]).forEach(e=>put(e.dice,'errata',{title:`Errata. Dice «${e.dice.trim()}», debería decir «${e.deberia.trim()}». ${e.nota}`}));
  (FR[d.id]||[]).forEach(f=>put(f.cita,'muerto',{title:`Ya no rige (desde ${f.desde}). ${f.motivo}`}));
  (HX[d.id]?.redundancias||[]).forEach(r=>put(r.cita,'repetido',{title:`Esta frase aparece igual en ${r.ids.filter(x=>x!==d.id).map(nombre).join(', ')}. ${r.nota}`}));
- (HX[d.id]?.mayorias||[]).forEach(m=>put(m.cita,'mayoria',{title:`Mayoría especial: ${m.que}. Base: ${m.base}.`}));
+ (HX[d.id]?.mayorias||[]).forEach(m=>put(m.cita,'mayoria',{title:`Mayoría especial: ${m.que}. Base: ${m.base==='miembros'?'«miembros», sin aclarar':m.base}.`}));
  (HX[d.id]?.citas||[]).filter(c=>c.nivel==='Leído').forEach(c=>put(c.cita,'lectura',{title:c.nota}));
  refsDe(d).forEach(r=>R.push({s:r.start,e:r.end,kind:'ref',id:r.id}));
  const enc=d.id.startsWith('T')?t.match(/^\S+\./):t.match(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?/);if(enc&&!qn)R.push({s:0,e:enc[0].length,kind:'enc'});
@@ -253,7 +253,7 @@ function panel(d){const h=HX[d.id]||{},o=[];
  if(TR[d.id])o.push(`<div class="pan"><h3>Qué pasó con esta disposición</h3><p>${esc(TR[d.id].nota)}</p></div>`);
  if(h.erratas)o.push(`<div class="pan"><h3>Erratas</h3><ul>${h.erratas.map(e=>`<li>Dice <code>${esc(e.dice).replace(/\n/g,'⏎')}</code> y debería decir <code>${esc(e.deberia).replace(/\n/g,'⏎')}</code><br>${esc(e.nota)}</li>`).join('')}</ul></div>`);
  if(h.redundancias)o.push(`<div class="pan"><h3>Frases repetidas en otros artículos</h3><ul>${h.redundancias.map(r=>`<li><span class="q">«${esc(r.cita)}»</span> también en ${r.ids.filter(x=>x!==d.id).map(link).join(', ')}. ${esc(r.nota)}</li>`).join('')}</ul></div>`);
- if(h.mayorias)o.push(`<div class="pan"><h3>Mayorías especiales</h3><ul>${h.mayorias.map(m=>`<li>${esc(m.que)}: <span class="q">«${esc(m.cita)}»</span> <span class="mut">(base: ${esc(m.base)})</span></li>`).join('')}</ul></div>`);
+ if(h.mayorias)o.push(`<div class="pan"><h3>Mayorías especiales</h3><ul>${h.mayorias.map(m=>`<li>${esc(m.que)}: <span class="q">«${esc(m.cita)}»</span> <span class="mut">(base: ${esc(m.base==='miembros'?'«miembros», sin aclarar':m.base)})</span></li>`).join('')}</ul></div>`);
  if(h.citas){const c=h.citas.filter(c=>c.nivel==='Leído');if(c.length)o.push(`<div class="pan"><h3>Interpretaciones</h3><ul>${c.map(c=>`<li><span class="q">«${esc(c.cita)}»</span>: ${esc(c.nota)}</li>`).join('')}</ul><p class="mut">La cita es exacta; la interpretación es nuestra y no fue revisada por abogados.</p></div>`)}
  if(h.apariciones)o.push(`<div class="pan"><h3>Palabras que aparecen en pocos artículos</h3><ul>${h.apariciones.map(a=>`<li><span class="q">«${esc(a.frase)}»</span> aparece en ${a.ids.map(i=>i===d.id?`<b>${nombre(i)}</b>`:link(i)).join(', ')}. ${esc(a.nota)}</li>`).join('')}</ul></div>`);
  const ca=ord(CITA[d.id]),cb=ord(CITADO[d.id]);
