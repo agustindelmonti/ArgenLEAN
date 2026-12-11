@@ -41,11 +41,11 @@ details{margin:24px 0}summary{cursor:pointer;font-weight:600}
 __NAV__
 <main>
 <h1>Mapa de remisiones</h1>
-<p class="entrada">Algunos artículos de la Constitución mandan a leer otros: «con las limitaciones prescriptas en el Artículo 23», «inc. 2 del Artículo 75». Acá están todas esas remisiones como un mapa. Cada punto es una disposición y cada línea, una remisión. El color dice si la disposición sigue rigiendo.</p>
+<p class="entrada">Algunos artículos mandan a leer otros: «con las limitaciones prescriptas en el Artículo 23», «inc. 2 del Artículo 75». Cada punto es una disposición; cada línea, una remisión; el color dice si sigue rigiendo.</p>
 <div class="tiles" id="kpis"></div>
 
 <div class="ctl" role="group" aria-label="Controles del mapa">
- <span class="seg" id="vista"><button data-v="red" class="on">Red</button><button data-v="orden">En el orden del texto</button></span>
+ <span class="seg" id="vista"><button data-v="red" class="on">Mapa</button><button data-v="orden">En orden</button></span>
  <label><input type="checkbox" data-t="cita" checked> Citas con número</label>
  <label><input type="checkbox" data-t="corresponde" checked> «Corresponde al…» de las transitorias</label>
  <label><input type="checkbox" data-t="implicita" checked> Remisiones sin número</label>
@@ -61,11 +61,11 @@ __NAV__
 
 <details id="tabla"><summary>Todas las remisiones en una tabla</summary><div id="tbl"></div></details>
 
-<h2>Cómo se arma</h2>
-<p><b>Citas con número.</b> Un programa busca en el texto oficial las menciones «Artículo N», «arts. N y M» e «inc. N del Artículo M», sin contar el encabezado de cada artículo.</p>
-<p><b>«Corresponde al…».</b> Casi todas las disposiciones transitorias terminan con una nota que dice a qué artículo pertenecen.</p>
-<p><b>Remisiones sin número.</b> Otras veces el texto remite sin dar el número: «las demás calidades exigidas para ser elegido senador» (art. 89) remite al art. 55. Son <span id="nimpl"></span>, elegidas a mano. La lectura de a qué artículo apuntan es nuestra.</p>
-<p><b>Comprobado.</b> Cada línea del mapa está atada a la frase exacta que remite: si el texto cambiara y la frase desapareciera, el sitio no se publica. Lo que no se puede comprobar así es a qué artículo apunta una remisión sin número; esa lectura es nuestra. <a href="como-funciona.html">Cómo funciona</a>.</p>
+<h2>Qué cuenta como remisión</h2>
+<p><b>Citas con número.</b> «Artículo N», «arts. N y M», «inc. N del Artículo M».</p>
+<p><b>«Corresponde al…».</b> La nota final de casi todas las transitorias, que dice a qué artículo pertenecen.</p>
+<p><b>Remisiones sin número.</b> Otras veces el texto remite sin dar el número: «las demás calidades exigidas para ser elegido senador» (art. 89) remite al art. 55. Son <span id="nimpl"></span> y a qué artículo apuntan es una interpretación nuestra.</p>
+
 __PIE__
 </main>
 <script id="data" type="application/json">__DATA__</script>
@@ -225,7 +225,7 @@ function select(id,push=true){
  if(!nodeEls[id]&&vista==='red'&&!conAislados){conAislados=true;$('aislados').checked=true;render()}
 }
 function intro(){
- $('panel').innerHTML=`<h2>Tocá un punto</h2><p class="mut" style="font-size:.92rem">Vas a ver el texto, a qué artículos remite y cuáles lo citan, con la frase exacta. Doble click abre el artículo.</p>
+ $('panel').innerHTML=`<h2>Tocá un punto</h2><p class="mut" style="font-size:.92rem">Vas a ver el texto, a qué artículos remite y cuáles lo citan, con la frase exacta. Con doble clic se abre el artículo.</p>
  <p style="font-size:.92rem">Para empezar: <a href="#art-114" data-sel="114">Art. 114</a> (Consejo de la Magistratura), <a href="#art-75" data-sel="75">Art. 75</a> (atribuciones del Congreso) o <a href="#art-T12" data-sel="T12">Transitoria 12</a>.</p>`;
 }
 $('panel').addEventListener('click',ev=>{const a=ev.target.closest('[data-sel]');if(a){ev.preventDefault();select(a.dataset.sel)}});

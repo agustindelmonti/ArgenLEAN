@@ -47,7 +47,7 @@ nav a.brand svg{width:26px;height:26px}
 nav a.brand b{font-weight:800}nav a.brand b span{color:var(--celeste-osc)}
 nav a.tec{margin-left:6px;padding:4px 10px;border:1px solid var(--linea-2);border-radius:var(--r);font-size:.88rem}
 nav a.tec.on{border-color:var(--tinta)}
-@media (max-width:760px){nav>div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0 16px;padding:0 16px;min-height:52px}nav>div::-webkit-scrollbar{display:none}nav>div{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}nav a{font-size:.9rem;white-space:nowrap;flex:none}nav a.brand{margin-right:8px}nav a.brand b{display:none}nav a.tec{margin-left:0}}
+@media (max-width:760px){nav>div{gap:0 18px;padding:6px 16px 4px;min-height:0}nav>div::after{content:"";order:2;flex-basis:100%}nav a{font-size:.92rem;white-space:nowrap;order:3}nav a.brand{order:0}nav a.tec{order:1;margin-left:auto;font-size:.82rem;padding:3px 8px}}
 
 /* sellos: verificado / interpretación / estados */
 .badge,.sello{display:inline-flex;align-items:center;gap:5px;font:700 .7rem/1.2 var(--ui);font-stretch:108%;letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border:1.5px solid currentColor;border-radius:3px;white-space:nowrap;vertical-align:.1em}

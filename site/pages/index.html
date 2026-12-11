@@ -33,8 +33,8 @@ body{overflow-x:clip}
 @keyframes girar{to{transform:rotate(360deg)}}
 @media (max-width:860px){
  .portada{grid-template-columns:1fr;min-height:0}
- .campo{order:-1;height:min(100vw,460px)}
- .sticker-wrap{width:min(300px,64%);translate:0 -6%}
+ .campo{order:-1;height:min(74vw,340px)}
+ .sticker-wrap{width:min(230px,56%);translate:0 -6%}
  .etiqueta{right:6%;bottom:7%;font-size:.78rem;padding:9px 12px 8px}
  .portada-txt{padding:36px 24px 20px}
 }
@@ -86,7 +86,9 @@ body{overflow-x:clip}
 .tapa .enc{font:700 .78em var(--ui);letter-spacing:.04em;text-transform:uppercase;color:var(--celeste-osc)}
 .tapa .esquina{position:absolute;right:10px;bottom:10px;width:56px;height:56px;background:linear-gradient(135deg,transparent 50%,var(--celeste-claro) 50%);box-shadow:-3px -3px 6px -2px rgb(19 41 75/.25);border-top-left-radius:6px;transition:width .4s var(--salida),height .4s var(--salida)}
 .tapa:hover .esquina{width:84px;height:84px}
-@media (max-width:860px){.anticipo{grid-template-columns:1fr;gap:28px}}
+@media (max-width:860px){.anticipo{grid-template-columns:1fr;gap:28px}
+ .tapa{aspect-ratio:auto;padding:10px}.tapa .hojas{position:relative;inset:auto;grid-template-columns:1fr}.tapa .hojas::after{display:none}
+ .tapa .pag{font-size:.95rem;padding:22px 22px 18px}.tapa .pag+.pag{padding-top:0}.tapa .grande{font-size:4em}.tapa .esquina{display:none}}
 
 /* destinos */
 .destinos{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
@@ -107,8 +109,8 @@ __NAV__
 <main>
 <header class="portada">
  <div class="portada-txt">
-  <h1>La Constitución, revisada <em>letra por letra</em>.</h1>
-  <p class="entrada">ArgenLEAN es el texto oficial de la Constitución Nacional puesto a prueba por una computadora que no deja pasar nada: cada cita se compara con el original y cada cuenta se demuestra. Así aparecen cosas que en una lectura normal pasan de largo.</p>
+  <h1>La&nbsp;Constitución, revisada <em>letra por letra</em>.</h1>
+  <p class="entrada">ArgenLEAN revisa la Constitución Nacional con una computadora: cada cita se compara con el texto oficial y cada cuenta se demuestra. Así aparecen cosas que en una lectura normal pasan de largo.</p>
   <div class="acciones">
    <a class="btn" href="constitucion.html">Leer la Constitución</a>
    <a class="btn sec" href="hallazgos.html">Ver qué encontramos</a>
@@ -132,19 +134,10 @@ __NAV__
 <h2>Otras cosas que aparecieron</h2>
 <ul class="renglones" id="renglones"></ul>
 
-<h2>Cómo se hace</h2>
-<div class="pasos">
- <div><i>1</i><b>El texto oficial, tal cual</b><p>Bajamos la Constitución de InfoLEG y la cargamos sin tocar una coma: 148 disposiciones, letra por letra.</p></div>
- <div><i>2</i><b>Cada afirmación, con su prueba</b><p>«El artículo 30 dice dos terceras partes» o «con 36 senadores un DNU sigue vigente» no se escriben: se demuestran.</p></div>
- <div><i>3</i><b>Si algo no cierra, no se publica</b><p>Una tilde de más en una cita o una cuenta que da distinto frenan todo el sitio hasta que se corrige.</p></div>
-</div>
-<p class="curiosos">¿Te interesa la parte técnica? <a href="como-funciona.html">Así funciona por dentro</a>.</p>
-
 <section class="anticipo" aria-labelledby="t-libro">
  <div>
   <h2 id="t-libro">Leela como un libro</h2>
-  <p>Cada artículo en su página, con lo que sigue vigente y lo que ya no rige tachado. El artículo 55, por ejemplo, todavía les pide a los senadores una renta en pesos fuertes, una moneda que dejó de existir en 1881.</p>
-  <p>Pasá las hojas con las flechas o deslizando el dedo.</p>
+  <p>El artículo 55 todavía les pide a los senadores una renta en pesos fuertes, una moneda que desapareció en 1881. En el libro, esa parte está tachada.</p>
   <p><a class="btn" href="constitucion.html#art-Preambulo">Empezar por el Preámbulo</a></p>
  </div>
  <a class="tapa" href="constitucion.html#art-55" aria-label="Abrir la Constitución en el artículo 55">
@@ -159,9 +152,6 @@ __NAV__
 <h2>Por dónde seguir</h2>
 <ul class="destinos" id="destinos"></ul>
 
-<div class="limites">
- <p><b>Qué no es.</b> ArgenLEAN lee la letra de la Constitución. No sabe de fallos judiciales ni de práctica parlamentaria, y no es una edición oficial ni asesoramiento legal. Donde hacemos una interpretación, lo decimos.</p>
-</div>
 __PIE__
 </main>
 <script id="data" type="application/json">__DATA__</script>
@@ -190,8 +180,8 @@ $('renglones').innerHTML=R.map(([n,u,t,h])=>`<li><div class="n">${n}<small>${u}<
 const flecha='<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const G=[
  ['constitucion','Leer la Constitución','Los 148 textos, con buscador y el estado de cada artículo.'],
- ['hallazgos','Todos los hallazgos','Cada dato con su cita exacta y su enlace para compartir.'],
- ['simuladores','Simuladores','Mové bancas y votos: ¿alcanza para insistir contra un veto?'],
+ ['hallazgos','Todos los hallazgos','Cada dato con su cita exacta.'],
+ ['simuladores','Simuladores','¿Alcanzan los votos para insistir contra un veto?'],
  ['grafo','Mapa de remisiones','Qué artículo manda a leer a cuál.'],
 ].filter(g=>P.has(g[0]));
 $('destinos').innerHTML=G.map(([s,t,d])=>`<li><a href="${s}.html"><b>${t}</b><span>${d}</span>${flecha}</a></li>`).join('');

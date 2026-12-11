@@ -47,4 +47,4 @@ Curva `--salida: cubic-bezier(.16,1,.3,1)`. Un momento por página: la calcoman�
 
 ## Reglas
 
-Ver `.claude/skills/argenlean-redaccion/SKILL.md`, sección 5.
+Ver `.claude/skills/argenlean-redaccion/SKILL.md`, sección 6.

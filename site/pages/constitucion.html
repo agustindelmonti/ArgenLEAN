@@ -13,6 +13,8 @@
 .nv{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start}
 @media (max-width:900px){.nv{grid-template-columns:1fr}.nv-side{position:static!important;max-height:none!important;order:2;border-top:1px solid var(--linea);padding-top:16px}}
 .nv-side{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;font-size:.9rem;padding-right:8px;scrollbar-width:thin;scrollbar-color:var(--linea-2) transparent}
+.nv-side .grupo{font:700 .7rem var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);margin:14px 0 2px}
+.nv-side details.sub summary{padding-left:0}
 .nv-side details{margin:0 0 4px;border-bottom:1px solid var(--linea);padding-bottom:4px}
 .nv-side summary{cursor:pointer;color:var(--tinta);font-weight:650;font-size:.8rem;padding:7px 0;list-style:none;display:flex;gap:8px;align-items:baseline}
 .nv-side summary::-webkit-details-marker{display:none}
@@ -35,10 +37,10 @@
 .hit.ir{border:1.5px solid var(--tinta);border-radius:var(--r);padding:12px 16px;margin-bottom:8px}
 
 /* ---------- el libro ---------- */
-.libro{position:relative;padding:12px;background:var(--celeste);border-radius:10px;box-shadow:0 2px 0 #4f86b8,0 30px 50px -28px rgb(19 41 75/.6);margin:0 0 18px}
+.libro{position:relative;overflow:clip;overflow-clip-margin:14px;padding:12px;background:var(--celeste);border-radius:10px;box-shadow:0 2px 0 #4f86b8,0 30px 50px -28px rgb(19 41 75/.6);margin:0 0 18px}
 .libro::before,.libro::after{content:"";position:absolute;top:16px;bottom:10px;width:var(--g,6px);background:repeating-linear-gradient(90deg,var(--hoja) 0 1px,var(--linea-2) 1px 2px);border-radius:2px}
 .libro::before{left:6px;width:var(--gi,6px)}.libro::after{right:6px;width:var(--gd,6px)}
-.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--hoja);border-radius:3px;perspective:2400px;min-height:520px;z-index:1}
+.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;align-content:start;background:var(--hoja);border-radius:3px;perspective:3600px;min-height:520px;z-index:1}
 .spread::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:80px;translate:-50% 0;background:linear-gradient(90deg,transparent,rgb(19 41 75/.07) 40%,rgb(19 41 75/.16) 50%,rgb(19 41 75/.07) 60%,transparent);pointer-events:none;z-index:4}
 .pag{position:relative;padding:40px 44px 56px;min-width:0;background:var(--hoja)}
 .pag.izq{border-radius:3px 0 0 3px}.pag.der{border-radius:0 3px 3px 0}
@@ -55,7 +57,7 @@
 .texto{font-family:var(--letra);font-size:1.16rem;line-height:1.68;white-space:pre-line;max-width:62ch;margin:0;hyphens:auto;-webkit-hyphens:auto}
 .texto .enc{font:700 .78em var(--ui);font-stretch:110%;letter-spacing:.04em;text-transform:uppercase;color:var(--celeste-osc);margin-right:.2em}
 .texto.tachada{color:var(--tinta-2)}
-.texto mark,.leyenda mark{background:none;color:inherit;border-radius:2px;padding:0 1px;cursor:help}
+.texto mark,.leyenda mark{background:none;color:inherit;border-radius:2px;padding:0 1px}
 mark.m-muerto{background:var(--lacre-claro);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--lacre) 70%,transparent);text-decoration-thickness:1.5px}
 mark.m-repetido{border-bottom:2px dotted var(--celeste-osc)}
 mark.m-errata{background:var(--sol-claro);outline:1.5px dashed var(--sol-osc);outline-offset:1px}
@@ -92,9 +94,11 @@ mark.m-busca{background:var(--sol);color:#13294B}
 .tools a,.tools button{font:600 .86rem var(--ui);padding:8px 12px;border:1px solid var(--linea-2);border-radius:var(--r);background:var(--hoja);color:var(--tinta);text-decoration:none;cursor:pointer}
 .tools a:hover,.tools button:hover{border-color:var(--tinta)}
 .atajos{font-size:.82rem;color:var(--tinta-2);margin:10px 0 0}
+@media (pointer:coarse){.atajos{display:none}}
 @media (max-width:900px){
  .libro{padding:8px}.libro::before,.libro::after{display:none}
- .spread{grid-template-columns:1fr;min-height:0}.spread::after{display:none}
+ .spread{grid-template-columns:1fr;min-height:0;align-items:start}.spread::after{display:none}
+ .nv-top select{width:100%}
  .pag{padding:26px 22px 44px}.pag.izq{padding-bottom:0}.pag.der{padding-top:20px}
  .izq .folio{display:none}.der .folio{right:22px}
  .pag.izq .notas{display:none}.pag.der .notas-m{display:block}
@@ -103,6 +107,8 @@ mark.m-busca{background:var(--sol);color:#13294B}
  .lctl button{max-width:none;justify-content:center}
 }
 .notas-m{display:none}
+.globo{position:absolute;z-index:30;background:var(--tinta);color:var(--papel);font:500 .9rem/1.45 var(--ui);padding:10px 13px;border-radius:var(--r);box-shadow:var(--sombra)}
+mark[data-exp]{cursor:pointer}mark[data-exp]:hover{filter:brightness(.96)}mark[aria-expanded=true]{outline:2px solid var(--sol);outline-offset:1px}
 #view{overflow-anchor:none}
 .portadilla{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:center;padding:8px 0 28px;margin-bottom:8px;border-bottom:1px solid var(--linea)}
 .portadilla h2{margin:0 0 .3em;font-size:1.5rem}.portadilla p{margin:0 0 16px;color:var(--tinta-2)}
@@ -121,8 +127,7 @@ mark.m-busca{background:var(--sol);color:#13294B}
 __NAV__
 <main>
 <div class="cab">
- <div><h1>La Constitución</h1>
- <p>El texto oficial completo, artículo por artículo, con lo que sigue vigente y lo que ya no rige.</p></div>
+ <div><h1>La Constitución</h1></div>
 </div>
 <div class="nv">
   <aside class="nv-side" id="side"></aside>
@@ -159,10 +164,10 @@ const link=i=>byId[i]?`<a href="${href(i)}">${nombre(i)}</a>`:esc(i);
 const TR=Object.fromEntries((H.muerto.transitorias||[]).map(t=>[t.id,t]));
 const FR={};(H.muerto.fragmentos||[]).forEach(f=>(FR[f.id]=FR[f.id]||[]).push(f));
 const VIG={
- vigente:['Vigente','Rige hoy en su totalidad.'],
- parcial:['Vigente, con partes que ya no rigen','Algunas frases regulan algo que ya ocurrió o ya no puede ocurrir. Están tachadas en el texto.'],
- agotada:['Agotada','Disposición transitoria que ya cumplió su función: lo que ordenaba ya pasó.'],
- incumplida:['Incumplida','Disposición transitoria con un plazo vencido sin que se haya cumplido lo que ordena.'],
+ vigente:['Vigente',''],
+ parcial:['Vigente, con partes que ya no rigen','Lo tachado ya no rige.'],
+ agotada:['Agotada','Lo que ordenaba ya pasó.'],
+ incumplida:['Incumplida','Venció el plazo y no se cumplió.'],
 };
 const vig=d=>{const t=TR[d.id];if(t)return t.estado in VIG?t.estado:'vigente';return FR[d.id]?'parcial':'vigente'};
 
@@ -211,7 +216,7 @@ function pintar(t,R){
   if(r.e>top.e)continue; // solapamiento parcial: se descarta
   r.kids=[];top.kids.push(r);stack.push(r)}
  const html=(n)=>{let o='',p=n.s;for(const k of n.kids){o+=esc(t.slice(p,k.s))+open(k)+html(k)+close(k);p=k.e}return o+esc(t.slice(p,n.e))};
- const open=k=>k.kind==='enc'?'<span class="enc">':k.kind==='ref'?`<a class="ref" href="${href(k.id)}" title="Ir a ${nombre(k.id)}">`:`<mark class="m-${k.kind}"${k.attrs?.title?` title="${esc(k.attrs.title)}"`:''}>`;
+ const open=k=>k.kind==='enc'?'<span class="enc">':k.kind==='ref'?`<a class="ref" href="${href(k.id)}" title="Ir a ${nombre(k.id)}">`:`<mark class="m-${k.kind}"${k.attrs?.title?` tabindex="0" role="button" aria-expanded="false" data-exp="${esc(k.attrs.title)}"`:''}>`;
  const close=k=>k.kind==='ref'?'</a>':k.kind==='enc'?'</span>':'</mark>';
  return html(root)}
 
@@ -220,16 +225,17 @@ const SECS=[];C.forEach(d=>{let s=SECS[SECS.length-1];if(!s||s.nombre!==d.seccio
 const rotulo=s=>{const m=s.match(/^(Poder \S+) · .*?: (.*)$/);return m?m[1]+': '+m[2]:s.replace(/^.*?: /,'')};
 const corto=i=>i==='Preambulo'?'Preámbulo':i.startsWith('T')?i.slice(1):i.replace('bis',' bis');
 function side(cur){const fv=$('fv').value;
- $('side').innerHTML=SECS.map((s,k)=>{const ids=s.ids.filter(i=>pasa(byId[i],fv));if(!ids.length)return'';
-  const open=!cur||s.ids.includes(cur)||fv;
-  return `<details${open?' open':''}><summary>${esc(rotulo(s.nombre))}</summary><ul>${ids.map(i=>`<li><a href="${href(i)}" class="${i===cur?'on':''}" title="${esc(byId[i].title)} · ${VIG[vig(byId[i])][0]}">${vig(byId[i])!=='vigente'?`<i class="v-${vig(byId[i])}"></i>`:''}${corto(i)}</a></li>`).join('')}</ul></details>`}).join('')}
+ let poder='';$('side').innerHTML=SECS.map((s,k)=>{const ids=s.ids.filter(i=>pasa(byId[i],fv));if(!ids.length)return'';
+  const open=!cur||s.ids.includes(cur)||fv;const pm=s.nombre.match(/^(Poder \S+) · .*?: (.*)$/);let g='';
+  if(pm&&pm[1]!==poder){poder=pm[1];g=`<div class="grupo">${esc(poder)}</div>`}else if(!pm)poder='';
+  return g+`<details${open?' open':''}${pm?' class="sub"':''}><summary>${esc(pm?pm[2]:rotulo(s.nombre))}</summary><ul>${ids.map(i=>`<li><a href="${href(i)}" class="${i===cur?'on':''}" title="${esc(byId[i].title)} · ${VIG[vig(byId[i])][0]}">${vig(byId[i])!=='vigente'?`<i class="v-${vig(byId[i])}"></i>`:''}${corto(i)}</a></li>`).join('')}</ul></details>`}).join('')}
 const pasa=(d,fv)=>!fv||(fv==='hallazgos'?conHallazgos(d):vig(d)===fv);
 
 // ---------- vistas ----------
 function snippet(d,k,len){const a=Math.max(0,k-70),b=Math.min(d.text.length,k+len+90);
  return (a?'…':'')+pintar(d.text.slice(a,b),[{s:k-a,e:k-a+len,kind:'busca'}])+(b<d.text.length?'…':'')}
 const TAPA=`<div class="portadilla"><button class="tapa-libro" id="tapa" aria-label="Abrir el libro en el Preámbulo"><span class="tapa-cara"><span class="tapa-sol">__SOLITO__</span><b>Constitución de la Nación Argentina</b><small>Texto oficial · 1853, reformada en 1994</small></span></button>
- <div><h2>Empezá por el principio</h2><p>Abrí el libro y pasá las hojas: cada artículo en su página, con lo que ya no rige tachado y las erratas marcadas.</p><a class="btn" href="#art-Preambulo">Abrir en el Preámbulo</a></div></div>`;
+ <div><h2>Empezá por el principio</h2><a class="btn" href="#art-Preambulo">Abrir en el Preámbulo</a></div></div>`;
 function abrirTapa(){const t=$('tapa');if(reduce.matches){location.hash='art-Preambulo';return}
  t.classList.add('abriendo');t.querySelector('.tapa-cara').animate([{transform:'rotateY(0)'},{transform:'rotateY(-165deg)'}],{duration:650,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'}).onfinish=()=>{location.hash='art-Preambulo'}}
 function vistaLista(q){const fv=$('fv').value,qn=norm(q.trim());
@@ -239,7 +245,7 @@ function vistaLista(q){const fv=$('fv').value,qn=norm(q.trim());
  if(qn){L=L.map(d=>({d,h:hits(d,qn)})).filter(x=>x.h.length);const tot=L.reduce((a,x)=>a+x.h.length,0);
   $('view').innerHTML=ir+`<p class="nv-res">${tot} coincidencia${tot===1?'':'s'} en ${L.length} disposicion${L.length===1?'':'es'}.</p>`+L.map(({d,h})=>`<div class="hit"><h3><a href="${href(d.id)}${'?q='+encodeURIComponent(q.trim())}" data-id="${d.id}">${esc(d.title)}</a> <span class="meta">· ${h.length} vez${h.length===1?'':'es'}</span></h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${snippet(d,h[0],qn.length)}</div></div>`).join('');
  }else{
-  $('view').innerHTML=(fv?'':TAPA)+`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}. Elegí una en el índice, buscá una palabra o abrí el libro.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h3><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
+  $('view').innerHTML=(fv?'':TAPA)+`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h3><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
  side(null);const tp=$('tapa');if(tp){tp.onclick=abrirTapa;tp.closest('.portadilla').querySelector('.btn').onclick=e=>{e.preventDefault();abrirTapa()}}}
 
 function panel(d){const h=HX[d.id]||{},o=[];
@@ -267,11 +273,11 @@ function paginas(d,q){const v=vig(d),qn=q?norm(q):'';const R=rangos(d,qn);const 
  const izq=`<div class="sec-rot">${esc(rotulo(d.seccion))}</div>
   ${g.rot?`<div class="rot">${g.rot}</div>`:'<div class="rot">&nbsp;</div>'}
   <div class="numero${g.largo?' largo':''}">${g.num}</div>
-  <div class="vig ${v}-bg v-${v}-bg"><i class="dot v-${v}"></i><div><b>${VIG[v][0]}.</b> ${VIG[v][1]}</div></div>
+  <div class="vig ${v}-bg v-${v}-bg"><i class="dot v-${v}"></i><div><b>${VIG[v][0]}.</b>${VIG[v][1]?' '+VIG[v][1]:''}</div></div>
   <div class="notas">${notas}</div>
   <span class="folio">${d.i*2+1}</span>`;
  const der=`<h2 class="sr">${esc(d.title)}</h2><p class="texto${v==='agotada'||v==='incumplida'?' tachada':''}">${pintar(d.text,R)}</p>
-  ${ley.length?`<div class="leyenda">${ley.map(([k,t])=>`<span><mark class="m-${k}">${t}</mark></span>`).join('')}<span>Tocá lo marcado para ver la explicación.</span></div>`:''}
+  ${ley.length?`<div class="leyenda">${ley.map(([k,t])=>`<span><mark class="m-${k}">${t}</mark></span>`).join('')}<span>Tocá lo marcado para ver por qué.</span></div>`:''}
   <div class="notas-m">${notas}</div>
   <span class="folio">${d.i*2+2}</span>`;
  return {izq,der}}
@@ -304,7 +310,7 @@ function vistaArticulo(id,q,dir){const d=byId[id];if(!d)return vistaLista('');
  if(!libro){dir=0;$('view').innerHTML=`<div class="libro" id="libro"><div class="spread" aria-live="polite"><div class="pag izq"></div><div class="pag der"></div></div></div>
   <div class="lctl"><button id="ant">${flechaI}<span></span></button><label class="pos"><span id="pos-t"></span><input type="range" id="pos" min="0" max="${n-1}" step="1" aria-label="Ir a una disposición"></label><button id="sig"><span></span>${flechaD}</button></div>
   <div class="tools"><button id="copiar">Copiar enlace</button><button id="copiartxt">Copiar texto</button><a id="engrafo" hidden>Ver en el mapa de remisiones</a><a id="volver" hidden>Volver a la búsqueda</a></div>
-  <p class="atajos">Atajos: <kbd>←</kbd> <kbd>→</kbd> para pasar de hoja, <kbd>/</kbd> para buscar. En el celular, deslizá.</p>`;
+  <p class="atajos">Atajos: <kbd>←</kbd> <kbd>→</kbd> pasan de hoja, <kbd>/</kbd> busca.</p>`;
   libro=$('view').querySelector('.libro');
   $('ant').onclick=()=>{const c=byId[cur];if(c&&C[c.i-1])location.hash='art-'+C[c.i-1].id};
   $('sig').onclick=()=>{const c=byId[cur];if(c&&C[c.i+1])location.hash='art-'+C[c.i+1].id};
@@ -327,6 +333,17 @@ function vistaArticulo(id,q,dir){const d=byId[id];if(!d)return vistaLista('');
  side(d.id);const sd=$('side'),on=sd.querySelector('a.on');if(on&&!angosto.matches){const r=on.getBoundingClientRect(),rs=sd.getBoundingClientRect();if(r.top<rs.top||r.bottom>rs.bottom)sd.scrollTop+=r.top-rs.top-sd.clientHeight/2}
  const first=$('view').querySelector('.spread .m-busca');first&&first.scrollIntoView({block:'center'})}
 
+
+// ---------- explicaciones de lo marcado (clic, toque o Enter) ----------
+const globo=document.createElement('div');globo.className='globo';globo.setAttribute('role','status');globo.hidden=true;document.body.appendChild(globo);
+let marcaAbierta=null;
+function cerrarGlobo(){globo.hidden=true;if(marcaAbierta)marcaAbierta.setAttribute('aria-expanded','false');marcaAbierta=null}
+function abrirGlobo(m){if(marcaAbierta===m)return cerrarGlobo();cerrarGlobo();marcaAbierta=m;m.setAttribute('aria-expanded','true');
+ globo.textContent=m.dataset.exp;globo.hidden=false;const r=m.getBoundingClientRect(),w=Math.min(340,innerWidth-24);globo.style.width=w+'px';
+ globo.style.left=Math.max(12,Math.min(innerWidth-w-12,r.left+r.width/2-w/2))+scrollX+'px';globo.style.top=r.bottom+8+scrollY+'px'}
+document.addEventListener('click',e=>{const m=e.target.closest('mark[data-exp]');if(m){abrirGlobo(m);return}if(!e.target.closest('.globo'))cerrarGlobo()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')cerrarGlobo();const m=e.target.closest&&e.target.closest('mark[data-exp]');if(m&&(e.key==='Enter'||e.key===' ')){e.preventDefault();abrirGlobo(m)}});
+window.addEventListener('hashchange',cerrarGlobo);
 // ---------- ruteo por hash ----------
 // #art-<id>[?q=texto]  ·  #q=<texto>  ·  #f=<vigencia|hallazgos>
 let cur=null;
