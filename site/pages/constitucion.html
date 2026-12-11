@@ -191,7 +191,7 @@ function vistaArticulo(id,q){const d=byId[id];if(!d)return vistaLista('');const 
   ${ley.length?`<div class="leyenda">${ley.map(([k,t])=>`<span><mark class="m-${k}" style="font-family:inherit">${t}</mark></span>`).join('')}<span>Pasá el cursor sobre lo marcado para ver la explicación.</span></div>`:''}
   ${panel(d)}
   <section class="lean-slot" data-lean-for="${esc(d.id)}"></section>
-  <div class="tools"><button id="copiar">Copiar enlace</button><button id="copiartxt">Copiar texto</button>${q?`<a href="#q=${encodeURIComponent(q)}">← Volver a la búsqueda</a>`:''}</div>
+  <div class="tools"><button id="copiar">Copiar enlace</button><button id="copiartxt">Copiar texto</button>${(D.paginas||[]).includes('grafo')?`<a href="grafo.html#art-${encodeURIComponent(d.id)}">Ver en el grafo</a>`:''}${q?`<a href="#q=${encodeURIComponent(q)}">← Volver a la búsqueda</a>`:''}</div>
   <div class="pn"><span>${prev?`<a href="${href(prev.id)}">← ${esc(prev.title)}</a>`:''}</span><span>${next?`<a href="${href(next.id)}">${esc(next.title)} →</a>`:''}</span></div>
  </article>`;
  $('copiar').onclick=e=>{navigator.clipboard?.writeText(location.href.split('#')[0]+href(d.id));e.target.textContent='Enlace copiado'};
