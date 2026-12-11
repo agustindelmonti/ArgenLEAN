@@ -291,7 +291,7 @@ ctrl("m30", "m30dp", "Diputados presentes", 0, 257, 257);
 ctrl("m30", "m30dv", "Diputados a favor", 0, 257, 172);
 ctrl("m30", "m30sp", "Senadores presentes", 0, 72, 72);
 ctrl("m30", "m30sv", "Senadores a favor", 0, 72, 48);
-thm("m30", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Mayorias.presentes_mitad", "Argen.Mayorias.congreso_unido_min", "Argen.Mayorias.diputados_solos_alcanzan", "Argen.Mayorias.dos_tercios_congreso"], [
+thm("m30", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Mayorias.presentes_mitad", "Argen.Mayorias.congreso_unido_min", "Argen.Mayorias.diputados_solos_alcanzan", "Argen.Mayorias.dos_tercios_congreso"], [
   ["Presentes: alcanzan 86 diputados", { m30: "presentes", m30dp: 129, m30dv: 86, m30sp: 37, m30sv: 25 }],
   ["Totalidad: hacen falta 172 y 48", { m30: "totalidad", m30dp: 257, m30dv: 172, m30sp: 72, m30sv: 48 }],
   ["Congreso reunido: diputados solos, 220", { m30: "congresoUnido", m30dp: 257, m30dv: 220, m30sp: 0, m30sv: 0 }],
@@ -321,7 +321,7 @@ ctrl("veto", "vdp", "Diputados presentes", 0, 257, 129);
 ctrl("veto", "vdv", "Diputados que insisten", 0, 257, 86);
 ctrl("veto", "vsp", "Senadores presentes", 0, 72, 37);
 ctrl("veto", "vsv", "Senadores que insisten", 0, 72, 25);
-thm("veto", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Veto.quorum_justo_dip", "Argen.Veto.quorum_justo_sen", "Argen.Veto.bloqueo", "Argen.Veto.mismo_numero"], [
+thm("veto", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Veto.quorum_justo_dip", "Argen.Veto.quorum_justo_sen", "Argen.Veto.bloqueo", "Argen.Veto.mismo_numero"], [
   ["Quórum justo: 86 y 25 insisten", { vdp: 129, vdv: 86, vsp: 37, vsv: 25 }],
   ["Cámaras completas: 86 y 25 bloquean", { vdp: 257, vdv: 171, vsp: 72, vsv: 47 }],
   ["Cámaras completas: hacen falta 172 y 48", { vdp: 257, vdv: 172, vsp: 72, vsv: 48 }],
@@ -343,7 +343,7 @@ function rVeto() {
 seg("ley-origen", "sen"); seg("ley-rev", "dosTercios");
 ctrl("ley", "lp", "Presentes en la Cámara de origen", 0, 257, 72);
 ctrl("ley", "lv", "Votan por insistir en el texto original", 0, 257, 48);
-thm("ley", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Leyes.origen_prevalece", "Argen.Leyes.dos_tercios_siempre_bastan", "Argen.Leyes.a_lo_sumo_tres", "Argen.Leyes.empate_gana_origen", "Argen.Leyes.sin_dos_tercios_gana_revisora"], [
+thm("ley", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Leyes.origen_prevalece", "Argen.Leyes.dos_tercios_siempre_bastan", "Argen.Leyes.a_lo_sumo_tres", "Argen.Leyes.empate_gana_origen", "Argen.Leyes.sin_dos_tercios_gana_revisora"], [
   ["Senado de origen, 48 de 72: gana origen", { "ley-origen": "sen", "ley-rev": "dosTercios", lp: 72, lv: 48 }],
   ["47 de 72: gana la revisora", { "ley-origen": "sen", "ley-rev": "dosTercios", lp: 72, lv: 47 }],
   ["Revisora por mayoría absoluta", { "ley-origen": "dip", "ley-rev": "absoluta", lp: 257, lv: 129 }],
@@ -373,7 +373,7 @@ function rLey() {
 seg("dnu-regla", "ambas");
 ctrl("dnu", "bDip", "Diputados del bloque que defiende el DNU", 0, 257, 0);
 ctrl("dnu", "bSen", "Senadores del bloque que defiende el DNU", 0, 72, 36);
-thm("dnu", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.DNU.treinta_y_seis_senadores", "Argen.DNU.treinta_y_cinco_no", "Argen.DNU.diputados_umbral", "Argen.DNU.una_camara", "Argen.DNU.ley_vs_dnu"], [
+thm("dnu", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.DNU.treinta_y_seis_senadores", "Argen.DNU.treinta_y_cinco_no", "Argen.DNU.diputados_umbral", "Argen.DNU.una_camara", "Argen.DNU.ley_vs_dnu"], [
   ["36 senadores bastan", { "dnu-regla": "ambas", bDip: 0, bSen: 36 }],
   ["35 no alcanzan", { "dnu-regla": "ambas", bDip: 0, bSen: 35 }],
   ["129 diputados bastan", { "dnu-regla": "ambas", bDip: 129, bSen: 0 }],
@@ -399,7 +399,7 @@ for (let i = 0; i < N; i++) { const b = document.createElement("button"); b.clas
   b.addEventListener("click", () => { S.re[i] = !S.re[i]; render(); }); cells.appendChild(b); }
 document.querySelectorAll("[data-re]").forEach(b => b.addEventListener("click", () => {
   const k = b.dataset.re; S.re = k === "patron" ? R.patron(N) : Array(N).fill(k === "todo"); render(); }));
-thm("re", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Reeleccion.tres_seguidos_prohibido", "Argen.Reeleccion.dos_y_vuelve", "Argen.Reeleccion.diez_periodos_siete", "Argen.Reeleccion.cota_exhaustiva", "Argen.Reeleccion.patron_optimo"], [
+thm("re", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Reeleccion.tres_seguidos_prohibido", "Argen.Reeleccion.dos_y_vuelve", "Argen.Reeleccion.diez_periodos_siete", "Argen.Reeleccion.cota_exhaustiva", "Argen.Reeleccion.patron_optimo"], [
   ["Presidente, vice, presidente", { re: [true, true, true, false, false, false, false, false, false, false] }],
   ["Dos, descanso, dos", { re: [true, true, false, true, true, false, false, false, false, false] }],
 ]);
@@ -417,7 +417,7 @@ S.re = R.patron(N);
 seg("q-cam", "dip");
 ctrl("q", "qp", "Presentes", 0, 257, 140);
 ctrl("q", "qv", "Votos a favor", 0, 257, 95);
-thm("q", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Mayorias.quorum_dip", "Argen.Mayorias.quorum_sen", "Argen.Mayorias.dos_tercios_dip", "Argen.Mayorias.dos_tercios_sen", "Argen.Tratados.ley_comun", "Argen.Tratados.trinquete"], [
+thm("q", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Mayorias.quorum_dip", "Argen.Mayorias.quorum_sen", "Argen.Mayorias.dos_tercios_dip", "Argen.Mayorias.dos_tercios_sen", "Argen.Tratados.ley_comun", "Argen.Tratados.trinquete"], [
   ["Ley con quórum justo: 65 diputados", { "q-cam": "dip", qp: 129, qv: 65 }],
   ["Ley con quórum justo: 19 senadores", { "q-cam": "sen", qp: 37, qv: 19 }],
   ["Jerarquía constitucional: 172", { "q-cam": "dip", qp: 257, qv: 172 }],
@@ -443,7 +443,7 @@ ctrl("sen", "sb", "Partido B, %", 0, 100, 33);
 ctrl("sen", "sc", "Partido C, %", 0, 100, 33);
 ctrl("sen", "sp", "Distritos donde A sale primero", 0, 24, 24);
 ctrl("sen", "ss", "Distritos donde A sale segundo", 0, 24, 0);
-thm("sen", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Senado.barrida_es_dos_tercios", "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas", "Argen.Senado.tercero_sin_bancas", "Argen.Senado.minorias_no_bloquean_sin_ausencias"], [
+thm("sen", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Senado.barrida_es_dos_tercios", "Argen.Senado.tercio_de_votos_dos_tercios_de_bancas", "Argen.Senado.tercero_sin_bancas", "Argen.Senado.minorias_no_bloquean_sin_ausencias"], [
   ["34 / 33 / 33 en los 24 distritos", { sa: 34, sb: 33, sc: 33, sp: 24, ss: 0 }],
   ["Primero en 13, segundo en 11", { sa: 40, sb: 35, sc: 25, sp: 13, ss: 11 }],
 ]);
@@ -466,8 +466,8 @@ thm("dip", "<b>Comprobado, con la base original de 33 000:</b>", ["Argen.Diputad
 function rDip() {
   const h = S.dh, base = S.db, n = R.segunLetra(h, base, Math.floor(base / 2));
   $("dip-out").innerHTML = `<div class="kv"><div><b>${fmt(n)}</b><span>diputados según la letra</span></div><div><b>257</b><span>bancas reales desde 1983</span></div><div><b>${fmt(Math.floor(h / 257))}</b><span>habitantes por banca hoy</span></div></div>` +
-    verdict(n === 257 ? "ok" : n > 257 ? "no" : "mid", n > 257 ? `La letra pide ${fmt(n - 257)} diputados más que los que hay` : n === 257 ? "Con esta base, la letra da exactamente 257" : `Con esta base sobrarían ${257 - n} bancas`,
-      base === 33000 ? "Las 257 bancas se fijaron en 1983 sobre el censo de 1980 y ninguna ley posterior al censo actualizó la representación." : "El art. 45 permite aumentar la base por ley después de cada censo; nunca se hizo.");
+    verdict(n === 257 ? "ok" : n > 257 ? "no" : "mid", n > 257 ? `La base de 1853 daría ${fmt(n - 257)} diputados más que los que hay` : n === 257 ? "Con esta base, la letra da exactamente 257" : `Con esta base sobrarían ${257 - n} bancas`,
+      base === 33000 ? "Las 257 bancas se fijaron en 1983 sobre el censo de 1980 y ninguna ley posterior al censo actualizó la representación." : "El art. 45 permite aumentar la base por ley después de cada censo; la última vez fue la Ley 22.847, en 1983.");
 }
 
 /* ---------- 9. Balotaje ---------- */
@@ -475,7 +475,7 @@ ctrl("bal", "ba", "Primera fórmula (votos)", 0, 10000, 4500);
 ctrl("bal", "bb", "Segunda fórmula (votos)", 0, 10000, 3400);
 ctrl("bal", "bo", "Otras fórmulas (votos)", 0, 10000, 2100);
 ctrl("bal", "bw", "Votos en blanco", 0, 10000, 0);
-thm("bal", "<b>Comprobado, con los supuestos del modelo:</b>", ["Argen.Ballotage.cuarenta_y_cinco_justo", "Argen.Ballotage.cuarenta_diez_justos", "Argen.Ballotage.mas_votos_no_basta", "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos", "Argen.Ballotage.historial_consistente"], [
+thm("bal", "<b>Cuenta verificada en un modelo escrito a mano:</b>", ["Argen.Ballotage.cuarenta_y_cinco_justo", "Argen.Ballotage.cuarenta_diez_justos", "Argen.Ballotage.mas_votos_no_basta", "Argen.Ballotage.gana_con_38_por_ciento_de_emitidos", "Argen.Ballotage.historial_consistente"], [
   ["45 % justo", { ba: 4500, bb: 4400, bo: 1100, bw: 0 }],
   ["45,01 %", { ba: 4501, bb: 4400, bo: 1099, bw: 0 }],
   ["40 % y diez puntos justos", { ba: 4000, bb: 3000, bo: 3000, bw: 0 }],

@@ -10,19 +10,24 @@ etiqueta escrita a mano en `tools/hallazgos.py`. Este archivo lo **calcula**:
 1. Cada transitoria se descompone en partes deónticas: una norma permanente, una
    norma que rige *mientras* se cumpla una condición, una que rige *hasta* una fecha
    o un hecho, o una **obligación** con plazo que se cumple o no.
-2. Los plazos salen del texto: cada uno tiene su `cite` («dentro de los dieciocho
-   meses de esta sanción», «antes de la finalización del año 1996»…) y se calculan
-   con aritmética de calendario (`dia`, `masMeses`, `masAnios`).
+2. Cada plazo es un `PlazoCitado`: la frase está en la transitoria y **contiene la
+   cantidad escrita**, generada desde el número que usa el cálculo («dieciocho
+   meses», «10 de diciembre de 1999», «nueve de diciembre del dos mil uno»). Si se
+   cambia el número en el código o la palabra en el texto, `plazos_ok` no compila.
+   El léxico de numerales (`numeral`) es una tabla chica escrita a mano con los que
+   aparecen en las transitorias; no es un lector general de castellano.
 3. Lo que **no** está en el texto son los hechos: cuándo se sancionó una ley, si se
    eligió a alguien. Están en `Hechos`, cada uno con su fuente. Son datos, no
    teoremas: si un hecho está mal, el estado calculado está mal.
 
 Con eso, el kernel verifica que el estado calculado coincide con la etiqueta a mano
-(`coincide_con_hallazgos`), que la lista de agotadas es la que usa el porcentaje de
+que genera `tools/hallazgos.py` (`coincide_con_hallazgos`), que la lista de agotadas es la que usa el porcentaje de
 texto que ya no rige (`agotadas_son_las_del_porcentaje`), que la única obligación
 incumplida es la de la sexta y que hubo dos obligaciones cumplidas tarde.
 
-Qué no modela: si un plazo vencido sin cumplir hace caer la norma (la doctrina lo
+Qué no prueba: que la frase citada sea la que fija el plazo de esa parte (eso lo
+decidimos nosotros al armar `normas`), ni lo que dice el resto de la oración: una
+negación fuera de la frase citada no se detecta. Tampoco modela si un plazo vencido sin cumplir hace caer la norma (la doctrina lo
 discute para la sexta), plazos suspendidos o prorrogados por leyes salvo el de la
 octava, ni el contenido sustantivo de cada transitoria.
 -/
@@ -73,24 +78,126 @@ def vigencia : Fecha := 19940824
 
 cite rige_al_dia_siguiente : t16 says "Esta reforma entra en vigencia al día siguiente de su publicación"
 
-/-! ## Los plazos, citados del texto -/
+/-! ## Los plazos, atados al texto
 
-cite plazo_t3 : t3 says "dentro de los dieciocho meses de esta sanción"
-cite plazo_t4 : t4 says "durarán hasta el nueve de diciembre del dos mil uno"
-cite plazo_t5 : t5 says "dentro de los dos meses anteriores al diez de diciembre del dos mil uno"
-cite plazo_t6 : t6 says "serán establecidos antes de la finalización del año 1996"
+`Text.app` concatena textos; `numeral`, `digitos` y `mesNombre` escriben un número
+o una fecha como aparece en la Constitución. -/
+
+def Text.app (a b : Text) : Text := ⟨a.len + b.len, a.code + 256 ^ a.len * b.code⟩
+
+local infixl:65 " +++ " => Text.app
+
+/-- Numerales en letras: solo los que usan las transitorias. -/
+def numeral : Nat → Option Text
+  | 5 => some law!"cinco"
+  | 9 => some law!"nueve"
+  | 10 => some law!"diez"
+  | 18 => some law!"dieciocho"
+  | 270 => some law!"doscientos setenta"
+  | 360 => some law!"trescientos sesenta"
+  | 1995 => some law!"mil novecientos noventa y cinco"
+  | 2001 => some law!"dos mil uno"
+  | _ => none
+
+def digitosL : Nat → Nat → List Nat
+  | 0, _ => []
+  | f + 1, n => if n < 10 then [48 + n] else digitosL f (n / 10) ++ [48 + n % 10]
+
+/-- Un número escrito con cifras. -/
+def digitos (n : Nat) : Text := let l := digitosL 10 n; ⟨l.length, enc l⟩
+
+def mesNombre : Nat → Text
+  | 1 => law!"enero" | 2 => law!"febrero" | 3 => law!"marzo" | 4 => law!"abril"
+  | 5 => law!"mayo" | 6 => law!"junio" | 7 => law!"julio" | 8 => law!"agosto"
+  | 9 => law!"septiembre" | 10 => law!"octubre" | 11 => law!"noviembre" | _ => law!"diciembre"
+
+inductive Unidad where
+  | dias
+  | meses
+  | anios
+  deriving Repr, DecidableEq
+
+def Unidad.texto : Unidad → Text
+  | .dias => law!"días"
+  | .meses => law!"meses"
+  | .anios => law!"años"
+
+inductive Ancla where
+  | sancion
+  | vigencia
+  deriving Repr, DecidableEq
+
+def Ancla.fecha : Ancla → Fecha
+  | .sancion => Transitorias.sancion
+  | .vigencia => Transitorias.vigencia
+
+inductive Plazo where
+  /-- «dieciocho meses de esta sanción» -/
+  | relativo (cantidad : Nat) (u : Unidad) (desde : Ancla)
+  /-- «10 de diciembre de 1999» -/
+  | fecha (f : Fecha)
+  /-- «nueve de diciembre del dos mil uno» -/
+  | fechaEnLetras (f : Fecha)
+  /-- «año 1996» o «año mil novecientos noventa y cinco»: vence el 31/12. -/
+  | finDeAnio (y : Nat) (enLetras : Bool)
+  deriving Repr, DecidableEq
+
+/-- Lo que la frase citada tiene que contener para este plazo. -/
+def Plazo.texto : Plazo → Option Text
+  | .relativo n u _ => (numeral n).map (· +++ law!" " +++ u.texto)
+  | .fecha f => some (digitos f.dd +++ law!" de " +++ mesNombre f.mes +++ law!" de " +++ digitos f.anio)
+  | .fechaEnLetras f => match numeral f.dd, numeral f.anio with
+    | some d, some y => some (d +++ law!" de " +++ mesNombre f.mes +++ law!" del " +++ y)
+    | _, _ => none
+  | .finDeAnio y false => some (law!"año " +++ digitos y)
+  | .finDeAnio y true => (numeral y).map (law!"año " +++ ·)
+
+/-- Día en que vence. -/
+def Plazo.vence : Plazo → Nat
+  | .relativo n .dias a => dia a.fecha + n
+  | .relativo n .meses a => dia (masMeses a.fecha n)
+  | .relativo n .anios a => dia (masAnios a.fecha n)
+  | .fecha f => dia f
+  | .fechaEnLetras f => dia f
+  | .finDeAnio y _ => dia (y * 10000 + 1231)
+
+structure PlazoCitado where
+  art : Article
+  frase : Text
+  plazo : Plazo
+
+/-- La frase está en la transitoria y contiene el plazo escrito. -/
+def PlazoCitado.ok (p : PlazoCitado) : Bool :=
+  p.art.speaks p.frase && match p.plazo.texto with
+    | some t => p.frase.contains t
+    | none => false
+
+def PlazoCitado.vence (p : PlazoCitado) : Nat := p.plazo.vence
+
+def pT3 : PlazoCitado := ⟨t3, law!"dentro de los dieciocho meses de esta sanción", .relativo 18 .meses .sancion⟩
+def pT4 : PlazoCitado := ⟨t4, law!"durarán hasta el nueve de diciembre del dos mil uno", .fechaEnLetras 20011209⟩
+def pT5 : PlazoCitado := ⟨t5, law!"dentro de los dos meses anteriores al diez de diciembre del dos mil uno", .fechaEnLetras 20011210⟩
+def pT6 : PlazoCitado := ⟨t6, law!"serán establecidos antes de la finalización del año 1996", .finDeAnio 1996 false⟩
+def pT8 : PlazoCitado := ⟨t8, law!"caducará a los cinco años de la vigencia de esta disposición", .relativo 5 .anios .vigencia⟩
+def pT10 : PlazoCitado := ⟨t10, law!"se extinguirá el 10 de diciembre de 1999", .fecha 19991210⟩
+def pT11 : PlazoCitado := ⟨t11, law!"entrarán en vigencia a los cinco años de la sanción de esta reforma", .relativo 5 .anios .sancion⟩
+def pT12 : PlazoCitado := ⟨t12, law!"entrarán en vigencia el 8 de julio de 1995", .fecha 19950708⟩
+def pT13 : PlazoCitado := ⟨t13, law!"A partir de los trescientos sesenta días de la vigencia de esta reforma", .relativo 360 .dias .vigencia⟩
+def pT15jefe : PlazoCitado := ⟨t15, law!"El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco", .finDeAnio 1995 true⟩
+def pT15ley : PlazoCitado := ⟨t15, law!"deberá ser sancionada dentro del plazo de doscientos setenta días a partir de la vigencia", .relativo 270 .dias .vigencia⟩
+def pT16 : PlazoCitado := ⟨t16, law!"el día 24 de agosto de 1994", .fecha 19940824⟩
+
+def plazosCitados : List PlazoCitado := [pT3, pT4, pT5, pT6, pT8, pT10, pT11, pT12, pT13, pT15jefe, pT15ley, pT16]
+
+/-- Cada frase está en su transitoria y contiene, escrito, el número que usa el cálculo. -/
+theorem plazos_ok : plazosCitados.all (·.ok) = true := by decide +kernel
+
 cite hasta_t6 : t6 says "hasta el dictado del mencionado régimen de coparticipación"
 cite mientras_t7 : t7 says "mientras sea capital de la Nación"
-cite plazo_t8 : t8 says "caducará a los cinco años de la vigencia de esta disposición"
-cite plazo_t10 : t10 says "se extinguirá el 10 de diciembre de 1999"
-cite plazo_t11 : t11 says "entrarán en vigencia a los cinco años de la sanción de esta reforma"
-cite plazo_t12 : t12 says "entrarán en vigencia el 8 de julio de 1995"
-cite plazo_t13 : t13 says "A partir de los trescientos sesenta días de la vigencia de esta reforma"
+/-- La novena no tiene plazo: se refiere al mandato del presidente de 1994. -/
+cite sin_plazo_t9 : t9 says "El mandato del presidente en ejercicio al momento de sancionarse esta reforma deberá ser considerado como primer período"
 cite evento_t14 : t14 says "al momento de instalarse el Consejo de la Magistratura"
 cite hasta_t15 : t15 says "Hasta tanto se constituyan los poderes"
-cite plazo_t15_jefe : t15 says "El jefe de Gobierno será elegido durante el año mil novecientos noventa y cinco"
-cite plazo_t15_ley : t15 says "deberá ser sancionada dentro del plazo de doscientos setenta días a partir de la vigencia"
-cite plazo_t16 : t16 says "el día 24 de agosto de 1994"
 cite permanente_t1 : t1 says "objetivo permanente e irrenunciable"
 cite piso_t2 : t2 says "no podrán ser inferiores a las vigentes al tiempo de sancionarse esta Constitución"
 
@@ -110,6 +217,9 @@ def capital : Bool := true
 def finDelegacion : Fecha := 20100824
 /-- El Consejo de la Magistratura se instaló en 1998. -/
 def consejoInstalado : Bool := true
+/-- El presidente en ejercicio en 1994 terminó su segundo mandato el 10/12/1999 sin
+    poder volver a presentarse: la novena ya no tiene a quién aplicarse. -/
+def mandato1994Terminado : Bool := true
 /-- La Ciudad eligió jefe de Gobierno el 30/6/1996 y constituyó sus poderes ese año. -/
 def jefeGobierno : Fecha := 19960630
 def poderesCiudad : Bool := true
@@ -167,23 +277,23 @@ def tardia : Parte → Bool
 def normas : List (String × List Parte) := [
   ("T1", [.permanente]),
   ("T2", [.permanente]),
-  ("T3", [.obligacion (dia (masMeses sancion 18)) (some (dia Hechos.ley24747))]),
-  ("T4", [.hasta (dia 20011209)]),
-  ("T5", [.obligacion (dia 20011209) (some (dia Hechos.senado2001))]),
-  ("T6", [.obligacion (dia 19961231) (Hechos.coparticipacion.map dia),
+  ("T3", [.obligacion pT3.vence (some (dia Hechos.ley24747))]),
+  ("T4", [.hasta pT4.vence]),
+  ("T5", [.obligacion pT5.vence (some (dia Hechos.senado2001))]),
+  ("T6", [.obligacion pT6.vence (Hechos.coparticipacion.map dia),
           .hastaHecho Hechos.coparticipacion.isSome]),
   ("T7", [.mientras Hechos.capital]),
   ("T8", [.hasta (dia Hechos.finDelegacion)]),
-  ("T9", [.hasta (dia 19991210)]),
-  ("T10", [.hasta (dia 19991210)]),
-  ("T11", [.hasta (dia (masAnios sancion 5))]),
-  ("T12", [.hasta (dia 19950708)]),
-  ("T13", [.hasta (dia vigencia + 360)]),
+  ("T9", [.hastaHecho Hechos.mandato1994Terminado]),
+  ("T10", [.hasta pT10.vence]),
+  ("T11", [.hasta pT11.vence]),
+  ("T12", [.hasta pT12.vence]),
+  ("T13", [.hasta pT13.vence]),
   ("T14", [.hastaHecho Hechos.consejoInstalado]),
   ("T15", [.hastaHecho Hechos.poderesCiudad,
-           .obligacion (dia 19951231) (some (dia Hechos.jefeGobierno)),
-           .obligacion (dia vigencia + 270) (some (dia Hechos.ley24588))]),
-  ("T16", [.hasta (dia 19940824)]),
+           .obligacion pT15jefe.vence (some (dia Hechos.jefeGobierno)),
+           .obligacion pT15ley.vence (some (dia Hechos.ley24588))]),
+  ("T16", [.hasta pT16.vence]),
   ("T17", [.hastaHecho Hechos.textoOrdenado])
 ]
 
@@ -197,20 +307,22 @@ def conEstado (hoy : Nat) (e : Estado) : List String :=
 
 /-! ## Teoremas -/
 
+
+def Estado.nombre : Estado → String
+  | .vigente => "vigente"
+  | .agotada => "agotada"
+  | .incumplida => "incumplida"
+
+/-- El estado calculado de cada transitoria coincide con la etiqueta escrita a mano
+    en `tools/hallazgos.py` (que llega a Lean como `Hallazgos.estadoTransitorias`). -/
+theorem coincide_con_hallazgos :
+    (estados corte).map (fun (i, e) => (i, e.nombre)) = Hallazgos.estadoTransitorias := by decide +kernel
+
 /-- Los plazos calculados: la tercera vencía el 22/2/1996, la decimotercera el
     19/8/1995 y la ley del art. 129 el 21/5/1995. -/
 theorem plazos_calculados :
-    masMeses sancion 18 = 19960222 ∧ dia vigencia + 360 = dia 19950819 ∧
-    dia vigencia + 270 = dia 19950521 ∧ masAnios sancion 5 = 19990822 := by decide
-
-/-- El estado calculado de cada transitoria coincide con la etiqueta escrita a mano
-    en `tools/hallazgos.py`. -/
-theorem coincide_con_hallazgos : estados corte = [
-    ("T1", .vigente), ("T2", .vigente), ("T3", .agotada), ("T4", .agotada),
-    ("T5", .agotada), ("T6", .incumplida), ("T7", .vigente), ("T8", .agotada),
-    ("T9", .agotada), ("T10", .agotada), ("T11", .agotada), ("T12", .agotada),
-    ("T13", .agotada), ("T14", .agotada), ("T15", .agotada), ("T16", .agotada),
-    ("T17", .agotada)] := by decide
+    pT3.vence = dia 19960222 ∧ pT13.vence = dia 19950819 ∧
+    pT15ley.vence = dia 19950521 ∧ pT11.vence = dia 19990822 := by decide +kernel
 
 /-- Las agotadas calculadas son exactamente las que entran en el porcentaje de texto
     que ya no rige (`Hallazgos.transitoriasAgotadas`). -/
@@ -218,13 +330,13 @@ theorem agotadas_son_las_del_porcentaje :
     conEstado corte .agotada = Hallazgos.transitoriasAgotadas.map (·.id) := by decide +kernel
 
 /-- La única obligación vencida sin cumplir es la de la sexta (coparticipación). -/
-theorem solo_la_sexta_incumplida : conEstado corte .incumplida = ["T6"] := by decide
+theorem solo_la_sexta_incumplida : conEstado corte .incumplida = ["T6"] := by decide +kernel
 
 /-- Dos transitorias se cumplieron tarde: la tercera (iniciativa popular) y la
     decimoquinta (jefe de Gobierno y ley de garantías de la Ciudad, las dos tarde). -/
 theorem cumplidas_tarde :
     normas.filterMap (fun (id, ps) => if ps.any tardia then some id else none) = ["T3", "T15"] ∧
-    ((normas.lookup "T15").getD []).countP tardia = 2 := by decide
+    ((normas.lookup "T15").getD []).countP tardia = 2 := by decide +kernel
 
 /-- **La sexta depende de un hecho, no de una etiqueta.** Si se sancionara la ley de
     coparticipación, la sexta pasaría a agotada (cumplida tarde) sin tocar nada más. -/
@@ -235,8 +347,8 @@ theorem sexta_si_hubiera_ley (d : Nat) :
 /-- Sin la prórroga legal la octava se habría agotado el 24/8/1999; con ella, en 2010.
     Agotada en ambos casos. -/
 theorem octava_con_o_sin_prorroga :
-    estado corte [.hasta (dia (masAnios vigencia 5))] = .agotada ∧
-    estado corte [.hasta (dia Hechos.finDelegacion)] = .agotada := by decide
+    estado corte [.hasta pT8.vence] = .agotada ∧
+    estado corte [.hasta (dia Hechos.finDelegacion)] = .agotada := by decide +kernel
 
 /-! ### Estabilidad: el resultado no depende de la fecha de corte
 
@@ -259,13 +371,13 @@ theorem Parte.estado_estable (p : Parte) (h₁ h₂ : Nat) (e₁ : p.fecha < h�
     cases c <;> simp only [Parte.estado, show ¬ h₁ ≤ plazo by omega, show ¬ h₂ ≤ plazo by omega, ite_false]
   | _ => rfl
 
-theorem fechas_antes_de_2011 : ∀ n ∈ normas, ∀ p ∈ n.2, p.fecha < dia 20110101 := by decide
+theorem fechas_antes_de_2011 : ∀ n ∈ normas, ∀ p ∈ n.2, p.fecha < dia 20110101 := by decide +kernel
 
 theorem estable (hoy : Nat) (h : dia 20110101 ≤ hoy) : estados hoy = estados corte := by
   unfold estados
   apply List.map_congr_left
   intro n hn
-  have hc : dia 20110101 ≤ corte := by decide
+  have hc : dia 20110101 ≤ corte := by decide +kernel
   have : n.2.map (·.estado hoy) = n.2.map (·.estado corte) :=
     List.map_congr_left fun p hp =>
       Parte.estado_estable p hoy corte (by have := fechas_antes_de_2011 n hn p hp; omega)

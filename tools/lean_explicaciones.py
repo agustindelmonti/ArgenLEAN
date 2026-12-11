@@ -81,7 +81,7 @@ EXPLICA = {
     "Argen.Hallazgos.por_mil_muerto": "Fragmentos muertos más transitorias agotadas son 96 de cada 1000 bytes (9,6 %). La cuenta usa las dos sumas anteriores; qué cuenta como muerto lo decidimos nosotros.",
     "Argen.Hallazgos.sitio_sin_plazo": "Ninguna de las cinco disposiciones sobre estado de sitio (arts. 23, 43 y 61, art. 75 inc. 29 y art. 99 inc. 16) dice «días», «meses» ni «plazo». Es un chequeo literal.",
     "Argen.Reglas.citadas": "Cada una de las mayorías especiales relevadas está, letra por letra, en su artículo o inciso.",
-    "Argen.Reglas.leidas": "Un lector chico escrito en Lean vuelve a leer cada frase de mayoría y saca la fracción y la base: coinciden con las que escribimos a mano.",
+    "Argen.Reglas.leidas": "Un clasificador por palabras clave escrito en Lean («dos tercios», «totalidad», «presentes») saca de cada frase de mayoría la fracción y la base: coinciden con las que escribimos a mano. No es una lectura general del castellano.",
     "Argen.Reglas.umbrales_distintos": "Las mayorías especiales, escritas de muchas formas, piden muy pocos umbrales distintos.",
     "Argen.Reglas.sin_calificar": "Solo los arts. 30, 85 y 101 dicen «miembros» sin aclarar si son los presentes o la totalidad.",
     "Argen.Reglas.veto_presentes_86": "Leyendo «votos» como los presentes, con quórum justo hacen falta 86 diputados para insistir contra un veto, y con menos no alcanza.",
@@ -103,7 +103,7 @@ EXPLICA = {
     "Argen.Reglas.Transitorias.solo_la_sexta_incumplida": "La única obligación con plazo vencido y sin cumplir es la de la sexta: la ley de coparticipación, que debía sancionarse antes de fin de 1996.",
     "Argen.Reglas.Transitorias.cumplidas_tarde": "La tercera (ley de iniciativa popular) y la decimoquinta (jefe de Gobierno y ley de la Ciudad) se cumplieron, pero después del plazo.",
     "Argen.Reglas.Transitorias.estable": "Como todos los plazos son anteriores a 2011, el resultado es el mismo para cualquier fecha de corte posterior.",
-    "Argen.total_bytes": "El texto completo ocupa 79 367 bytes. Si alguien cambia una letra del texto oficial, este número cambia y el proyecto no compila.",
+    "Argen.total_bytes": "El texto completo ocupa 79 367 bytes. Si alguien agrega o quita texto, este número cambia y el proyecto no compila; un cambio de igual largo no lo mueve, y solo lo detectan las citas que pasen por ese lugar.",
 }
 
 # Ancla de simuladores.html para cada modelo (hilo Simuladores).
