@@ -67,7 +67,7 @@ absent sin_totalidad : a30 lacks "totalidad"
 lake build                     # compila y prueba todo
 bash tools/audit.sh            # sin sorry / native_decide; solo axiomas estándar
 python3 tools/export.py        # estadísticas
-python3 tools/build_site.py    # site/dist/index.html
+python3 tools/build_site.py    # site/dist/*.html (una por página de site/pages/)
 ```
 
 Para regenerar desde la fuente: `python3 tools/fetch.py && python3 tools/parse.py && python3 tools/gen_lean.py && python3 tools/hallazgos.py`.
