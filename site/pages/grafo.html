@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArgenLEAN · Qué artículo cita a cuál</title>
+<meta name="description" content="El mapa de remisiones de la Constitución argentina: qué artículo cita a cuál, coloreado según si sigue vigente. Cada remisión es un teorema verificado por Lean.">
+<style>__CSS__
+:root{--v-viva:#1f7a4d;--v-parcial:#c99a06;--v-inc:#b03a2e;--v-ago:#8a8a90;--edge:#9b978e}
+@media (prefers-color-scheme:dark){:root{--v-viva:#3fa572;--v-parcial:#c4952a;--v-inc:#e2604f;--v-ago:#8a8a90;--edge:#6d6b66}}
+main{max-width:1200px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:18px 0 10px;font-size:.92rem}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seg button{border:0;background:var(--card);color:var(--fg);padding:6px 12px;font:inherit;cursor:pointer}.seg button.on{background:var(--acc);color:#fff}
+.ctl label{display:inline-flex;gap:6px;align-items:center;cursor:pointer;white-space:nowrap}
+.ctl input[type=search]{width:220px;padding:6px 10px;font-size:.92rem}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative;overflow:hidden;touch-action:none}
+.stage svg{display:block;width:100%;height:auto;user-select:none}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:sticky;top:60px;max-height:calc(100vh - 80px);overflow:auto}
+.panel h3{margin:0 0 2px}.panel .sec{font-size:.8rem;color:var(--mut)}
+.panel .txt{font-family:ui-serif,Georgia,serif;font-size:.93rem;margin:10px 0;color:var(--fg)}
+.panel ul{list-style:none;padding:0;margin:6px 0 12px}.panel li{padding:6px 0;border-top:1px dashed var(--line);font-size:.9rem}.panel li:first-child{border-top:0}
+.panel .go{display:inline-block;margin-top:4px;font-weight:600}
+.panel h4{margin:14px 0 2px;font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;color:var(--mut)}
+.vb{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.tipo{font-size:.72rem;color:var(--mut);white-space:nowrap}
+.n{cursor:pointer}.n circle{stroke:var(--card);stroke-width:2}.n text{font-size:10px;font-weight:600;fill:var(--fg);pointer-events:none;paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round}
+.n.ago circle{fill:var(--card)!important;stroke:var(--v-ago);stroke-width:2.5}
+.n.parcial circle{stroke:var(--v-parcial);stroke-width:2;stroke-dasharray:3 2;fill-opacity:.85}
+.e{fill:none;stroke:var(--edge);stroke-width:1.6}.e.corresponde{stroke-dasharray:6 4}.e.implicita{stroke-dasharray:1.5 3.5;stroke-linecap:round;stroke-width:2}
+.dim .n:not(.hl){opacity:.18}.dim .e:not(.hl){opacity:.08}.e.hl{stroke:var(--fg);stroke-width:2.2}
+.n.sel circle{stroke:var(--fg);stroke-width:3}
+.tt{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:.84rem;max-width:280px;box-shadow:0 4px 18px #0002;display:none;z-index:3}
+.lg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.86rem;color:var(--mut);margin:10px 2px}.lg svg{vertical-align:-3px;margin-right:5px}
+.axis{font-size:13px;fill:var(--mut)}.orden .n text{font-size:12px}.axisline{stroke:var(--line)}
+details{margin:24px 0}summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+__NAV__
+<main>
+<p class="mut" style="margin-top:0">Grafo de remisiones</p>
+<h1>Qué artículo cita a cuál</h1>
+<p>Algunos artículos de la Constitución mandan a leer otros: «con las limitaciones prescriptas en el Artículo 23», «inc. 2 del Artículo 75». Acá están todas esas remisiones como un mapa. Cada punto es una disposición y cada línea, una remisión. El color dice si la disposición sigue rigiendo.</p>
+<div class="tiles" id="kpis"></div>
+
+<div class="ctl" role="group" aria-label="Controles del grafo">
+ <span class="seg" id="vista"><button data-v="red" class="on">Red</button><button data-v="orden">En el orden del texto</button></span>
+ <label><input type="checkbox" data-t="cita" checked> Citas con número</label>
+ <label><input type="checkbox" data-t="corresponde" checked> «Corresponde al…» de las transitorias</label>
+ <label><input type="checkbox" data-t="implicita" checked> Remisiones sin número</label>
+ <label><input type="checkbox" id="aislados"> Mostrar disposiciones sin remisiones</label>
+ <input type="search" id="q" placeholder="Buscar: 99, T6, Consejo…" aria-label="Buscar artículo">
+</div>
+
+<div class="wrap">
+ <div class="stage" id="stage"><svg id="svg" role="img" aria-label="Grafo de remisiones entre artículos"></svg><div class="tt" id="tt"></div></div>
+ <aside class="panel" id="panel" aria-live="polite"></aside>
+</div>
+<div class="lg" id="lg"></div>
+
+<details id="tabla"><summary>Todas las remisiones en una tabla</summary><div id="tbl"></div></details>
+
+<h2>Cómo se arma</h2>
+<p><b>Citas con número.</b> Un programa busca en el texto oficial las menciones «Artículo N», «arts. N y M» e «inc. N del Artículo M», sin contar el encabezado de cada artículo.</p>
+<p><b>«Corresponde al…».</b> Casi todas las disposiciones transitorias terminan con una nota que dice a qué artículo pertenecen.</p>
+<p><b>Remisiones sin número.</b> Otras veces el texto remite sin dar el número: «las demás calidades exigidas para ser elegido senador» (art. 89) remite al art. 55. Son <span id="nimpl"></span>, elegidas a mano. La lectura de a qué artículo apuntan es nuestra.</p>
+<p><b>Verificado por Lean.</b> Cada línea del grafo es un teorema en <code>ArgenLEAN/Hallazgos/Referencias.lean</code> que prueba que la frase que remite está, letra por letra, en el artículo de origen. Si alguien cambia el texto y la frase desaparece, el proyecto no compila. Lo que Lean no verifica es la interpretación de las remisiones sin número.</p>
+<footer id="foot"></footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const R=D.referencias,C=Object.fromEntries(D.constitucion.map(a=>[a.id,a]));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const P=new Set(D.paginas||[]);
+const art=i=>i==='Preambulo'?'Preámbulo':i.startsWith('T')?'Transitoria '+i.slice(1):'Art. '+i.replace('bis',' bis');
+const lab=i=>i==='Preambulo'?'Pre':i.replace('bis','b');
+const artURL=i=>P.has('constitucion')?`constitucion.html#art-${i}`:`hallazgos.html#d-${i}`;
+const VIG={vigente:['Vigente','var(--v-viva)'],parcial:['Vigente, con partes muertas','var(--v-parcial)'],agotada:['Agotada','var(--v-ago)'],incumplida:['Incumplida','var(--v-inc)']};
+const TIPO={cita:'cita con número',corresponde:'«Corresponde al…»',implicita:'remisión sin número'};
+const ORD=R.nodos.map(n=>n.id),IDX=Object.fromEntries(ORD.map((id,i)=>[id,i]));
+const N=Object.fromEntries(R.nodos.map(n=>[n.id,{...n,ins:[],outs:[]}]));
+R.aristas.forEach(e=>{N[e.de].outs.push(e);N[e.a].ins.push(e)});
+const st=R.stats;
+const inc=e=>e.inciso?` inc. ${e.inciso}`:'';
+
+// KPIs
+const conTrans=new Set(R.aristas.filter(e=>e.de.startsWith('T')).map(e=>e.de)).size;
+const masCit=st.mas_citado;
+$('kpis').innerHTML=[
+ [st.aristas,'remisiones entre disposiciones'],
+ [st.aislados+' de '+R.nodos.length,'disposiciones no citan ni son citadas por ninguna otra'],
+ [art(masCit.id),`es la más citada: la nombran ${masCit.por.length} disposiciones (${masCit.por.map(art).join(', ')})`],
+ [conTrans+' de 17','transitorias remiten a un artículo del texto permanente'],
+].map(([b,s])=>`<div class="tile"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+$('nimpl').textContent=st.implicitas;
+
+// estado
+let vista='red',tipos=new Set(['cita','corresponde','implicita']),conAislados=false,sel=null,hov=null;
+const stage=$('stage'),svg=$('svg'),tt=$('tt');
+const NS='http://www.w3.org/2000/svg';
+const el=(t,a={},p)=>{const x=document.createElementNS(NS,t);for(const k in a)x.setAttribute(k,a[k]);p&&p.appendChild(x);return x};
+const deg=id=>N[id].ins.length+N[id].outs.length;
+const rad=id=>6+Math.min(8,2*N[id].ins.filter(e=>tipos.has(e.tipo)).length);
+
+// layout de fuerzas, determinista (semilla fija), calculado una vez por conjunto visible
+function forceLayout(ids,edges,W,H){
+ let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+ const p={};ids.forEach((id,i)=>{const a=i/ids.length*2*Math.PI;p[id]={x:W/2+Math.cos(a)*W*.3+rnd()*20,y:H/2+Math.sin(a)*H*.3+rnd()*20,vx:0,vy:0}});
+ const iso=new Set(ids.filter(id=>!edges.some(e=>e.de===id||e.a===id)));
+ for(let it=0;it<420;it++){
+  const k=1-it/420;
+  for(let i=0;i<ids.length;i++)for(let j=i+1;j<ids.length;j++){
+   const a=p[ids[i]],b=p[ids[j]];let dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy+.01;
+   const f=(iso.has(ids[i])&&iso.has(ids[j])?500:2600)/d2;const d=Math.sqrt(d2);dx/=d;dy/=d;
+   a.vx+=dx*f;a.vy+=dy*f;b.vx-=dx*f;b.vy-=dy*f}
+  edges.forEach(e=>{const a=p[e.de],b=p[e.a];const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-80)*.04;a.vx+=dx/d*f;a.vy+=dy/d*f;b.vx-=dx/d*f;b.vy-=dy/d*f});
+  ids.forEach(id=>{const q=p[id],g=iso.has(id)?.012:.02;q.vx+=(W/2-q.x)*g;q.vy+=(H/2-q.y)*g*1.4;
+   q.x+=Math.max(-12,Math.min(12,q.vx*k));q.y+=Math.max(-12,Math.min(12,q.vy*k));q.vx*=.55;q.vy*=.55;
+   q.x=Math.max(20,Math.min(W-20,q.x));q.y=Math.max(20,Math.min(H-20,q.y))});
+ }
+ return p;
+}
+const cache={};
+let pos={},W=900,H=620,nodesG,edgesG,nodeEls={},edgeEls=[];
+
+function visibles(){
+ const edges=R.aristas.filter(e=>tipos.has(e.tipo));
+ let ids;
+ if(vista==='orden'||conAislados)ids=ORD.slice();
+ else{const s=new Set();edges.forEach(e=>{s.add(e.de);s.add(e.a)});ids=ORD.filter(i=>s.has(i))}
+ return {ids,edges};
+}
+function render(){
+ const {ids,edges}=visibles();
+ svg.innerHTML='';nodeEls={};edgeEls=[];svg.classList.toggle('orden',vista==='orden');
+ if(vista==='red'){
+  W=900;H=conAislados?820:620;
+  const key=[...tipos].sort().join()+conAislados;
+  pos=cache[key]||(cache[key]=forceLayout(ids,edges,W,H));
+ }else{
+  W=1100;H=380;const x0=24,x1=W-24,base=H-56;pos={};
+  ids.forEach(id=>{pos[id]={x:x0+IDX[id]/(ORD.length-1)*(x1-x0),y:base}});
+  el('line',{x1:x0,x2:x1,y1:base,y2:base,class:'axisline'},svg);
+  [['Preambulo','Primera parte',1],['30','',0],['44','Segunda parte',1],['T1','Transitorias',1]].forEach(([id,t])=>{
+   if(!t)return;const x=pos[id==='Preambulo'?'1':id].x;el('line',{x1:x,x2:x,y1:base-6,y2:base+30,class:'axisline'},svg);
+   const tx=el('text',{x:x+4,y:base+28,class:'axis'},svg);tx.textContent=t});
+ }
+ if(vista==='red'){ // encuadre al contenido
+  const xs=ids.map(i=>pos[i].x),ys=ids.map(i=>pos[i].y),m=30;
+  const bx=Math.min(...xs)-m,by=Math.min(...ys)-m-14,bw=Math.max(...xs)-bx+m,bh=Math.max(...ys)-by+m;
+  svg.setAttribute('viewBox',`${bx} ${by} ${bw} ${bh}`);
+ }else svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ edgesG=el('g',{},svg);nodesG=el('g',{},svg);
+ edges.forEach(e=>{const p=el('path',{class:'e '+e.tipo},edgesG);p._e=e;edgeEls.push(p)});
+ if(vista==='red'){ // flecha
+  const defs=el('defs',{},svg);const m=el('marker',{id:'ar',viewBox:'0 0 10 10',refX:9,refY:5,markerWidth:7,markerHeight:7,orient:'auto-start-reverse'},defs);
+  el('path',{d:'M0,1 L10,5 L0,9 z',fill:'var(--edge)'},m);
+  edgeEls.forEach(p=>p.setAttribute('marker-end','url(#ar)'));
+ }
+ ids.forEach(id=>{
+  const n=N[id],g=el('g',{class:'n '+({agotada:'ago',parcial:'parcial'}[n.vigencia]||''),tabindex:0,role:'button','aria-label':`${art(id)}, ${VIG[n.vigencia][0]}`},nodesG);
+  const r=vista==='orden'?(deg(id)?5:2.5):rad(id);
+  el('circle',{r,fill:VIG[n.vigencia][1]},g);
+  if(vista==='red'||deg(id)&&edges.some(e=>e.de===id||e.a===id)){
+   const t=el('text',vista==='red'?{'text-anchor':'middle',dy:-r-4}:{'text-anchor':'end',transform:'rotate(-60)',dx:-8,dy:3},g);t.textContent=lab(id)}
+  g._id=id;nodeEls[id]=g;
+  g.addEventListener('mouseenter',ev=>{hov=id;highlight();showTT(ev,id)});
+  g.addEventListener('mousemove',ev=>showTT(ev,id));
+  g.addEventListener('mouseleave',()=>{hov=null;highlight();tt.style.display='none'});
+  g.addEventListener('click',()=>select(id));
+  g.addEventListener('dblclick',()=>location.href=artURL(id));
+  g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();select(id)}});
+  if(vista==='red')drag(g,id);
+ });
+ place();highlight();
+}
+function place(){
+ for(const id in nodeEls){const p=pos[id];if(vista==='orden')nodeEls[id].setAttribute('transform',`translate(${p.x},${p.y})`);else nodeEls[id].setAttribute('transform',`translate(${p.x},${p.y})`)}
+ edgeEls.forEach(path=>{const e=path._e,a=pos[e.de],b=pos[e.a];if(!a||!b)return;
+  if(vista==='orden'){const mx=(a.x+b.x)/2,h=Math.min(H-90,Math.abs(b.x-a.x)*.55+8);path.setAttribute('d',`M${a.x},${a.y} C${a.x},${a.y-h} ${b.x},${b.y-h} ${b.x},${b.y}`);return}
+  // curva leve; dos aristas entre el mismo par se separan
+  const twins=edgeEls.filter(q=>q._e.de===e.de&&q._e.a===e.a),k=twins.indexOf(path);
+  const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,rb=rad(e.a)+3,ra=rad(e.de);
+  const off=(k-(twins.length-1)/2)*22+8;
+  const cx=(a.x+b.x)/2-dy/d*off,cy=(a.y+b.y)/2+dx/d*off;
+  const ux=b.x-cx,uy=b.y-cy,ud=Math.hypot(ux,uy)||1,vx=cx-a.x,vy=cy-a.y,vd=Math.hypot(vx,vy)||1;
+  path.setAttribute('d',`M${a.x+vx/vd*ra},${a.y+vy/vd*ra} Q${cx},${cy} ${b.x-ux/ud*rb},${b.y-uy/ud*rb}`)});
+}
+function drag(g,id){
+ let on=false,moved=false;
+ g.addEventListener('pointerdown',ev=>{on=true;moved=false;g.setPointerCapture(ev.pointerId)});
+ g.addEventListener('pointermove',ev=>{if(!on)return;const pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const q=pt.matrixTransform(svg.getScreenCTM().inverse());
+  if(Math.hypot(q.x-pos[id].x,q.y-pos[id].y)>2)moved=true;pos[id].x=q.x;pos[id].y=q.y;place()});
+ g.addEventListener('pointerup',()=>{on=false});
+ g.addEventListener('click',ev=>{if(moved){ev.stopImmediatePropagation();moved=false}},true);
+}
+function highlight(){
+ const f=hov||sel;svg.classList.toggle('dim',!!f);
+ Object.values(nodeEls).forEach(g=>g.classList.remove('hl','sel'));edgeEls.forEach(p=>p.classList.remove('hl'));
+ if(sel&&nodeEls[sel])nodeEls[sel].classList.add('sel');
+ if(!f)return;
+ nodeEls[f]&&nodeEls[f].classList.add('hl');
+ edgeEls.forEach(p=>{const e=p._e;if(e.de===f||e.a===f){p.classList.add('hl');nodeEls[e.de]&&nodeEls[e.de].classList.add('hl');nodeEls[e.a]&&nodeEls[e.a].classList.add('hl')}});
+}
+function showTT(ev,id){
+ const n=N[id],r=stage.getBoundingClientRect();
+ tt.innerHTML=`<b>${art(id)}</b> · <span style="color:${VIG[n.vigencia][1]}">${VIG[n.vigencia][0]}</span><br><span class="mut">${n.outs.length} remite · ${n.ins.length} lo citan</span>${n.nota?'<br>'+esc(n.nota):''}`;
+ tt.style.display='block';let x=ev.clientX-r.left+14,y=ev.clientY-r.top+14;
+ if(x+290>r.width)x=ev.clientX-r.left-290;tt.style.left=x+'px';tt.style.top=y+'px';
+}
+const body=id=>C[id].text.replace(/^(Artículo\s+\d+\s*[º°]?(\s+bis)?\s*\.-|[A-ZÁÉÍÓÚ][a-záéíóú]+\.)\s*/,'');
+function select(id,push=true){
+ sel=id;highlight();const n=N[id],v=VIG[n.vigencia];
+ const t=body(id),cut=t.length>420?t.slice(0,420).replace(/\s\S*$/,'')+'…':t;
+ const li=(e,otro,dir)=>`<li><a href="#art-${otro}" data-sel="${otro}">${art(otro)}${dir==='out'?inc(e):''}</a> <span class="tipo">· ${TIPO[e.tipo]}</span><br><span class="q">«${esc(e.frase)}»</span>${e.nota?`<br><span class="mut">${esc(e.nota)}</span>`:''}</li>`;
+ $('panel').innerHTML=`<h3>${art(id)}</h3><div class="sec">${esc(n.seccion)}</div>
+ <p style="margin:8px 0"><span class="vb" style="color:${v[1]}">${v[0]}</span></p>${n.nota?`<p class="mut" style="font-size:.88rem;margin:4px 0">${esc(n.nota)}</p>`:''}
+ <div class="txt">${esc(cut)}</div><a class="go" href="${artURL(id)}">Leer el artículo completo →</a>
+ <h4>Remite a</h4>${n.outs.length?`<ul>${n.outs.map(e=>li(e,e.a,'out')).join('')}</ul>`:'<p class="mut" style="font-size:.9rem">No nombra a ninguna otra disposición.</p>'}
+ <h4>Lo citan</h4>${n.ins.length?`<ul>${n.ins.map(e=>li(e,e.de,'in')).join('')}</ul>`:'<p class="mut" style="font-size:.9rem">Ninguna disposición lo nombra.</p>'}`;
+ if(push)history.replaceState(null,'','#art-'+id);
+ if(!nodeEls[id]&&vista==='red'&&!conAislados){conAislados=true;$('aislados').checked=true;render()}
+}
+function intro(){
+ $('panel').innerHTML=`<h3>Tocá un punto</h3><p class="mut" style="font-size:.92rem">Vas a ver el texto, a qué artículos remite y cuáles lo citan, con la frase exacta. Doble click abre el artículo.</p>
+ <p style="font-size:.92rem">Para empezar: <a href="#art-114" data-sel="114">Art. 114</a> (Consejo de la Magistratura), <a href="#art-75" data-sel="75">Art. 75</a> (atribuciones del Congreso) o <a href="#art-T12" data-sel="T12">Transitoria 12</a>.</p>`;
+}
+$('panel').addEventListener('click',ev=>{const a=ev.target.closest('[data-sel]');if(a){ev.preventDefault();select(a.dataset.sel)}});
+document.querySelectorAll('#vista button').forEach(b=>b.onclick=()=>{vista=b.dataset.v;document.querySelectorAll('#vista button').forEach(x=>x.classList.toggle('on',x===b));$('aislados').disabled=vista==='orden';render()});
+document.querySelectorAll('[data-t]').forEach(c=>c.onchange=()=>{c.checked?tipos.add(c.dataset.t):tipos.delete(c.dataset.t);render()});
+$('aislados').onchange=e=>{conAislados=e.target.checked;render()};
+svg.addEventListener('click',ev=>{if(ev.target===svg){sel=null;highlight();intro();history.replaceState(null,'',location.pathname)}});
+$('q').addEventListener('keydown',ev=>{if(ev.key!=='Enter')return;const q=ev.target.value.trim().toLowerCase().replace(/^(art(ículo|iculo)?\.?|transitoria)\s*/,m=>m.startsWith('t')?'t':'');
+ const id=ORD.find(i=>i.toLowerCase()===q.replace(/\s+/g,''))||ORD.find(i=>C[i].text.toLowerCase().includes(q));if(id)select(id)});
+
+// leyenda
+const dot=(fill,cls)=>`<svg width="14" height="14"><circle cx="7" cy="7" r="5.5" fill="${cls==='ago'?'none':fill}" stroke="${cls==='ago'?fill:cls==='parcial'?fill:'none'}" stroke-width="2" ${cls==='parcial'?'stroke-dasharray="3 2"':''}/></svg>`;
+const ln=d=>`<svg width="30" height="10"><line x1="1" y1="5" x2="29" y2="5" stroke="var(--edge)" stroke-width="2" ${d}/></svg>`;
+$('lg').innerHTML=Object.entries(VIG).map(([k,[t,c]])=>`<span>${dot(c,k==='agotada'?'ago':k==='parcial'?'parcial':'')}${t} (${R.nodos.filter(n=>n.vigencia===k).length})</span>`).join('')
+ +`<span>${ln('')}cita con número</span><span>${ln('stroke-dasharray="6 4"')}«Corresponde al…»</span><span>${ln('stroke-dasharray="1.5 3.5" stroke-linecap="round"')}sin número</span><span class="mut">Tamaño: cuántas veces lo citan</span>`;
+// tabla
+$('tbl').innerHTML=`<table><thead><tr><th>Desde</th><th>Hacia</th><th>Tipo</th><th>Frase</th></tr></thead><tbody>${R.aristas.map(e=>`<tr><td><a href="${artURL(e.de)}">${art(e.de)}</a></td><td><a href="${artURL(e.a)}">${art(e.a)}${inc(e)}</a></td><td class="tipo">${TIPO[e.tipo]}</td><td class="q">«${esc(e.frase)}»</td></tr>`).join('')}</tbody></table>`;
+$('foot').innerHTML=`Texto oficial: Constitución de la Nación Argentina, Ley 24.430 (InfoLEG). Remisiones generadas por <code>tools/referencias.py</code>; cada una es un teorema de Lean. Código en <a href="https://github.com/agustindelmonti/ArgenLEAN">GitHub</a>.`;
+
+render();
+const h=location.hash.match(/^#art-(.+)$/);
+if(h&&N[decodeURIComponent(h[1])])select(decodeURIComponent(h[1]),false);else intro();
+</script>
+</body>
+</html>
