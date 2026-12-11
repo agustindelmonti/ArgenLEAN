@@ -46,6 +46,7 @@ data["paginas"] = [s for s, _ in present]
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 sys.path.insert(0, str(ROOT / "tools"))
 from sol import sol  # noqa: E402
+from og import LAMINAS  # noqa: E402
 SOLITO = sol(icono=True)
 def nav(active):
     act = "como-funciona" if active == "estudiante" and "como-funciona" in dict(present) else active
@@ -62,16 +63,42 @@ _a, _m, _d = (int(x) for x in M["retrieved"][:10].split("-"))
 PIE = (f'<footer><p>Texto oficial de la Constitución Nacional (Ley 24.430), tomado de InfoLEG el {_d} de {MESES[_m-1]} de {_a}. '
        'No es una edición oficial ni asesoramiento legal.</p>'
        '<p><a href="como-funciona.html">Cómo funciona</a> · '
-       '<a href="https://github.com/agustindelmonti/ArgenLEAN">Código abierto</a> · '
+       '<a href="https://github.com/agustindelmonti/ArgenLEAN">Colaborá en GitHub</a> · '
        'Tipografías: Archivo y Alegreya.</p></footer>')
 dist = SITE / "dist"
 dist.mkdir(parents=True, exist_ok=True)
+# Vista previa al compartir (Open Graph y Twitter): título y descripción salen
+# del <title> y la meta description de cada página; la imagen, de site/og
+# (tools/og.py). Las URLs tienen que ser absolutas.
+URL = "https://argenlean.vercel.app"
+OG_IMG = {"estudiante": "como-funciona"}
+def og(slug, html):
+    t = re.search(r"<title>(.*?)</title>", html, re.S).group(1).strip()
+    d = re.search(r'<meta name="description" content="([^"]*)"', html).group(1)
+    img = OG_IMG.get(slug, slug)
+    if slug in LAMINAS:  # el titular de la imagen, sin marcas
+        t = re.sub(r"<[^>]+>", "", LAMINAS[slug][0]).replace("&nbsp;", " ")
+    elif slug != "index":
+        t = t.replace(" · ArgenLEAN", "")
+    if not (SITE / "og" / f"{img}.png").exists():
+        img = "index"
+    page = URL + "/" + ("" if slug == "index" else f"{slug}.html")
+    tags = (f'<link rel="canonical" href="{page}">'
+            f'<meta property="og:type" content="website"><meta property="og:site_name" content="ArgenLEAN">'
+            f'<meta property="og:locale" content="es_AR"><meta property="og:url" content="{page}">'
+            f'<meta property="og:title" content="{t}"><meta property="og:description" content="{d}">'
+            f'<meta property="og:image" content="{URL}/og/{img}.png"><meta property="og:image:width" content="1200">'
+            f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="ArgenLEAN: {t}">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t}">'
+            f'<meta name="twitter:description" content="{d}"><meta name="twitter:image" content="{URL}/og/{img}.png">')
+    return html.replace("</head>", tags + "\n</head>", 1)
 for slug, _ in present:
     tpl = (SITE / "pages" / f"{slug}.html").read_text()
     html = (tpl.replace("__CSS__", css).replace("__NAV__", nav(slug))
                .replace("__PAGE__", slug).replace("__PIE__", PIE)
                .replace("__SOL__", sol(sticker=True, clase="sol sticker")).replace("__SOLITO__", SOLITO)
                .replace("__DATA__", blob))
+    html = og(slug, html)
     (dist / f"{slug}.html").write_text(html)
     print(dist / f"{slug}.html", len(html.encode()), "bytes")
 print(len(present), "páginas,", data["teoremas"], "teoremas")
@@ -81,6 +108,9 @@ import shutil
 for f in (SITE / "estudiante.js", SITE / "libro.js", ROOT / "data" / "lean.json"):
     if f.exists():
         shutil.copy(f, dist / f.name)
+(dist / "og").mkdir(exist_ok=True)
+for f in (SITE / "og").glob("*.png"):
+    shutil.copy(f, dist / "og" / f.name)
 # Tipografías autoalojadas (SIL OFL).
 (dist / "fonts").mkdir(exist_ok=True)
 for f in (SITE / "fonts").glob("*"):

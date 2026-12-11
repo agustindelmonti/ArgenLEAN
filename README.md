@@ -69,6 +69,7 @@ bash tools/audit.sh            # sin sorry / native_decide; solo axiomas estánd
 python3 tools/export.py        # estadísticas
 python3 tools/lean_index.py    # data/lean.json: teoremas por artículo para el modo estudiante
 python3 tools/build_site.py    # site/dist/*.html (una por página de site/pages/)
+python3 tools/og.py            # site/og/*.png: imágenes para compartir (requiere Playwright)
 ```
 
 Para regenerar desde la fuente: `python3 tools/fetch.py && python3 tools/parse.py && python3 tools/gen_lean.py && python3 tools/hallazgos.py`.
@@ -76,6 +77,10 @@ Para regenerar desde la fuente: `python3 tools/fetch.py && python3 tools/parse.p
 ## Límites
 
 Es un modelo de la letra. No sabe de jurisprudencia, de práctica parlamentaria ni de cómo se resuelven en los hechos los choques que encuentra. Los hallazgos marcados **Lean** son teoremas; los marcados **Leído** tienen la cita verificada pero la lectura jurídica o histórica no fue revisada por abogados. El historial de reformas (1853 → 1860 → 1866 → 1898 → 1957 → 1994) todavía no está modelado. No es una edición oficial ni asesoramiento legal.
+
+## Colaborar
+
+Issues y PRs bienvenidos: correcciones de lectura, erratas, modelos nuevos o mejoras del sitio. Ver [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Fuentes y licencia
 
