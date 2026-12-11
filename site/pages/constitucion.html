@@ -5,73 +5,143 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Constitución, artículo por artículo · ArgenLEAN</title>
 <meta name="description" content="El texto oficial de la Constitución Nacional (1994) para leer y buscar artículo por artículo, con lo que sigue vigente, lo agotado, lo repetido y las erratas marcados.">
+<!-- impeccable-disable repeating-stripes-gradient: cantos de hojas del libro, representan el grosor de páginas leídas y por leer -->
 <style>__CSS__</style>
-<style>
-.nv{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
-@media (max-width:820px){.nv{grid-template-columns:1fr}.nv-side{position:static!important;max-height:none!important;order:2;border-top:1px solid var(--line);padding-top:12px}}
-.nv-side{position:sticky;top:56px;max-height:calc(100vh - 72px);overflow:auto;font-size:.9rem;padding-right:6px}
-.nv-side details{margin:0 0 6px}.nv-side summary{cursor:pointer;color:var(--mut);font-weight:600;font-size:.82rem;padding:4px 0;list-style:none}
-.nv-side summary::-webkit-details-marker{display:none}.nv-side summary::before{content:"▸ ";}.nv-side details[open]>summary::before{content:"▾ "}
-.nv-side ul{list-style:none;margin:2px 0 6px;padding:0 0 0 10px;display:flex;flex-wrap:wrap;gap:3px}
-.nv-side li a{display:inline-flex;align-items:center;gap:3px;min-width:2.4em;justify-content:center;padding:1px 6px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--fg);background:var(--card);font-variant-numeric:tabular-nums}
-.nv-side li a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
-.nv-side li a i,.dot{display:inline-block;width:6px;height:6px;border-radius:50%}
-.v-vigente{background:var(--lean)}.v-parcial{background:var(--read)}.v-agotada{background:var(--dead)}.v-incumplida{background:#8a5cc7}
-.nv-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
-.nv-top input[type=search]{flex:1;min-width:220px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)}
-.nv-top select{font:inherit;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)}
-.nv-res{color:var(--mut);font-size:.9rem;margin:0 0 10px}
-.hit{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 16px;margin:0 0 10px}
-.hit h4{margin:0 0 4px;font-size:1rem}.hit h4 a{text-decoration:none}.hit .snip{font-family:Georgia,"Times New Roman",serif;font-size:.95rem;margin:4px 0 0}
-.hit .meta{font-size:.8rem;color:var(--mut)}
-.ar{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:22px 26px}
-.ar .crumb{font-size:.82rem;color:var(--mut)}.ar h1{font-size:1.8rem;margin:.15em 0 .3em}
-.texto{font-family:Georgia,"Times New Roman",serif;font-size:1.06rem;line-height:1.7;white-space:pre-line;max-width:72ch;margin:14px 0}
-.texto mark,.leyenda mark{background:none;color:inherit;border-radius:3px;padding:0 1px;cursor:help}
-mark.m-muerto{background:color-mix(in srgb,var(--dead) 14%,transparent);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--dead) 55%,transparent)}
-mark.m-repetido{background:color-mix(in srgb,var(--acc) 14%,transparent);border-bottom:2px dotted var(--acc)}
-mark.m-errata{background:color-mix(in srgb,#e0a000 30%,transparent);outline:1px dashed #b07800}
-mark.m-mayoria{border-bottom:2px solid var(--lean)}
-mark.m-lectura{border-bottom:2px dashed var(--read)}
-mark.m-busca{background:#ffe066;color:#000}
-.texto a.ref{text-decoration:underline;text-decoration-thickness:1px}
-.vig{display:flex;gap:10px;align-items:flex-start;border-radius:10px;padding:10px 14px;margin:8px 0 0;background:var(--soft);font-size:.92rem}
-.vig b{white-space:nowrap}
-.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;color:var(--mut);margin:6px 0 0}
-.leyenda span{display:inline-flex;gap:5px;align-items:center}.leyenda mark{font-family:Georgia,serif;padding:0 4px}
-.pan{margin:22px 0 0}.pan h3{font-size:1rem;margin:0 0 8px}
-.pan ul{margin:0;padding-left:18px}.pan li{margin:0 0 6px}
-.pan .q{font-family:Georgia,serif}
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
-.tools a,.tools button{font:inherit;font-size:.88rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);text-decoration:none;cursor:pointer}
-.pn{display:flex;justify-content:space-between;gap:10px;margin:16px 0 0;font-size:.92rem}
-.lean-slot{margin:22px 0 0}
-kbd{font-size:.78rem;border:1px solid var(--line);border-radius:4px;padding:0 4px;background:var(--soft)}
+<style>main{max-width:1240px}
+.cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px;margin:0 0 22px}
+.cab h1{margin:0}.cab p{margin:.4em 0 0;color:var(--tinta-2)}
+.nv{display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px;align-items:start}
+@media (max-width:900px){.nv{grid-template-columns:1fr}.nv-side{position:static!important;max-height:none!important;order:2;border-top:1px solid var(--linea);padding-top:16px}}
+.nv-side{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto;font-size:.9rem;padding-right:8px;scrollbar-width:thin;scrollbar-color:var(--linea-2) transparent}
+.nv-side details{margin:0 0 4px;border-bottom:1px solid var(--linea);padding-bottom:4px}
+.nv-side summary{cursor:pointer;color:var(--tinta);font-weight:650;font-size:.8rem;padding:7px 0;list-style:none;display:flex;gap:8px;align-items:baseline}
+.nv-side summary::-webkit-details-marker{display:none}
+.nv-side summary::before{content:"";flex:none;width:7px;height:7px;border-right:1.5px solid var(--tinta-2);border-bottom:1.5px solid var(--tinta-2);rotate:-45deg;translate:0 -1px;transition:rotate .2s}
+.nv-side details[open]>summary::before{rotate:45deg}
+.nv-side ul{list-style:none;margin:2px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+.nv-side li a{display:inline-flex;align-items:center;gap:4px;min-width:2.5em;justify-content:center;padding:3px 6px;border:1px solid var(--linea);border-radius:4px;text-decoration:none;color:var(--tinta);background:var(--hoja);font-size:.84rem}
+.nv-side li a:hover{border-color:var(--celeste-osc)}
+.nv-side li a.on{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.nv-side li a i,.dot{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none}
+.v-vigente{background:var(--celeste-osc)}.v-parcial{box-shadow:inset 0 0 0 1.5px var(--lacre)}.v-agotada{background:var(--lacre)}.v-incumplida{background:var(--sol)}
+.nv-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.nv-top input[type=search]{flex:1;min-width:220px;width:auto}
+.nv-top select{width:auto}
+.nv-res{color:var(--tinta-2);font-size:.92rem;margin:0 0 12px}
+.hit{border-bottom:1px solid var(--linea);padding:14px 2px}
+.hit h3{margin:0 0 2px;font-size:1.02rem;font-weight:650;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.hit h3 a{text-decoration:none}.hit h3 a:hover{text-decoration:underline}
+.hit .snip{font-family:var(--letra);font-size:1.02rem;margin:4px 0 0;color:var(--tinta);max-width:62ch}
+.hit .meta{font-size:.8rem;color:var(--tinta-2);font-weight:500}
+.hit.ir{border:1.5px solid var(--tinta);border-radius:var(--r);padding:12px 16px;margin-bottom:8px}
+
+/* ---------- el libro ---------- */
+.libro{position:relative;padding:12px;background:var(--celeste);border-radius:10px;box-shadow:0 2px 0 #4f86b8,0 30px 50px -28px rgb(19 41 75/.6);margin:0 0 18px}
+.libro::before,.libro::after{content:"";position:absolute;top:16px;bottom:10px;width:var(--g,6px);background:repeating-linear-gradient(90deg,var(--hoja) 0 1px,var(--linea-2) 1px 2px);border-radius:2px}
+.libro::before{left:6px;width:var(--gi,6px)}.libro::after{right:6px;width:var(--gd,6px)}
+.spread{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--hoja);border-radius:3px;perspective:2400px;min-height:520px;z-index:1}
+.spread::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:80px;translate:-50% 0;background:linear-gradient(90deg,transparent,rgb(19 41 75/.07) 40%,rgb(19 41 75/.16) 50%,rgb(19 41 75/.07) 60%,transparent);pointer-events:none;z-index:4}
+.pag{position:relative;padding:40px 44px 56px;min-width:0;background:var(--hoja)}
+.pag.izq{border-radius:3px 0 0 3px}.pag.der{border-radius:0 3px 3px 0}
+.folio{position:absolute;bottom:18px;font:600 .74rem var(--ui);letter-spacing:.12em;color:var(--tinta-2)}
+.izq .folio{left:44px}.der .folio{right:44px}
+.sec-rot{font:650 .74rem/1.35 var(--ui);font-stretch:108%;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);max-width:38ch}
+.rot{font:600 1rem var(--ui);color:var(--tinta-2);margin:26px 0 0}
+.numero{font:850 clamp(4rem,9vw,7.2rem)/.86 var(--ui);font-stretch:122%;letter-spacing:-.05em;color:var(--tinta);margin:4px 0 22px}
+.numero.largo{font-size:clamp(2.4rem,4.6vw,3.6rem);letter-spacing:-.03em}
+.numero sup{font-size:.4em;vertical-align:.95em;letter-spacing:0;margin-left:.04em}
+.vig{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:var(--r);background:var(--celeste-claro);font-size:.93rem;line-height:1.45}
+.vig .dot{margin-top:6px}
+.vig.v-agotada-bg{background:var(--lacre-claro)}.vig.v-parcial-bg{background:var(--lacre-claro)}.vig.v-incumplida-bg{background:var(--sol-claro)}
+.texto{font-family:var(--letra);font-size:1.16rem;line-height:1.68;white-space:pre-line;max-width:62ch;margin:0;hyphens:auto;-webkit-hyphens:auto}
+.texto .enc{font:700 .78em var(--ui);font-stretch:110%;letter-spacing:.04em;text-transform:uppercase;color:var(--celeste-osc);margin-right:.2em}
+.texto.tachada{color:var(--tinta-2)}
+.texto mark,.leyenda mark{background:none;color:inherit;border-radius:2px;padding:0 1px;cursor:help}
+mark.m-muerto{background:var(--lacre-claro);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--lacre) 70%,transparent);text-decoration-thickness:1.5px}
+mark.m-repetido{border-bottom:2px dotted var(--celeste-osc)}
+mark.m-errata{background:var(--sol-claro);outline:1.5px dashed var(--sol-osc);outline-offset:1px}
+mark.m-mayoria{border-bottom:2px solid var(--celeste-osc)}
+mark.m-lectura{border-bottom:2px dashed var(--sol-osc)}
+mark.m-busca{background:var(--sol);color:#13294B}
+.texto a.ref{color:var(--celeste-osc)}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;color:var(--tinta-2);margin:22px 0 0;padding-top:12px;border-top:1px solid var(--linea)}
+.leyenda span{display:inline-flex;gap:5px;align-items:center}.leyenda mark{font-family:var(--letra);font-size:.95rem;padding:0 4px}
+.pan{margin:26px 0 0}.pan h3{font-size:.78rem;font-stretch:108%;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2);margin:0 0 8px}
+.pan ul{margin:0;padding:0;list-style:none}.pan li{margin:0 0 10px;font-size:.94rem;line-height:1.5}
+.pan .q{font-size:1.02rem}.pan p{font-size:.94rem;margin:0}
+/* hoja que gira */
+.hoja-gira{position:absolute;top:0;bottom:0;width:50%;transform-style:preserve-3d;z-index:6;pointer-events:none;will-change:transform}
+.hoja-gira.fw{left:50%;transform-origin:0 50%}.hoja-gira.bw{left:0;transform-origin:100% 50%}
+.hoja-gira>.cara{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.hoja-gira>.dorso{transform:rotateY(180deg)}
+.hoja-gira .sombra{position:absolute;inset:0;pointer-events:none;opacity:0}
+.hoja-gira.fw>.frente .sombra{background:linear-gradient(90deg,rgb(19 41 75/.0),rgb(19 41 75/.35))}
+.hoja-gira.fw>.dorso .sombra{background:linear-gradient(270deg,rgb(19 41 75/.0),rgb(19 41 75/.3))}
+.hoja-gira.bw>.frente .sombra{background:linear-gradient(270deg,rgb(19 41 75/.0),rgb(19 41 75/.35))}
+.hoja-gira.bw>.dorso .sombra{background:linear-gradient(90deg,rgb(19 41 75/.0),rgb(19 41 75/.3))}
+.hoja-gira.una{width:100%;left:0}
+/* controles del libro */
+.lctl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;margin:0 0 6px}
+.lctl button{font:650 .92rem var(--ui);display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1.5px solid var(--tinta);border-radius:var(--r);background:var(--hoja);color:var(--tinta);cursor:pointer;max-width:240px}
+.lctl button:hover:not(:disabled){background:var(--tinta);color:var(--papel)}
+.lctl button:disabled{opacity:.35;cursor:default}
+.lctl button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lctl button svg{width:18px;height:18px;flex:none}
+.pos{display:flex;flex-direction:column;gap:4px;font-size:.82rem;color:var(--tinta-2);text-align:center}
+.pos input{width:100%;accent-color:var(--celeste-osc)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.tools a,.tools button{font:600 .86rem var(--ui);padding:8px 12px;border:1px solid var(--linea-2);border-radius:var(--r);background:var(--hoja);color:var(--tinta);text-decoration:none;cursor:pointer}
+.tools a:hover,.tools button:hover{border-color:var(--tinta)}
+.atajos{font-size:.82rem;color:var(--tinta-2);margin:10px 0 0}
+@media (max-width:900px){
+ .libro{padding:8px}.libro::before,.libro::after{display:none}
+ .spread{grid-template-columns:1fr;min-height:0}.spread::after{display:none}
+ .pag{padding:26px 22px 44px}.pag.izq{padding-bottom:0}.pag.der{padding-top:20px}
+ .izq .folio{display:none}.der .folio{right:22px}
+ .pag.izq .notas{display:none}.pag.der .notas-m{display:block}
+ .numero{margin-bottom:14px}
+ .lctl{grid-template-columns:1fr 1fr}.pos{grid-column:1/-1;grid-row:1}
+ .lctl button{max-width:none;justify-content:center}
+}
+.notas-m{display:none}
+#view{overflow-anchor:none}
+.portadilla{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:center;padding:8px 0 28px;margin-bottom:8px;border-bottom:1px solid var(--linea)}
+.portadilla h2{margin:0 0 .3em;font-size:1.5rem}.portadilla p{margin:0 0 16px;color:var(--tinta-2)}
+.tapa-libro{position:relative;width:200px;aspect-ratio:.72;border:0;padding:0;background:var(--hoja);border-radius:4px 10px 10px 4px;cursor:pointer;perspective:900px;box-shadow:0 1px 0 var(--linea-2),3px 3px 0 -1px var(--hoja),3px 3px 0 0 var(--linea-2),0 22px 30px -16px rgb(19 41 75/.55)}
+.tapa-cara{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:18px 16px;text-align:left;color:#13294B;border-radius:4px 10px 10px 4px;transform-origin:0 50%;background:linear-gradient(90deg,rgb(19 41 75/.25) 0 3px,transparent 3px 12px),linear-gradient(var(--celeste) 0 33.3%,#fff 33.3% 66.6%,var(--celeste) 66.6%);box-shadow:inset 0 0 0 1px rgb(19 41 75/.15);transition:transform .4s var(--salida);backface-visibility:hidden}
+.tapa-libro:hover .tapa-cara{transform:rotateY(-14deg)}
+.tapa-sol{position:absolute;top:50%;left:50%;width:64px;height:64px;translate:-50% -50%}.tapa-sol svg{width:100%;height:100%}
+.tapa-cara b{font:800 .95rem/1.1 var(--ui);font-stretch:115%;position:relative}
+.tapa-cara small{font:600 .74rem/1.3 var(--ui);letter-spacing:.04em;color:#13294B;position:relative}
+@media (max-width:600px){.portadilla{grid-template-columns:120px minmax(0,1fr);gap:18px}.tapa-libro{width:120px}.tapa-cara b{font-size:.72rem}.tapa-cara small{display:none}.tapa-sol{width:44px;height:44px}.portadilla h2{font-size:1.2rem}}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
 </head>
 <body>
 __NAV__
 <main>
-<p class="mut" style="margin-top:0">Constitución de la Nación Argentina · texto oficial de 1994 (Ley 24.430)</p>
-<h1 style="margin-bottom:.2em">La Constitución, artículo por artículo</h1>
-<p class="mut" style="margin-top:0">El texto oficial completo. Cada artículo muestra si sigue vigente, qué partes ya no rigen, qué frases se repiten en otros artículos y las erratas del texto. Buscá una palabra o elegí un artículo. Atajos: <kbd>/</kbd> buscar, <kbd>←</kbd> <kbd>→</kbd> artículo anterior y siguiente.</p>
+<div class="cab">
+ <div><h1>La Constitución</h1>
+ <p>El texto oficial completo, artículo por artículo, con lo que sigue vigente y lo que ya no rige.</p></div>
+</div>
 <div class="nv">
   <aside class="nv-side" id="side"></aside>
   <section>
     <div class="nv-top">
-      <input type="search" id="q" placeholder="Buscar: «jurados», «estado de sitio», «art 75»…" autocomplete="off">
-      <select id="fv" title="Filtrar por vigencia">
+      <input type="search" id="q" placeholder="Buscá una palabra o un número: jurados, estado de sitio, 75…" autocomplete="off" aria-label="Buscar en la Constitución">
+      <select id="fv" aria-label="Filtrar por vigencia">
         <option value="">Toda la Constitución</option>
         <option value="vigente">Vigentes</option>
         <option value="parcial">Con partes que ya no rigen</option>
         <option value="agotada">Agotadas</option>
         <option value="incumplida">Incumplidas</option>
-        <option value="hallazgos">Con hallazgos</option>
+        <option value="hallazgos">Con algo para señalar</option>
       </select>
     </div>
     <div id="view"></div>
   </section>
 </div>
+__PIE__
 </main>
 <script id="data" type="application/json">__DATA__</script>
 <script>
@@ -131,6 +201,7 @@ function rangos(d,qn){const R=[],t=d.text;
  (HX[d.id]?.mayorias||[]).forEach(m=>put(m.cita,'mayoria',{title:`Mayoría especial: ${m.que}. Base: ${m.base}.`}));
  (HX[d.id]?.citas||[]).filter(c=>c.nivel==='Leído').forEach(c=>put(c.cita,'lectura',{title:c.nota}));
  refsDe(d).forEach(r=>R.push({s:r.start,e:r.end,kind:'ref',id:r.id}));
+ const enc=d.id.startsWith('T')?t.match(/^\S+\./):t.match(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?/);if(enc&&!qn)R.push({s:0,e:enc[0].length,kind:'enc'});
  if(qn)hits(d,qn).forEach(k=>R.push({s:k,e:k+qn.length,kind:'busca'}));
  return R}
 function pintar(t,R){
@@ -140,8 +211,8 @@ function pintar(t,R){
   if(r.e>top.e)continue; // solapamiento parcial: se descarta
   r.kids=[];top.kids.push(r);stack.push(r)}
  const html=(n)=>{let o='',p=n.s;for(const k of n.kids){o+=esc(t.slice(p,k.s))+open(k)+html(k)+close(k);p=k.e}return o+esc(t.slice(p,n.e))};
- const open=k=>k.kind==='ref'?`<a class="ref" href="${href(k.id)}" title="Ir a ${nombre(k.id)}">`:`<mark class="m-${k.kind}"${k.attrs?.title?` title="${esc(k.attrs.title)}"`:''}>`;
- const close=k=>k.kind==='ref'?'</a>':'</mark>';
+ const open=k=>k.kind==='enc'?'<span class="enc">':k.kind==='ref'?`<a class="ref" href="${href(k.id)}" title="Ir a ${nombre(k.id)}">`:`<mark class="m-${k.kind}"${k.attrs?.title?` title="${esc(k.attrs.title)}"`:''}>`;
+ const close=k=>k.kind==='ref'?'</a>':k.kind==='enc'?'</span>':'</mark>';
  return html(root)}
 
 // ---------- índice lateral ----------
@@ -157,15 +228,19 @@ const pasa=(d,fv)=>!fv||(fv==='hallazgos'?conHallazgos(d):vig(d)===fv);
 // ---------- vistas ----------
 function snippet(d,k,len){const a=Math.max(0,k-70),b=Math.min(d.text.length,k+len+90);
  return (a?'…':'')+pintar(d.text.slice(a,b),[{s:k-a,e:k-a+len,kind:'busca'}])+(b<d.text.length?'…':'')}
+const TAPA=`<div class="portadilla"><button class="tapa-libro" id="tapa" aria-label="Abrir el libro en el Preámbulo"><span class="tapa-cara"><span class="tapa-sol">__SOLITO__</span><b>Constitución de la Nación Argentina</b><small>Texto oficial · 1853, reformada en 1994</small></span></button>
+ <div><h2>Empezá por el principio</h2><p>Abrí el libro y pasá las hojas: cada artículo en su página, con lo que ya no rige tachado y las erratas marcadas.</p><a class="btn" href="#art-Preambulo">Abrir en el Preámbulo</a></div></div>`;
+function abrirTapa(){const t=$('tapa');if(reduce.matches){location.hash='art-Preambulo';return}
+ t.classList.add('abriendo');t.querySelector('.tapa-cara').animate([{transform:'rotateY(0)'},{transform:'rotateY(-165deg)'}],{duration:650,easing:'cubic-bezier(.45,.05,.25,1)',fill:'forwards'}).onfinish=()=>{location.hash='art-Preambulo'}}
 function vistaLista(q){const fv=$('fv').value,qn=norm(q.trim());
  let L=C.filter(d=>pasa(d,fv));let H2=[];
  const directo=q.trim().match(/^(?:art(?:[íi]culo|\.)?\s*)?(\d{1,3})(?:\s*bis)?$/i)||q.trim().match(/^(?:transitoria|t)\s*(\d{1,2})$/i);
- let ir='';if(directo){const id=/^(transitoria|t)/i.test(q.trim())?'T'+directo[1]:directo[1]+(/bis/i.test(q)?'bis':'');if(byId[id])ir=`<div class="hit"><h4><a href="${href(id)}">Ir a ${esc(byId[id].title)} →</a></h4></div>`}
+ let ir='';if(directo){const id=/^(transitoria|t)/i.test(q.trim())?'T'+directo[1]:directo[1]+(/bis/i.test(q)?'bis':'');if(byId[id])ir=`<div class="hit"><h3><a href="${href(id)}">Ir a ${esc(byId[id].title)} →</a></h3></div>`}
  if(qn){L=L.map(d=>({d,h:hits(d,qn)})).filter(x=>x.h.length);const tot=L.reduce((a,x)=>a+x.h.length,0);
-  $('view').innerHTML=ir+`<p class="nv-res">${tot} coincidencia${tot===1?'':'s'} en ${L.length} disposicion${L.length===1?'':'es'}.</p>`+L.map(({d,h})=>`<div class="hit"><h4><a href="${href(d.id)}${'?q='+encodeURIComponent(q.trim())}" data-id="${d.id}">${esc(d.title)}</a> <span class="meta">· ${h.length} vez${h.length===1?'':'es'}</span></h4><div class="meta">${esc(d.seccion)}</div><div class="snip">${snippet(d,h[0],qn.length)}</div></div>`).join('');
+  $('view').innerHTML=ir+`<p class="nv-res">${tot} coincidencia${tot===1?'':'s'} en ${L.length} disposicion${L.length===1?'':'es'}.</p>`+L.map(({d,h})=>`<div class="hit"><h3><a href="${href(d.id)}${'?q='+encodeURIComponent(q.trim())}" data-id="${d.id}">${esc(d.title)}</a> <span class="meta">· ${h.length} vez${h.length===1?'':'es'}</span></h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${snippet(d,h[0],qn.length)}</div></div>`).join('');
  }else{
-  $('view').innerHTML=`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}. Elegí una en el índice o buscá una palabra.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h4><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h4><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
- side(null)}
+  $('view').innerHTML=(fv?'':TAPA)+`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}. Elegí una en el índice, buscá una palabra o abrí el libro.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h3><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h3><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
+ side(null);const tp=$('tapa');if(tp){tp.onclick=abrirTapa;tp.closest('.portadilla').querySelector('.btn').onclick=e=>{e.preventDefault();abrirTapa()}}}
 
 function panel(d){const h=HX[d.id]||{},o=[];
  if(h.muerto)o.push(`<div class="pan"><h3>Partes que ya no rigen</h3><ul>${h.muerto.map(f=>`<li><span class="q">«${esc(f.cita.length>160?f.cita.slice(0,160)+'…':f.cita)}»</span><br>${esc(f.motivo)} <span class="mut">(desde ${esc(f.desde)})</span></li>`).join('')}</ul></div>`);
@@ -173,39 +248,95 @@ function panel(d){const h=HX[d.id]||{},o=[];
  if(h.erratas)o.push(`<div class="pan"><h3>Erratas</h3><ul>${h.erratas.map(e=>`<li>Dice <code>${esc(e.dice).replace(/\n/g,'⏎')}</code> y debería decir <code>${esc(e.deberia).replace(/\n/g,'⏎')}</code><br>${esc(e.nota)}</li>`).join('')}</ul></div>`);
  if(h.redundancias)o.push(`<div class="pan"><h3>Frases repetidas en otros artículos</h3><ul>${h.redundancias.map(r=>`<li><span class="q">«${esc(r.cita)}»</span> también en ${r.ids.filter(x=>x!==d.id).map(link).join(', ')}. ${esc(r.nota)}</li>`).join('')}</ul></div>`);
  if(h.mayorias)o.push(`<div class="pan"><h3>Mayorías especiales</h3><ul>${h.mayorias.map(m=>`<li>${esc(m.que)}: <span class="q">«${esc(m.cita)}»</span> <span class="mut">(base: ${esc(m.base)})</span></li>`).join('')}</ul></div>`);
- if(h.citas){const c=h.citas.filter(c=>c.nivel==='Leído');if(c.length)o.push(`<div class="pan"><h3>Lecturas</h3><ul>${c.map(c=>`<li><span class="q">«${esc(c.cita)}»</span>: ${esc(c.nota)}</li>`).join('')}</ul><p class="mut" style="font-size:.85rem">La cita está verificada por Lean; la interpretación no fue revisada por abogados.</p></div>`)}
+ if(h.citas){const c=h.citas.filter(c=>c.nivel==='Leído');if(c.length)o.push(`<div class="pan"><h3>Interpretaciones</h3><ul>${c.map(c=>`<li><span class="q">«${esc(c.cita)}»</span>: ${esc(c.nota)}</li>`).join('')}</ul><p class="mut">La cita es exacta; la interpretación es nuestra y no fue revisada por abogados.</p></div>`)}
  if(h.apariciones)o.push(`<div class="pan"><h3>Palabras que aparecen en pocos artículos</h3><ul>${h.apariciones.map(a=>`<li><span class="q">«${esc(a.frase)}»</span> aparece en ${a.ids.map(i=>i===d.id?`<b>${nombre(i)}</b>`:link(i)).join(', ')}. ${esc(a.nota)}</li>`).join('')}</ul></div>`);
  const ca=ord(CITA[d.id]),cb=ord(CITADO[d.id]);
  if(ca.length||cb.length)o.push(`<div class="pan"><h3>Relación con otros artículos</h3><ul>${ca.length?`<li>Menciona a ${ca.map(link).join(', ')}.</li>`:''}${cb.length?`<li>Lo mencionan ${cb.map(link).join(', ')}.</li>`:''}</ul></div>`);
  return o.join('')}
 
-function vistaArticulo(id,q){const d=byId[id];if(!d)return vistaLista('');const v=vig(d),qn=q?norm(q):'';
- const prev=C[d.i-1],next=C[d.i+1];const R=rangos(d,qn);const kinds=new Set(R.map(r=>r.kind));
- const ley=[['muerto','Ya no rige'],['repetido','Repetido en otro artículo'],['errata','Errata'],['mayoria','Mayoría especial'],['lectura','Ambigüedad'],['busca','Tu búsqueda']].filter(([k])=>kinds.has(k));
- const tachada=v==='agotada'||v==='incumplida';
- $('view').innerHTML=`<article class="ar">
-  <div class="crumb">${esc(d.seccion)}</div>
-  <h1>${esc(d.title)}</h1>
-  <div class="vig"><i class="dot v-${v}" style="margin-top:7px"></i><div><b>${VIG[v][0]}.</b> ${VIG[v][1]}</div></div>
-  <div class="texto"${tachada?' style="color:var(--mut)"':''}>${pintar(d.text,R)}</div>
-  ${ley.length?`<div class="leyenda">${ley.map(([k,t])=>`<span><mark class="m-${k}" style="font-family:inherit">${t}</mark></span>`).join('')}<span>Pasá el cursor sobre lo marcado para ver la explicación.</span></div>`:''}
-  ${panel(d)}
-  <section class="lean-slot" data-lean-for="${esc(d.id)}"></section>
-  <div class="tools"><button id="copiar">Copiar enlace</button><button id="copiartxt">Copiar texto</button>${(D.paginas||[]).includes('grafo')?`<a href="grafo.html#art-${encodeURIComponent(d.id)}">Ver en el grafo</a>`:''}${q?`<a href="#q=${encodeURIComponent(q)}">← Volver a la búsqueda</a>`:''}</div>
-  <div class="pn"><span>${prev?`<a href="${href(prev.id)}">← ${esc(prev.title)}</a>`:''}</span><span>${next?`<a href="${href(next.id)}">${esc(next.title)} →</a>`:''}</span></div>
- </article>`;
+// ---------- el libro: un artículo por pliego ----------
+const flechaI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
+const flechaD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+function grande(d){
+ if(d.id==='Preambulo')return {rot:'',num:'Preámbulo',largo:true};
+ if(d.id.startsWith('T'))return {rot:'Disposición transitoria',num:d.id.slice(1)+'<sup>a</sup>'};
+ return {rot:'Artículo',num:d.id.replace('bis','<span style="font-size:.45em;letter-spacing:0"> bis</span>')}}
+function paginas(d,q){const v=vig(d),qn=q?norm(q):'';const R=rangos(d,qn);const kinds=new Set(R.map(r=>r.kind));
+ const ley=[['muerto','Ya no rige'],['repetido','Repetido en otro artículo'],['errata','Errata'],['mayoria','Mayoría especial'],['lectura','Admite más de una lectura'],['busca','Tu búsqueda']].filter(([k])=>kinds.has(k));
+ const g=grande(d),notas=panel(d);
+ const izq=`<div class="sec-rot">${esc(rotulo(d.seccion))}</div>
+  ${g.rot?`<div class="rot">${g.rot}</div>`:'<div class="rot">&nbsp;</div>'}
+  <div class="numero${g.largo?' largo':''}">${g.num}</div>
+  <div class="vig ${v}-bg v-${v}-bg"><i class="dot v-${v}"></i><div><b>${VIG[v][0]}.</b> ${VIG[v][1]}</div></div>
+  <div class="notas">${notas}</div>
+  <span class="folio">${d.i*2+1}</span>`;
+ const der=`<h2 class="sr">${esc(d.title)}</h2><p class="texto${v==='agotada'||v==='incumplida'?' tachada':''}">${pintar(d.text,R)}</p>
+  ${ley.length?`<div class="leyenda">${ley.map(([k,t])=>`<span><mark class="m-${k}">${t}</mark></span>`).join('')}<span>Tocá lo marcado para ver la explicación.</span></div>`:''}
+  <div class="notas-m">${notas}</div>
+  <span class="folio">${d.i*2+2}</span>`;
+ return {izq,der}}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const angosto=matchMedia('(max-width: 900px)');
+let girando=null;
+function girar(spread,dir,nuevas){
+ const I=spread.querySelector('.pag.izq'),Dr=spread.querySelector('.pag.der');
+ if(girando){girando.finish()}
+ if(!dir||reduce.matches||!I){I.innerHTML=nuevas.izq;Dr.innerHTML=nuevas.der;return}
+ const viejas={izq:I.innerHTML,der:Dr.innerHTML};const h0=spread.offsetHeight;
+ const hoja=document.createElement('div');const una=angosto.matches;
+ hoja.className='hoja-gira '+(dir>0?'fw':'bw')+(una?' una':'');
+ const cara=(cls,lado,html)=>`<div class="cara ${cls}"><div class="pag ${lado}" style="height:100%">${html}</div><div class="sombra"></div></div>`;
+ if(una){hoja.innerHTML=cara('frente','izq',viejas.izq+viejas.der.replace(/class="notas-m"/,'class="notas-m" style="display:block"'))+'<div class="cara dorso" style="background:var(--hoja)"></div>';
+  I.innerHTML=nuevas.izq;Dr.innerHTML=nuevas.der;hoja.style.transformOrigin=dir>0?'0 50%':'100% 50%'}
+ else if(dir>0){hoja.innerHTML=cara('frente','der',viejas.der)+cara('dorso','izq',nuevas.izq);Dr.innerHTML=nuevas.der}
+ else{hoja.innerHTML=cara('frente','izq',viejas.izq)+cara('dorso','der',nuevas.der);I.innerHTML=nuevas.izq}
+ spread.style.minHeight=Math.max(h0,spread.offsetHeight)+'px';
+ spread.appendChild(hoja);
+ const fin=dir>0?-180:180,dur=una?620:780;
+ const a=hoja.animate([{transform:'rotateY(0deg)'},{transform:`rotateY(${fin*.5}deg)`,offset:.5},{transform:`rotateY(${fin}deg)`}],{duration:dur,easing:'cubic-bezier(.45,.05,.25,1)'});
+ hoja.querySelectorAll('.sombra').forEach((s,k)=>s.animate(k===0?[{opacity:0},{opacity:1}]:[{opacity:1},{opacity:0}],{duration:dur/2,delay:k?dur/2:0,fill:'both',easing:'ease-in-out'}));
+ girando=a;
+ a.onfinish=()=>{if(!una){if(dir>0)I.innerHTML=nuevas.izq;else Dr.innerHTML=nuevas.der}hoja.remove();spread.style.minHeight='';girando=null}}
+
+function vistaArticulo(id,q,dir){const d=byId[id];if(!d)return vistaLista('');
+ const prev=C[d.i-1],next=C[d.i+1],n=C.length;
+ let libro=$('view').querySelector('.libro');
+ if(!libro){dir=0;$('view').innerHTML=`<div class="libro" id="libro"><div class="spread" aria-live="polite"><div class="pag izq"></div><div class="pag der"></div></div></div>
+  <div class="lctl"><button id="ant">${flechaI}<span></span></button><label class="pos"><span id="pos-t"></span><input type="range" id="pos" min="0" max="${n-1}" step="1" aria-label="Ir a una disposición"></label><button id="sig"><span></span>${flechaD}</button></div>
+  <div class="tools"><button id="copiar">Copiar enlace</button><button id="copiartxt">Copiar texto</button><a id="engrafo" hidden>Ver en el mapa de remisiones</a><a id="volver" hidden>Volver a la búsqueda</a></div>
+  <p class="atajos">Atajos: <kbd>←</kbd> <kbd>→</kbd> para pasar de hoja, <kbd>/</kbd> para buscar. En el celular, deslizá.</p>`;
+  libro=$('view').querySelector('.libro');
+  $('ant').onclick=()=>{const c=byId[cur];if(c&&C[c.i-1])location.hash='art-'+C[c.i-1].id};
+  $('sig').onclick=()=>{const c=byId[cur];if(c&&C[c.i+1])location.hash='art-'+C[c.i+1].id};
+  $('pos').oninput=e=>{$('pos-t').textContent=C[+e.target.value].title};
+  $('pos').onchange=e=>{location.hash='art-'+C[+e.target.value].id};
+  let x0=null;libro.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+  libro.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>60)(dx<0?$('sig'):$('ant')).click()});
+ }
+ girar(libro.querySelector('.spread'),dir,paginas(d,q));
+ libro.style.setProperty('--gi',(2+16*d.i/(n-1)).toFixed(1)+'px');libro.style.setProperty('--gd',(2+16*(1-d.i/(n-1))).toFixed(1)+'px');
+ const bt=(b,x)=>{b.disabled=!x;b.querySelector('span').textContent=x?x.title.replace('Disposición transitoria','Transitoria'):'';b.setAttribute('aria-label',x?'Ir a '+x.title:'')};
+ bt($('ant'),prev);bt($('sig'),next);
+ $('pos').value=d.i;$('pos-t').textContent=`${d.title} · ${d.i+1} de ${n}`;
  $('copiar').onclick=e=>{navigator.clipboard?.writeText(location.href.split('#')[0]+href(d.id));e.target.textContent='Enlace copiado'};
- $('copiartxt').onclick=e=>{navigator.clipboard?.writeText(d.text+'\n\n— Constitución de la Nación Argentina, '+d.title);e.target.textContent='Texto copiado'};
+ $('copiartxt').onclick=e=>{navigator.clipboard?.writeText(d.text+'\n\n(Constitución de la Nación Argentina, '+d.title+')');e.target.textContent='Texto copiado'};
+ $('copiar').textContent='Copiar enlace';$('copiartxt').textContent='Copiar texto';
+ const eg=$('engrafo');eg.hidden=!(D.paginas||[]).includes('grafo');eg.href='grafo.html#art-'+encodeURIComponent(d.id);
+ const vb=$('volver');vb.hidden=!q;vb.href='#q='+encodeURIComponent(q||'');
  document.title=d.title+' · Constitución Nacional · ArgenLEAN';
- side(d.id);const on=$('side').querySelector('a.on');on&&on.scrollIntoView({block:'nearest'});
- const first=$('view').querySelector('.m-busca');first&&first.scrollIntoView({block:'center'})}
+ side(d.id);const sd=$('side'),on=sd.querySelector('a.on');if(on&&!angosto.matches){const r=on.getBoundingClientRect(),rs=sd.getBoundingClientRect();if(r.top<rs.top||r.bottom>rs.bottom)sd.scrollTop+=r.top-rs.top-sd.clientHeight/2}
+ const first=$('view').querySelector('.spread .m-busca');first&&first.scrollIntoView({block:'center'})}
 
 // ---------- ruteo por hash ----------
 // #art-<id>[?q=texto]  ·  #q=<texto>  ·  #f=<vigencia|hallazgos>
 let cur=null;
 function ruta(){const h=decodeURIComponent(location.hash.slice(1));
  let m=h.match(/^art-([^?]+)(?:\?q=(.*))?$/);
- if(m){cur=m[1];$('q').value=m[2]||'';vistaArticulo(cur,m[2]||'');if(!m[2])window.scrollTo({top:0});return}
+ if(m){const antes=cur&&byId[cur]?byId[cur].i:null;cur=m[1];const ahora=byId[cur]?byId[cur].i:null;$('q').value=m[2]||'';
+ const dir=antes==null||ahora==null||antes===ahora?0:Math.sign(ahora-antes);
+ const L0=$('view').querySelector('.libro'),arriba=dir&&L0&&L0.getBoundingClientRect().top<0;
+ vistaArticulo(cur,m[2]||'',dir);if(!m[2]&&!dir)window.scrollTo({top:0});
+ if(arriba)$('view').querySelector('.libro').scrollIntoView({behavior:'auto'});return}
  cur=null;m=h.match(/^q=(.*)$/);if(m){$('q').value=m[1]}
  m=h.match(/^f=(.*)$/);if(m){$('fv').value=m[1]}
  document.title='La Constitución, artículo por artículo · ArgenLEAN';vistaLista($('q').value)}
@@ -218,6 +349,5 @@ document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textar
 ruta();
 })();
 </script>
-<script src="estudiante.js" defer></script>
 </body>
 </html>

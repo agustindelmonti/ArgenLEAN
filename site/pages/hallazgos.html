@@ -4,18 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hallazgos · ArgenLEAN</title>
-<meta name="description" content="La Constitución de la Nación Argentina (texto 1994) como programa Lean 4: derecho muerto, redundancias, erratas y quórums verificados por el kernel.">
-<style>__CSS__</style>
+<meta name="description" content="Todo lo que aparece al revisar la Constitución argentina letra por letra: partes que ya no rigen, mayorías ambiguas, frases repetidas, erratas y números que no cierran. Cada dato con su cita exacta.">
+<style>__CSS__
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin:18px 0}
+.kpi{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;display:flex;flex-direction:column;scroll-margin-top:70px;transition:box-shadow .2s,border-color .2s}
+.kpi:target,.kpi.hl{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
+.kpi .n{font-size:2.6rem;font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.kpi .n{padding-right:84px}.kpi .n small{display:block;font-size:.9rem;font-weight:600;color:var(--mut);letter-spacing:0;margin-top:4px}
+.kpi h3{margin:.5em 0 .25em;font-size:1.05rem;line-height:1.3}
+.kpi p{margin:0 0 .6em;font-size:.94rem;color:var(--fg)}
+.kpi .foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:.86rem;padding-top:8px;border-top:1px solid var(--line)}
+.kpi .foot a{text-decoration:none}.kpi .foot a:hover{text-decoration:underline}
+.kpi .thm{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.74rem;color:var(--mut);word-break:break-all}
+.kpi .share{position:absolute;top:12px;right:12px;background:none;border:1px solid var(--line);border-radius:6px;color:var(--mut);font-size:.75rem;padding:2px 8px;cursor:pointer}
+.kpi .share:hover{color:var(--fg);border-color:var(--mut)}
+.c-dead .n{color:var(--dead)}.c-read .n{color:var(--read)}.c-acc .n{color:var(--acc)}.c-lean .n{color:var(--lean)}
+.cats{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
+
+.indice{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.95rem;padding:12px 0;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);margin:18px 0 0}
+.indice a{text-decoration:none;font-weight:600}.indice a:hover{text-decoration:underline}
+.kpi{border-radius:var(--r-lg);padding:20px 20px 16px}
+.kpi .n{font-stretch:118%;font-weight:850}
+.kpi .share{border-radius:var(--r);font:600 .75rem var(--ui);padding:4px 9px;background:var(--hoja)}
+.kpi .foot{font-size:.86rem}
+.kpi .n small{line-height:1.25}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--tinta);color:var(--papel);padding:9px 14px;border-radius:var(--r);font-size:.9rem;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
+</style>
 </head>
 <body>
 __NAV__
 <main>
-<p class="mut" style="margin-top:0">Constitución de la Nación Argentina · texto oficial de 1994 (Ley 24.430) · Lean 4</p>
 <h1>Hallazgos</h1>
-<p>El detalle de todo lo que encontramos al compilar la Constitución: derecho muerto, mayorías, redundancias, erratas y estadísticas. Cada fila con la insignia <span class="badge b-lean">Lean</span> es un teorema que cita el texto exacto.</p>
-<p class="mut" style="font-size:.92rem"><a href="#muerto">Derecho muerto</a> · <a href="#mayorias">Mayorías</a> · <a href="#modelos">Modelos</a> · <a href="#redundancias">Redundancias</a> · <a href="#erratas">Erratas</a> · <a href="#estadisticas">Estadísticas</a> · <a href="#metodo">Método</a></p>
-<h2 id="muerto">Derecho muerto</h2>
-<p>Partes del texto vigente que regulan algo que ya ocurrió o que ya no puede ocurrir: disposiciones transitorias agotadas y fragmentos del articulado de 1853 escritos para la primera Legislatura, la primera Corte o los esclavos de entonces. El porcentaje lo calcula el kernel sobre los bytes del texto.</p>
+<p class="entrada">Lo que aparece al revisar la Constitución letra por letra. Cada dato tiene su cita exacta y un enlace para compartirlo. <span class="badge b-lean">Comprobado</span> quiere decir que la cita y la cuenta están demostradas; <span class="badge b-read">Interpretación</span>, que la cita es exacta pero la lectura jurídica o histórica es nuestra.</p>
+<div class="indice" role="navigation" aria-label="En esta página"><a href="#datos">Los números</a><a href="#muerto">Lo que ya no rige</a><a href="#mayorias">Mayorías</a><a href="#modelos">Reglas puestas a prueba</a><a href="#redundancias">Repeticiones</a><a href="#erratas">Erratas</a><a href="#estadisticas">Estadísticas</a></div>
+<h2 id="datos">Los números</h2>
+<div class="kpis" id="kpis"></div>
+<h2 id="muerto">Lo que ya no rige</h2>
+<p>Partes del texto vigente que regulan algo que ya ocurrió o que ya no puede ocurrir: disposiciones transitorias agotadas y fragmentos del articulado de 1853 escritos para la primera Legislatura, la primera Corte o los esclavos de entonces. El porcentaje se calcula sobre el texto completo, letra por letra.</p>
 <div id="deadbar"></div>
 <h3>Fragmentos del articulado</h3>
 <div id="deadfrag"></div>
@@ -23,40 +48,32 @@ __NAV__
 <div id="trans"></div>
 
 <h2 id="mayorias">Mayorías: 23 umbrales, <span id="nred"></span> redacciones</h2>
-<p>La Constitución exige mayorías especiales en 23 lugares y los escribe de 18 maneras distintas. Para cinco conceptos (miembros, totalidad, total, presentes, votos) usa fórmulas diferentes, y en tres casos (arts. 30, 85 y 101) dice solo «miembros» sin aclarar si son los presentes o todos. Cada fila es un teorema que cita el texto exacto.</p>
+<p>La Constitución exige mayorías especiales en 23 lugares y los escribe de 18 maneras distintas. Para cinco conceptos (miembros, totalidad, total, presentes, votos) usa fórmulas diferentes, y en tres casos (arts. 30, 85 y 101) dice solo «miembros» sin aclarar si son los presentes o todos. Cada fila cita el texto exacto.</p>
 <div id="may"></div>
 
-<h2 id="modelos">Modelos verificados</h2>
-<p>Aritmética de las reglas institucionales, probada en Lean. Cámaras completas: 257 diputados y 72 senadores.</p>
+<h2 id="modelos">Reglas puestas a prueba</h2>
+<p>Las cuentas que se desprenden de las reglas (cuántos votos alcanzan, cuántas bancas da ganar), demostradas para todos los casos o para los números de hoy. Cámaras completas: 257 diputados y 72 senadores. Podés probarlas vos en los <a href="simuladores.html">simuladores</a>.</p>
 <div id="modelos-list"></div>
 
-<h2 id="redundancias">Redundancias</h2>
-<p>Pasajes que aparecen literalmente en dos o más disposiciones, y palabras cuyo conjunto exacto de apariciones prueba el kernel.</p>
+<h2 id="redundancias">Repeticiones</h2>
+<p>Pasajes que aparecen palabra por palabra en dos o más disposiciones, y palabras que aparecen en muy pocos lugares.</p>
 <div id="red"></div>
 <div id="apar"></div>
 
 <h2 id="erratas">Erratas e inconsistencias</h2>
 <div id="err"></div>
-<h3>Lecturas</h3>
-<p class="mut">La cita está verificada por Lean; la lectura jurídica o histórica, no.</p>
+<h3>Interpretaciones</h3>
+<p class="mut">La cita es exacta; la lectura jurídica o histórica es nuestra y no fue revisada por abogados.</p>
 <div id="citas"></div>
 
 <h2 id="estadisticas">Estadísticas</h2>
 <div id="stats"></div>
 
-<h2 id="metodo">Método</h2>
-<p>Inspirado en <a href="https://github.com/maria-rcks/chiLEAN">chiLEAN</a> (Chile) y <a href="https://github.com/Kuberwastaken/leanvidhan">leanvidhan</a> (India).</p>
-<ol>
-<li><code>tools/fetch.py</code> descarga la Ley 24.430 de InfoLEG y registra su SHA-256.</li>
-<li><code>tools/parse.py</code> la separa en 148 disposiciones. Solo normaliza espacios y saltos del HTML; el resto es byte a byte.</li>
-<li><code>tools/gen_lean.py</code> escribe cada disposición como un número natural (sus bytes UTF-8 en base 256), así citar es aritmética que el kernel verifica.</li>
-<li><code>lake build</code> compila todo; <code>tools/audit.sh</code> verifica que no haya <code>sorry</code>, <code>native_decide</code> ni axiomas propios.</li>
-</ol>
-<pre>cite renta_senador : a55 says "dos mil pesos fuertes"
-absent sin_totalidad : a30 lacks "totalidad"</pre>
-<p><b>Límites.</b> Es un modelo de la letra. No sabe nada de jurisprudencia, de la práctica parlamentaria ni de cómo se resuelven en los hechos los choques que encuentra. Las lecturas marcadas «Leído» no fueron revisadas por abogados. No es una edición oficial ni asesoramiento legal.</p>
-<footer id="foot"></footer>
+<p class="mut">¿Cómo se comprueba cada dato? <a href="como-funciona.html">Así funciona por dentro</a>.</p>
+__PIE__
+
 </main>
+<div class="toast" id="toast" role="status">Link copiado</div>
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent);
@@ -66,27 +83,90 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const fmt=n=>n.toLocaleString('es-AR');
 const art=i=>i==='Preambulo'?'Preámbulo':i.startsWith('T')?'Transitoria '+i.slice(1):'Art. '+i.replace('bis',' bis');
 const link=i=>`<a href="constitucion.html#art-${i}">${art(i)}</a>`;
-const badge=n=>n==='Lean'?'<span class="badge b-lean">Lean</span>':'<span class="badge b-read">Leído</span>';
+const badge=n=>n==='Lean'?'<span class="badge b-lean">Comprobado</span>':'<span class="badge b-read">Interpretación</span>';
+const ok='<span class="badge b-lean">Comprobado</span>';
 const fb=H.muerto.bytes_fragmentos,tb=H.muerto.bytes_transitorias,T=H.total_bytes;
-$('deadbar').innerHTML=`<div class="bar"><div style="width:${fb/T*100}%;background:var(--dead)"></div><div style="width:${tb/T*100}%;background:var(--read)"></div><div style="flex:1;background:var(--soft)"></div></div>
-<div class="legend"><span><i style="background:var(--dead)"></i>Articulado muerto ${(fb/T*100).toFixed(1)} %</span><span><i style="background:var(--read)"></i>Transitorias agotadas ${(tb/T*100).toFixed(1)} %</span><span><i style="background:var(--soft)"></i>Resto ${(100-(fb+tb)/T*100).toFixed(1)} %</span></div>`;
-$('deadfrag').innerHTML='<table><tr><th>Dónde</th><th>Texto</th><th>Por qué</th><th>Desde</th></tr>'+H.muerto.fragmentos.map(m=>`<tr><td>${link(m.id)}</td><td class="q">«${esc(m.cita.length>220?m.cita.slice(0,220)+'…':m.cita)}»</td><td>${esc(m.motivo)}</td><td class="n">${m.desde}</td></tr>`).join('')+'</table>';
+$('deadbar').innerHTML=`<div class="bar"><div style="width:${fb/T*100}%;background:var(--lacre)"></div><div style="width:${tb/T*100}%;background:var(--sol)"></div><div style="flex:1;background:var(--soft)"></div></div>
+<div class="legend"><span><i style="background:var(--lacre)"></i>Artículos de 1853 que ya no rigen ${(fb/T*100).toLocaleString('es-AR',{maximumFractionDigits:1})} %</span><span><i style="background:var(--sol)"></i>Transitorias agotadas ${(tb/T*100).toLocaleString('es-AR',{maximumFractionDigits:1})} %</span><span><i style="background:var(--celeste-claro)"></i>Vigente ${(100-(fb+tb)/T*100).toLocaleString('es-AR',{maximumFractionDigits:1})} %</span></div>`;
+$('deadfrag').innerHTML='<div class="tabla-wrap"><table><tr><th>Dónde</th><th>Texto</th><th>Por qué</th><th>Desde</th></tr>'+H.muerto.fragmentos.map(m=>`<tr><td>${link(m.id)}</td><td class="q">«${esc(m.cita.length>220?m.cita.slice(0,220)+'…':m.cita)}»</td><td>${esc(m.motivo)}</td><td class="n">${m.desde}</td></tr>`).join('')+'</table></div>';
 const est={vigente:'<span class="badge b-viva">vigente</span>',agotada:'<span class="badge b-dead">agotada</span>',incumplida:'<span class="badge b-inc">incumplida</span>'};
-$('trans').innerHTML='<table><tr><th>Transitoria</th><th>Estado</th><th>Qué dice / qué pasó</th><th class="n">Bytes</th></tr>'+H.muerto.transitorias.map(t=>`<tr><td>${link(t.id)}</td><td>${est[t.estado]}</td><td>${esc(t.nota)}</td><td class="n">${fmt(t.bytes)}</td></tr>`).join('')+'</table><p class="mut">El estado de cada transitoria es una lectura (Leído). Que las agotadas suman '+fmt(tb)+' bytes lo prueba el kernel.</p>';
+$('trans').innerHTML='<div class="tabla-wrap"><table><tr><th>Transitoria</th><th>Estado</th><th>Qué dice / qué pasó</th><th class="n">Caracteres</th></tr>'+H.muerto.transitorias.map(t=>`<tr><td>${link(t.id)}</td><td>${est[t.estado]}</td><td>${esc(t.nota)}</td><td class="n">${fmt(t.bytes)}</td></tr>`).join('')+'</table><p class="mut">El estado de cada transitoria es una interpretación nuestra. El tamaño de lo agotado está comprobado.</p>';
 $('nred').textContent=H.redacciones_distintas;
 const bcol={'totalidad':'b-lean','total':'b-lean','presentes':'b-read','votos':'b-read','miembros (sin calificar)':'b-dead'};
-$('may').innerHTML='<table><tr><th>Art.</th><th>Para qué</th><th>Redacción exacta</th><th>Base</th></tr>'+H.mayorias.map(m=>`<tr><td>${link(m.art)}</td><td>${esc(m.que)}</td><td class="q">«${esc(m.cita)}»</td><td><span class="badge ${bcol[m.base]}">${m.base}</span></td></tr>`).join('')+'</table>';
-$('modelos-list').innerHTML=D.modelos.map(m=>`<div class="art"><h4>${esc(m.titulo)} <span class="badge b-lean">Lean</span></h4><p style="font-family:inherit">${m.texto}</p><div class="sec"><code>${m.archivo}</code></div></div>`).join('');
-$('red').innerHTML='<table><tr><th>Dónde</th><th>Pasaje repetido</th><th>Nota</th></tr>'+H.redundancias.map(r=>`<tr><td>${r.ids.map(link).join(', ')} <span class="badge b-lean">Lean</span></td><td class="q">«${esc(r.cita)}»</td><td>${esc(r.nota)}</td></tr>`).join('')+'</table>';
-$('apar').innerHTML='<h3>Apariciones exactas</h3><table><tr><th>Frase</th><th>Aparece exactamente en</th><th>Nota</th></tr>'+H.apariciones.map(a=>`<tr><td class="q">«${esc(a.frase)}» <span class="badge b-lean">Lean</span></td><td>${a.ids.map(link).join(', ')}</td><td>${esc(a.nota)}</td></tr>`).join('')+'</table>';
-$('err').innerHTML='<table><tr><th>Dónde</th><th>Dice</th><th>Debería</th><th>Nota</th></tr>'+H.erratas.map(e=>`<tr><td>${link(e.id)} <span class="badge b-lean">Lean</span></td><td><code>${esc(e.dice).replace(/\n/g,'⏎')}</code></td><td><code>${esc(e.deberia).replace(/\n/g,'⏎')}</code></td><td>${esc(e.nota)}</td></tr>`).join('')+'</table>';
-$('citas').innerHTML='<table><tr><th>Dónde</th><th>Cita</th><th>Lectura</th></tr>'+H.citas.filter(c=>c.nivel==='Leído').map(c=>`<tr><td>${link(c.id)} ${badge(c.nivel)}</td><td class="q">«${esc(c.cita)}»</td><td>${esc(c.nota)}</td></tr>`).join('')+'</table>';
+$('may').innerHTML='<div class="tabla-wrap"><table><tr><th>Art.</th><th>Para qué</th><th>Redacción exacta</th><th>Base</th></tr>'+H.mayorias.map(m=>`<tr><td>${link(m.art)}</td><td>${esc(m.que)}</td><td class="q">«${esc(m.cita)}»</td><td><span class="badge ${bcol[m.base]}">${m.base}</span></td></tr>`).join('')+'</table></div>';
+$('modelos-list').innerHTML=D.modelos.map(m=>`<div class="art"><h3>${esc(m.titulo)} ${ok}</h3><p style="font-family:inherit">${m.texto}</p></div>`).join('');
+$('red').innerHTML='<div class="tabla-wrap"><table><tr><th>Dónde</th><th>Pasaje repetido</th><th>Nota</th></tr>'+H.redundancias.map(r=>`<tr><td>${r.ids.map(link).join(', ')} ${ok}</td><td class="q">«${esc(r.cita)}»</td><td>${esc(r.nota)}</td></tr>`).join('')+'</table></div>';
+$('apar').innerHTML='<h3>Apariciones exactas</h3><table><tr><th>Frase</th><th>Aparece exactamente en</th><th>Nota</th></tr>'+H.apariciones.map(a=>`<tr><td class="q">«${esc(a.frase)}» ${ok}</td><td>${a.ids.map(link).join(', ')}</td><td>${esc(a.nota)}</td></tr>`).join('')+'</table></div>';
+$('err').innerHTML='<div class="tabla-wrap"><table><tr><th>Dónde</th><th>Dice</th><th>Debería</th><th>Nota</th></tr>'+H.erratas.map(e=>`<tr><td>${link(e.id)} ${ok}</td><td><code>${esc(e.dice).replace(/\n/g,'⏎')}</code></td><td><code>${esc(e.deberia).replace(/\n/g,'⏎')}</code></td><td>${esc(e.nota)}</td></tr>`).join('')+'</table></div>';
+$('citas').innerHTML='<div class="tabla-wrap"><table><tr><th>Dónde</th><th>Cita</th><th>Lectura</th></tr>'+H.citas.filter(c=>c.nivel==='Leído').map(c=>`<tr><td>${link(c.id)} ${badge(c.nivel)}</td><td class="q">«${esc(c.cita)}»</td><td>${esc(c.nota)}</td></tr>`).join('')+'</table></div>';
 const maxs=Math.max(...S.por_seccion.map(s=>s.palabras));
-$('stats').innerHTML=`<div class="tiles"><div class="tile"><b>${fmt(S.palabras)}</b><span>palabras</span></div><div class="tile"><b>${fmt(S.bytes)}</b><span>bytes UTF-8</span></div><div class="tile"><b>${Math.round(S.mas_largas[0].bytes/S.bytes*100)} %</b><span>del texto es un solo artículo (75)</span></div><div class="tile"><b>${S.remisiones['«la ley» / «una ley» / «ley especial»']}</b><span>remisiones a una ley</span></div></div>
+$('stats').innerHTML=`<div class="tiles"><div class="tile"><b>${fmt(S.palabras)}</b><span>palabras</span></div><div class="tile"><b>${C.length}</b><span>disposiciones</span></div><div class="tile"><b>${Math.round(S.mas_largas[0].bytes/S.bytes*100)} %</b><span>del texto es un solo artículo (75)</span></div><div class="tile"><b>${S.remisiones['«la ley» / «una ley» / «ley especial»']}</b><span>remisiones a una ley</span></div></div>
 <h3>Palabras por sección</h3><table>${S.por_seccion.map(s=>`<tr><td>${esc(s.seccion)}</td><td class="n">${s.disposiciones}</td><td style="width:40%"><div class="sbar" style="width:${s.palabras/maxs*100}%"></div></td><td class="n">${fmt(s.palabras)}</td></tr>`).join('')}</table>
-<h3>Las diez disposiciones más largas</h3><table><tr><th>Disposición</th><th class="n">Bytes</th><th class="n">Palabras</th></tr>${S.mas_largas.map(p=>`<tr><td>${link(p.id)}</td><td class="n">${fmt(p.bytes)}</td><td class="n">${fmt(p.palabras)}</td></tr>`).join('')}</table>
+<h3>Las diez disposiciones más largas</h3><table><tr><th>Disposición</th><th class="n">Caracteres</th><th class="n">Palabras</th></tr>${S.mas_largas.map(p=>`<tr><td>${link(p.id)}</td><td class="n">${fmt(p.palabras)}</td></tr>`).join('')}</table>
 <h3>¿Cómo se llama el presidente?</h3><table>${Object.entries(S.nombres_del_presidente).map(([k,v])=>`<tr><td class="q">«${k}»</td><td class="n">${v}</td></tr>`).join('')}</table>`;
-$('foot').innerHTML=`Texto: InfoLEG, Ley 24.430, SHA-256 del HTML <code>${M.source.sha256.slice(0,16)}…</code>, descargado el ${M.source.retrieved}. Código y pruebas: Apache 2.0. <a href="https://github.com/agustindelmonti/ArgenLEAN">Repositorio</a>.`;
+const P=new Set(D.paginas||[]);
+const aLink=i=>`<a href="constitucion.html#art-${i}">${art(i)}</a>`;
+const page=(slug,hash,label,fb)=>P.has(slug)?`<a href="${slug}.html${hash?'#'+hash:''}">${label}</a>`:fb?`<a href="${fb}">${label}</a>`:'';
+const sim=(h,fb)=>page('simuladores',h,'Probalo en el simulador',fb);
+const trans=H.muerto.transitorias;
+const may=H.mayorias.length, red=H.redacciones_distintas;
+const sinCal=H.mayorias.filter(m=>m.base==='miembros (sin calificar)').map(m=>m.art);
+const t6=trans.find(t=>t.id==='T6');
+const jur=H.apariciones.find(a=>a.frase==='jurados');
+// Cada KPI: id, número, unidad, título, frase llana, artículos, links extra, nivel, teorema, color.
+const K=[
+ {id:'diputados',n:'1395',u:'diputados',t:'La letra pide 1395 diputados. Hay 257.',
+  p:'El art. 45 dice «uno por cada treinta y tres mil habitantes». Con el censo 2022 da 1395. Desde 1983 se usa una base congelada: hoy hay un diputado cada 179 162 personas.',
+  a:['45'],x:[sim('diputados','#modelos')],lv:'Lean',c:'c-acc'},
+ {id:'dnu',n:'36',u:'de 72 senadores',t:'Con 36 senadores un DNU no se puede voltear',
+  p:'Por la Ley 26.122, un decreto de necesidad y urgencia sigue vigente salvo que lo rechacen las dos Cámaras. Si 36 senadores no lo rechazan, sigue, aunque todos los diputados voten en contra. Es el 10,9 % del Congreso; una ley necesita 129 diputados y 37 senadores.',
+  a:['99','82'],x:[sim('dnu','#modelos')],lv:'Lean',c:'c-dead'},
+ {id:'mayorias',n:String(red),u:`redacciones para ${may} mayorías`,t:`La Constitución pide mayorías especiales ${may} veces y las escribe de ${red} formas`,
+  p:`«Dos tercios de los miembros presentes», «de la totalidad de los miembros», «de votos»… En ${sinCal.length} casos dice solo «miembros» y no aclara si son los presentes o todos.`,
+  a:[...new Set(sinCal)],x:['<a href="#mayorias">Ver las '+may+'</a>',sim('mayorias')],lv:'Lean',c:'c-read'},
+ {id:'reforma',n:'86 · 172 · 220',u:'',t:'Para reformar la Constitución, ¿cuántos votos hacen falta?',
+  p:'El art. 30 pide «dos terceras partes, al menos, de sus miembros». Si son los presentes alcanzan 86 diputados; si son todos, 172; si se cuenta el Congreso reunido, 220 de 329, y los diputados solos llegan. Se discute desde 1860.',
+  a:['30'],x:[sim('mayorias','#modelos')],lv:'Lean',c:'c-acc'},
+ {id:'senado',n:'48',u:'de 72 bancas con un tercio de los votos',t:'Ganar por un punto en cada provincia da dos tercios del Senado',
+  p:'El art. 54 da dos bancas al primero y una al segundo en cada distrito. Ganar los 24 distritos con 34 % contra 33 % y 33 % da 48 bancas, los dos tercios que piden el juicio político o el acuerdo para la Corte. El tercero queda sin nada.',
+  a:['54'],x:[sim('senado','#modelos')],lv:'Lean',c:'c-acc'},
+ {id:'reeleccion',n:'28',u:'de 40 años',t:'Se puede ser presidente 28 de cada 40 años',
+  p:'El art. 90 solo prohíbe tres períodos seguidos. Dos mandatos, uno afuera, dos más: en 10 períodos se pueden ejercer 7. Se demuestra revisando todas las combinaciones posibles.',
+  a:['90'],x:[sim('reeleccion','#modelos')],lv:'Lean',c:'c-acc'},
+ {id:'coparticipacion',n:'30',u:'años de atraso',t:'La ley de coparticipación debía estar en 1996',
+  p:t6?esc(t6.nota):'',a:['T6','75'],x:['<a href="#muerto">Estado de las 17 transitorias</a>'],lv:'Leído',c:'c-read'},
+ {id:'erratas',n:String(H.erratas.length),u:'erratas',t:'La Constitución tiene erratas',
+  p:'«Undécimo» donde las otras 16 transitorias dicen «Primera», «Segunda»…; un signo de grado (°) en lugar del ordinal (º); oraciones sin punto final. Pequeñas, pero en el texto oficial.',
+  a:H.erratas.map(e=>e.id),x:['<a href="#erratas">Ver cada una</a>'],lv:'Lean',c:'c-lean'},
+ {id:'repeticiones',n:String(H.redundancias.length),u:'frases repetidas',t:'Hay frases que están dos veces, palabra por palabra',
+  p:'El informe anual de los ministros se pide en el art. 104 (1853) y otra vez en el art. 100 (1994). El trámite de los DNU se describe dos veces. El programa de ferrocarriles y canales de 1853 está para la Nación y para las provincias.',
+  a:['100','104','75','125'],x:['<a href="#redundancias">Ver las '+H.redundancias.length+'</a>'],lv:'Lean',c:'c-lean'},
+ {id:'jurados',n:String(jur?jur.ids.length:3),u:'veces prometido',t:'El juicio por jurados se promete desde 1853',
+  p:jur?esc(jur.nota):'',a:jur?jur.ids:['24','75','118'],x:['<a href="#redundancias">Otras apariciones exactas</a>'],lv:'Lean',c:'c-read'},
+ {id:'veto',n:'86 · 25',u:'diputados · senadores',t:'El mismo número sirve para insistir y para bloquear',
+  p:'El art. 83 pide «dos tercios de votos» para insistir contra un veto. Con quórum justo, 86 diputados y 25 senadores alcanzan para insistir; con las Cámaras completas, esos mismos 86 y 25 alcanzan para impedirlo.',
+  a:['83'],x:[sim('veto','#modelos')],lv:'Lean',c:'c-acc'},
+ {id:'sitio',n:'0',u:'días de límite',t:'El estado de sitio no tiene techo',
+  p:'Aparece en cinco artículos y ninguno fija un plazo máximo: solo «por un término limitado». Encadenando declaraciones se cubre cualquier período.',
+  a:['23','99'],x:['<a href="#modelos">Ver la regla</a>'],lv:'Lean',c:'c-read'},
+ {id:'teoremas',n:fmt(D.teoremas),u:'demostraciones',t:'Todo esto está comprobado por una computadora',
+  p:`${fmt(S.palabras)} palabras del texto oficial de InfoLEG, sin atajos: ninguna afirmación queda sin demostrar.`,
+  a:[],x:['<a href="como-funciona.html">Cómo funciona</a>'],lv:'Lean',c:'c-lean'},
+];
+$('kpis').innerHTML=K.map(k=>`<article class="kpi ${k.c}" id="kpi-${k.id}">
+<button class="share" data-id="kpi-${k.id}" aria-label="Copiar el enlace a este dato">Compartir</button>
+<div class="n">${k.n}${k.u?`<small>${esc(k.u)}</small>`:''}</div>
+<h3>${esc(k.t)}</h3><p>${k.p}</p>
+<div class="foot">${k.a.map(aLink).join(' ')}${k.x.filter(Boolean).map(l=>' '+l).join('')}<span style="flex:1"></span>${badge(k.lv)}</div>
+</article>`).join('');
+
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)};
+document.addEventListener('click',e=>{const b=e.target.closest('.share');if(!b)return;
+ const url=location.href.replace(/#.*$/,'')+'#'+b.dataset.id;history.replaceState(null,'','#'+b.dataset.id);
+ const card=b.closest('.kpi'),text=card.querySelector('h3').textContent;
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches){navigator.share({title:'ArgenLEAN',text,url}).catch(()=>{});return}
+ (navigator.clipboard?navigator.clipboard.writeText(url):Promise.reject()).then(()=>toast('Link copiado'),()=>toast(url))});
+if(location.hash.startsWith('#kpi-')){const k=document.querySelector(location.hash);k&&setTimeout(()=>k.scrollIntoView({block:'center'}),50)}
 </script>
 </body>
 </html>

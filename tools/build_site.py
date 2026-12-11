@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Arma site/dist/*.html (páginas autocontenidas) desde site/pages, site/common.css y data/*.json."""
-import json, pathlib, re
+import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 rd = lambda p: json.loads((ROOT / "data" / p).read_text())
 audit = (ROOT / "Audit.lean").read_text() if (ROOT / "Audit.lean").exists() else ""
@@ -10,7 +10,7 @@ MODELOS = [
     ("Diputados: la letra pide 1395", "Art. 45: un diputado cada 33 000 habitantes. Con el censo 2022 (46 044 703, provisional) la letra da <b>1395</b>. Hay 257, uno cada 179 162 habitantes, fijados en 1983 sobre el censo de 1980.", "ArgenLEAN/Model/Diputados.lean"),
     ("Veto: el mismo número para insistir y para bloquear", "Art. 83 pide «dos tercios de votos». Con quórum justo, <b>86 diputados y 25 senadores</b> insisten contra un veto; con las Cámaras completas, 86 y 25 son exactamente la minoría que lo bloquea.", "ArgenLEAN/Model/Veto.lean"),
     ("Balotaje: los bordes", "Arts. 97 y 98: más del 45 %, o 40 % con más de diez puntos. 45,00 % no alcanza; 40 % contra 30 % tampoco. Con votos en blanco se puede ganar en primera vuelta con 38 % de los votos emitidos. La regla clasifica bien las ocho elecciones de 1995 a 2023.", "ArgenLEAN/Model/Ballotage.lean"),
-    ("Reelección: 28 de 40 años", "Art. 90 prohíbe tres períodos consecutivos y nada más. Búsqueda exhaustiva: en 10 períodos se pueden ejercer <b>7</b>; en general <code>n − n/3</code>.", "ArgenLEAN/Model/Reeleccion.lean"),
+    ("Reelección: 28 de 40 años", "Art. 90 prohíbe tres períodos consecutivos y nada más. Revisando todas las combinaciones: en 10 períodos se pueden ejercer <b>7</b>; en general, dos de cada tres.", "ArgenLEAN/Model/Reeleccion.lean"),
     ("Formación de leyes: gana la Cámara de origen", "Art. 81: la Cámara de origen siempre impone su texto si iguala la mayoría de la revisora, y nunca hay más de tres intervenciones.", "ArgenLEAN/Model/Leyes.lean"),
     ("Tratados: aprobar cuesta la mitad que denunciar", "Un tratado de derechos humanos se aprueba con 65 diputados y 19 senadores (quórum justo); con jerarquía constitucional, denunciarlo exige 172 y 48. 86 diputados o 25 senadores lo impiden para siempre.", "ArgenLEAN/Model/Tratados.lean"),
     ("Reforma constitucional: tres lecturas del art. 30", "«Dos terceras partes, al menos, de sus miembros»: si son los presentes alcanzan 86 diputados; si es la totalidad, 172; si es el Congreso reunido, los diputados solos llegan a 220 de 329.", "ArgenLEAN/Model/Mayorias.lean"),
@@ -26,12 +26,17 @@ data["referencias"] = rd("referencias.json")  # grafo de remisiones (tools/refer
 # tienen archivo se omiten (ni se generan ni aparecen en la barra).
 PAGES = [
     ("index", "Inicio"),
-    ("constitucion", "Constitución"),
+    ("constitucion", "Leer"),
     ("hallazgos", "Hallazgos"),
     ("simuladores", "Simuladores"),
-    ("grafo", "Grafo"),
+    ("grafo", "Remisiones"),
+    ("como-funciona", "Cómo funciona"),
     ("estudiante", "Modo estudiante"),
 ]
+# Páginas técnicas: van a la derecha de la barra; estudiante cuelga de
+# como-funciona y no tiene link propio.
+TECNICAS = {"como-funciona", "estudiante"}
+OCULTAS = {"estudiante"}
 SITE = ROOT / "site"
 css = (SITE / "common.css").read_text()
 present = [(s, l) for s, l in PAGES if (SITE / "pages" / f"{s}.html").exists()]
@@ -39,22 +44,42 @@ extra = sorted(p.stem for p in (SITE / "pages").glob("*.html") if p.stem not in 
 assert not extra, f"páginas sin entrada en PAGES: {extra}"
 data["paginas"] = [s for s, _ in present]
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+sys.path.insert(0, str(ROOT / "tools"))
+from sol import sol  # noqa: E402
+SOLITO = sol(icono=True)
 def nav(active):
-    links = "".join(f'<a href="{s}.html"{" class=on" if s == active else ""}>{l}</a>'
-                    for s, l in present if s != "index")
-    return f'<nav><div><a href="index.html" class="brand"><b>ArgenLEAN</b></a>{links}</div></nav>'
+    act = "como-funciona" if active == "estudiante" and "como-funciona" in dict(present) else active
+    links = "".join(f'<a href="{s}.html"{" class=\'on\'" if s == act else ""}'
+                    f'{" aria-current=page" if s == act else ""}>{l}</a>'
+                    for s, l in present if s != "index" and s not in TECNICAS)
+    tec = "".join(f'<a href="{s}.html" class="tec{" on" if s == act else ""}">{l}</a>'
+                  for s, l in present if s in TECNICAS and s not in OCULTAS)
+    return (f'<nav aria-label="Principal"><div><a href="index.html" class="brand">{SOLITO}'
+            f'<b>Argen<span>LEAN</span></b></a>{links}{tec}</div></nav>')
+M = data["manifest"]["source"]
+PIE = (f'<footer><p>Texto oficial de la Constitución Nacional (Ley 24.430) tomado de InfoLEG el {M["retrieved"]}. '
+       'ArgenLEAN no es una edición oficial ni asesoramiento legal: las interpretaciones están marcadas como tales.</p>'
+       '<p><a href="como-funciona.html">Cómo funciona</a> · '
+       '<a href="https://github.com/agustindelmonti/ArgenLEAN">Código abierto</a> (Apache 2.0) · '
+       'Tipografías Archivo y Alegreya (SIL OFL), diseñadas en la Argentina.</p></footer>')
 dist = SITE / "dist"
 dist.mkdir(parents=True, exist_ok=True)
 for slug, _ in present:
     tpl = (SITE / "pages" / f"{slug}.html").read_text()
     html = (tpl.replace("__CSS__", css).replace("__NAV__", nav(slug))
-               .replace("__PAGE__", slug).replace("__DATA__", blob))
+               .replace("__PAGE__", slug).replace("__PIE__", PIE)
+               .replace("__SOL__", sol(sticker=True, clase="sol sticker")).replace("__SOLITO__", SOLITO)
+               .replace("__DATA__", blob))
     (dist / f"{slug}.html").write_text(html)
     print(dist / f"{slug}.html", len(html.encode()), "bytes")
 print(len(present), "páginas,", data["teoremas"], "teoremas")
 # Modo estudiante: script y teoremas de Lean, que cualquier página carga con
 # <script src="estudiante.js"> y un contenedor data-lean-for="<id>".
 import shutil
-for f in (SITE / "estudiante.js", ROOT / "data" / "lean.json"):
+for f in (SITE / "estudiante.js", SITE / "libro.js", ROOT / "data" / "lean.json"):
     if f.exists():
         shutil.copy(f, dist / f.name)
+# Tipografías autoalojadas (SIL OFL).
+(dist / "fonts").mkdir(exist_ok=True)
+for f in (SITE / "fonts").glob("*"):
+    shutil.copy(f, dist / "fonts" / f.name)

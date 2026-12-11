@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo funciona · ArgenLEAN</title>
+<meta name="description" content="La parte técnica de ArgenLEAN: la Constitución argentina cargada en Lean 4, un asistente de pruebas que verifica cada cita y cada teorema. Método, modelos, auditoría y límites.">
+<style>__CSS__
+.doc{display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;align-items:start}
+.doc aside{position:sticky;top:84px;font-size:.9rem}
+.doc aside b{display:block;font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:8px}
+.doc aside a{display:block;padding:5px 0 5px 12px;border-left:2px solid var(--linea);text-decoration:none;color:var(--tinta-2)}
+.doc aside a:hover{color:var(--tinta);border-left-color:var(--celeste)}
+.doc article{max-width:62ch}
+.doc article h2{scroll-margin-top:84px}
+.doc article h2:first-child{margin-top:0}
+@media (max-width:860px){.doc{grid-template-columns:minmax(0,1fr);gap:12px}.doc aside{position:static;display:none}}
+.ejemplo{border:1px solid var(--linea);border-radius:var(--r-lg);overflow:hidden;margin:18px 0;background:var(--hoja)}
+.ejemplo .lado{padding:14px 18px}
+.ejemplo .lado+.lado{border-top:1px solid var(--linea)}
+.ejemplo .rot{font:650 .72rem var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);margin-bottom:6px}
+.ejemplo pre{margin:0;border:0;padding:0;background:none;white-space:pre-wrap}
+.ejemplo .letra{font-size:1.08rem;line-height:1.55}
+.circuito{list-style:none;counter-reset:p;padding:0;margin:16px 0}
+.circuito li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:12px 0;border-top:1px solid var(--linea)}
+.circuito li::before{content:counter(p);font:800 1.5rem/1 var(--ui);font-stretch:120%;color:var(--celeste-osc)}
+.circuito li p{margin:0}
+.mods{list-style:none;padding:0;margin:14px 0}
+.mods li{padding:12px 0;border-top:1px solid var(--linea)}
+.mods li>b{display:block}
+.mods li p{margin:.2em 0;font-size:.95rem}
+.mods li a{font-family:var(--mono);font-size:.8rem}
+.cifras{display:flex;flex-wrap:wrap;gap:12px 36px;margin:16px 0}
+.cifras div b{display:block;font:800 2rem/1 var(--ui);font-stretch:118%}
+.cifras div span{font-size:.88rem;color:var(--tinta-2)}
+.ir-est{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:20px 22px;border:1.5px solid var(--tinta);border-radius:var(--r-lg);background:var(--hoja);margin:20px 0}
+.ir-est p{margin:0;max-width:52ch}
+</style>
+</head>
+<body>
+__NAV__
+<main>
+<h1>Cómo funciona</h1>
+<p class="entrada">La parte técnica, para curiosos. El resto del sitio habla de la Constitución; esta página habla de cómo se comprueba lo que dice el resto del sitio.</p>
+<div class="cifras" id="cifras"></div>
+<div class="doc">
+<aside aria-label="En esta página"><b>En esta página</b>
+<a href="#lean">Qué es Lean</a><a href="#texto">El texto como dato</a><a href="#citas">Citas que no pueden estar mal</a><a href="#modelos">Modelos de las reglas</a><a href="#simuladores">Simuladores</a><a href="#auditoria">Auditoría</a><a href="#circuito">El circuito completo</a><a href="#limites">Límites</a></aside>
+<article>
+<h2 id="lean">Qué es Lean</h2>
+<p><a href="https://lean-lang.org">Lean 4</a> es un lenguaje de programación y, a la vez, un asistente de pruebas: se le escribe una afirmación junto con su demostración, y un programa chico y muy revisado, el <i>kernel</i>, chequea que la demostración sea correcta. Si no lo es, el proyecto no compila. Se usa para formalizar matemática y para verificar software crítico.</p>
+<p>ArgenLEAN usa Lean para que cada dato del sitio tenga una demostración que una computadora revisó. Cuando el resto del sitio dice <span class="badge b-lean">Comprobado</span>, quiere decir que detrás hay un teorema de Lean.</p>
+
+<h2 id="texto">El texto como dato</h2>
+<p>La Constitución se baja de InfoLEG (Ley 24.430) y se separa en 148 disposiciones: el Preámbulo, 129 artículos (con el 14 bis) y 17 transitorias. Solo se normalizan espacios y saltos de línea del HTML. Cada disposición queda en Lean como un número natural enorme: sus bytes UTF-8 en base 256. Así, preguntar si una frase está en un artículo es una cuenta que el kernel puede hacer y verificar.</p>
+
+<h2 id="citas">Citas que no pueden estar mal</h2>
+<p>Dos comandos propios convierten una cita en un teorema. <code>cite</code> prueba que una frase está, byte por byte, en un artículo; <code>absent</code> prueba que no está.</p>
+<div class="ejemplo">
+ <div class="lado"><div class="rot">En Lean</div><pre>cite necesidad_reforma : a30 says "dos terceras partes, al menos, de sus miembros"
+absent sin_plazo : a23 lacks "días"</pre></div>
+ <div class="lado"><div class="rot">En castellano</div><p class="letra" style="margin:0">El artículo 30 dice «dos terceras partes, al menos, de sus miembros». El artículo 23 no dice «días» en ninguna parte.</p></div>
+</div>
+<p>Si alguien cambia una tilde de la cita, el archivo no compila y el error muestra el texto real del artículo. Por eso las citas del sitio no pueden estar mal copiadas.</p>
+
+<h2 id="modelos">Modelos de las reglas</h2>
+<p>Las reglas con números (mayorías, quórum, veto, reparto de bancas, reelección) se escriben como funciones de Lean, y los teoremas prueban qué pasa con ellas: a veces para los números de hoy, a veces para todos los casos posibles. Por ejemplo, este teorema dice que, con la Ley 26.122, un bloque de 36 senadores alcanza para que un DNU siga vigente:</p>
+<div class="ejemplo"><div class="lado"><pre>theorem treinta_y_seis_senadores : subsiste .ambas 0 36 = true := by decide</pre></div></div>
+<ul class="mods" id="mods"></ul>
+<div class="ir-est"><p><b>Modo estudiante.</b> Cada artículo al lado de su formalización en Lean, con cada teorema explicado en castellano.</p><a class="btn" href="estudiante.html">Abrir el modo estudiante</a></div>
+
+<h2 id="simuladores">Simuladores</h2>
+<p>Los <a href="simuladores.html">simuladores</a> son JavaScript, no Lean, pero aplican la misma regla: las funciones están traducidas una a una de <code>ArgenLEAN/Model/*.lean</code>, con enteros y las mismas comparaciones. Un test (<code>tools/test_simuladores.mjs</code>) corre en cada cambio y verifica que el JavaScript reproduce cada teorema. Los botones «Casos demostrados» cargan exactamente esos casos.</p>
+
+<h2 id="auditoria">Auditoría</h2>
+<p>Una demostración en Lean puede hacer trampa de tres maneras: dejar un hueco (<code>sorry</code>), confiar en código compilado sin que el kernel lo revise (<code>native_decide</code>) o agregar axiomas propios. <code>tools/audit.sh</code> revisa que no haya ninguna de las tres y lista los axiomas de cada teorema (<code>#print axioms</code>). Corre en cada cambio, junto con la compilación.</p>
+
+<h2 id="circuito">El circuito completo</h2>
+<ol class="circuito">
+<li><p><code>tools/fetch.py</code> descarga la Ley 24.430 de InfoLEG y registra su huella SHA-256.</p></li>
+<li><p><code>tools/parse.py</code> la separa en 148 disposiciones.</p></li>
+<li><p><code>tools/gen_lean.py</code> escribe cada disposición como un número natural en <code>ArgenLEAN/Const/</code>.</p></li>
+<li><p><code>tools/hallazgos.py</code> genera los teoremas de los hallazgos y el JSON que usa el sitio, desde una única fuente.</p></li>
+<li><p><code>lake build</code> compila todo y <code>tools/audit.sh</code> verifica que no haya atajos.</p></li>
+<li><p><code>tools/build_site.py</code> arma este sitio. Si cualquier paso anterior falla, no se publica.</p></li>
+</ol>
+<p id="huella" class="mut"></p>
+
+<h2 id="limites">Límites</h2>
+<p>Es un modelo de la <b>letra</b>. No sabe de jurisprudencia, de reglamentos de las Cámaras ni de cómo se resolvieron en los hechos los choques que encuentra. Donde la letra admite varias lecturas, el modelo las separa (el art. 30 tiene tres). Las interpretaciones marcadas como tales no fueron revisadas por abogados. No es una edición oficial ni asesoramiento legal.</p>
+<p>Inspirado en <a href="https://github.com/maria-rcks/chiLEAN">chiLEAN</a> (Chile) y <a href="https://github.com/Kuberwastaken/leanvidhan">leanvidhan</a> (India). El código está en <a href="https://github.com/agustindelmonti/ArgenLEAN">GitHub</a> bajo licencia Apache 2.0.</p>
+</article>
+</div>
+__PIE__
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('es-AR');
+const REPO='https://github.com/agustindelmonti/ArgenLEAN/blob/main/';
+$('cifras').innerHTML=[[fmt(D.teoremas),'teoremas auditados'],[D.constitucion.length,'disposiciones cargadas'],[fmt(D.hallazgos.total_bytes),'bytes del texto oficial'],[D.modelos.length,'modelos de reglas'],['0','huecos, atajos o axiomas propios']].map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+$('mods').innerHTML=D.modelos.map(m=>`<li><b>${m.titulo}</b><p>${m.texto}</p><a href="${REPO}${m.archivo}">${m.archivo}</a></li>`).join('');
+const M=D.manifest.source;$('huella').innerHTML=`Texto usado: InfoLEG, descargado el ${M.retrieved}. SHA-256 del HTML: <code>${M.sha256}</code>.`;
+</script>
+</body>
+</html>
