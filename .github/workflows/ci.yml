@@ -21,6 +21,7 @@ jobs:
           python3 tools/hallazgos.py
           python3 tools/export.py
           python3 tools/gen_audit.py
+          python3 tools/lean_index.py
           git diff --exit-code
       - name: Sitio
         run: python3 tools/build_site.py
