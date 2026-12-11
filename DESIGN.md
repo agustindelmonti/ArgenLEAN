@@ -34,7 +34,7 @@ Estrategia: neutros teñidos de azul más tres roles con significado fijo (celes
 
 - **Barra:** franja celeste-blanco-celeste de 4 px, marca con sol chico, links; «Cómo funciona» va separado como botón con borde.
 - **Botones:** `.btn` (tinta llena) y `.btn.sec` (contorno). Radio 6 px.
-- **Sellos:** `.badge.b-lean` → «Comprobado»; `.badge.b-read` → «Interpretación». Mayúsculas chicas con punto, borde de 1,5 px, radio 3 px (sello de goma, no píldora).
+- **Sellos:** `.badge.b-lean` → «Comprobado»; `.badge.b-sup` → «Cuenta con supuestos» (tinta secundaria, borde punteado); `.badge.b-read` → «Interpretación». Mayúsculas chicas con punto, borde de 1,5 px, radio 3 px (sello de goma, no píldora).
 - **Calcomanía del sol:** `__SOL__` en las plantillas; SVG dibujado en `tools/sol.py` (16 rayos rectos, 16 flamígeros, troquel blanco). Los rayos giran (120 s por vuelta) y se pega con una animación al cargar.
 - **Libro** (`constitucion.html`): tapa celeste, pliego de dos páginas (izquierda: sección, número grande, vigencia, notas; derecha: texto con marcas), cantos de hojas cuyo grosor indica la posición en la Constitución, folios. Pasar de artículo gira una hoja en 3D (`.hoja-gira`, Web Animations). En pantallas angostas es una sola página. Sin animación con `prefers-reduced-motion`.
 - **Marcas en el texto:** tachado sobre lacre claro (ya no rige), subrayado punteado celeste (repetido), recuadro punteado sol (errata), subrayado celeste (mayoría), subrayado rayado sol (interpretación), fondo sol (búsqueda).

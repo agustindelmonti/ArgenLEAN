@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Modo estudiante · ArgenLEAN</title>
-<meta name="description" content="Cada artículo de la Constitución Nacional al lado de su formalización en Lean 4, con los teoremas explicados en castellano.">
+<meta name="description" content="Cada artículo de la Constitución Nacional al lado de lo que Lean 4 comprueba sobre él, con los teoremas explicados en castellano.">
 <style>__CSS__</style>
 <style>
 .es-hero p{max-width:72ch}
@@ -34,7 +34,7 @@ __NAV__
 <main>
 <section class="es-hero">
 <p style="margin:0"><a href="como-funciona.html">← Cómo funciona</a></p>
-<h1>La Constitución, artículo por artículo, como teoremas</h1>
+<h1>La Constitución, artículo por artículo, con lo que Lean comprueba de cada uno</h1>
 <p>A la izquierda, el texto oficial. A la derecha, lo que <a href="https://lean-lang.org">Lean</a> prueba sobre ese artículo: citas exactas, ausencias, repeticiones y modelos de las reglas (mayorías, veto, DNU, reelección). Cada teorema viene explicado en castellano, y debajo está el código y cómo se prueba.</p>
 </section>
 
@@ -42,10 +42,10 @@ __NAV__
 <div><b>1. El texto es código</b>Los 148 textos de la Constitución están cargados en Lean byte por byte desde InfoLEG. Un artículo es un dato, no una paráfrasis.</div>
 <div><b>2. Un teorema es una afirmación con prueba</b>«El art. 30 dice "dos terceras partes, al menos, de sus miembros"» o «con 36 senadores un DNU sigue vigente». Lean no acepta la afirmación sin prueba.</div>
 <div><b>3. El kernel lo verifica</b>El núcleo de Lean revisa cada prueba. Si una cita tiene una tilde de más o una cuenta da distinto, el proyecto no compila y el sitio no se publica.</div>
-<div><b>4. Lo que no prueba</b>Los modelos formalizan la letra, no la jurisprudencia ni la práctica parlamentaria. Donde la letra admite varias lecturas, el modelo las separa (art. 30). No es asesoramiento legal.</div>
+<div><b>4. Lo que no prueba</b>La mayoría de los teoremas son citas: prueban que una frase está en el texto, no qué significa. Los modelos traducen algunas reglas con números a cuentas, con supuestos, y no se deducen del texto. Nada de esto cubre la jurisprudencia ni la práctica parlamentaria. Donde la letra admite varias lecturas, el modelo las separa (art. 30). No es asesoramiento legal.</div>
 </div>
 
-<h2 id="articulos">Artículos formalizados</h2>
+<h2 id="articulos">Artículos con citas o reglas comprobadas</h2>
 <p class="es-cnt" id="es-cnt"></p>
 <div class="es-tools">
 <input type="search" id="es-q" placeholder="Buscar en artículos y teoremas: veto, quórum, jurados, 36…" aria-label="Buscar">
@@ -96,7 +96,7 @@ __PIE__
       if (t.textContent.length <= 600) t.classList.add("full");
     });
     var nt = Object.keys(L.teoremas).length;
-    document.getElementById("es-cnt").textContent = lista.length + " disposiciones con formalización · " + nt + " teoremas indexados · " + Object.keys(L.modelos).length + " modelos";
+    document.getElementById("es-cnt").textContent = lista.length + " disposiciones con al menos una cita o regla · " + nt + " teoremas indexados · " + Object.keys(L.modelos).length + " modelos";
 
     document.getElementById("es-gen").innerHTML = '<div class="le" style="padding:4px 14px">' +
       L.generales.map(function (n) { return E.teorema(L.teoremas[n], L); }).join("") + "</div>";
@@ -114,7 +114,7 @@ __PIE__
         var ok = el.dataset.f.split(" ").indexOf(filtro) >= 0 && (!nq || el.dataset.q.indexOf(nq) >= 0);
         el.hidden = !ok; if (ok) vis++;
       });
-      document.getElementById("es-cnt").textContent = vis + " de " + lista.length + " disposiciones con formalización · " + nt + " teoremas · " + Object.keys(L.modelos).length + " modelos";
+      document.getElementById("es-cnt").textContent = vis + " de " + lista.length + " disposiciones con al menos una cita o regla · " + nt + " teoremas · " + Object.keys(L.modelos).length + " modelos";
     }
     document.getElementById("es-q").addEventListener("input", function (e) { q = e.target.value; aplicar(); });
     Array.prototype.forEach.call(document.querySelectorAll(".es-tools button[data-f]"), function (b) {

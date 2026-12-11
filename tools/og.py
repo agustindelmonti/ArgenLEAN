@@ -15,16 +15,16 @@ from sol import sol  # noqa: E402
 # slug -> (titular, bajada). El <em> va en celeste, como en la portada.
 LAMINAS = {
     "index": ("La&nbsp;Constitución, revisada <em>letra por letra</em>.",
-              "El 10,6 % ya no rige. La letra pide 1395 diputados. Hay 5 erratas en el texto oficial."),
+              "Casi el 10 % ya no rige. 36 senadores pueden sostener un DNU. El texto publicado tiene erratas."),
     "constitucion": ("Leé la Constitución <em>como un libro</em>.",
                      "Artículo por artículo, con lo que ya no rige tachado."),
     "hallazgos": ("Lo que apareció al <em>revisarla</em>.",
-                  "Un 10,6 % que ya no rige, 18 redacciones para 23 mayorías y 5 erratas."),
+                  "Lo que ya no rige, tres mayorías ambiguas, frases repetidas y erratas."),
     "simuladores": ("¿Alcanzan <em>los votos</em>?",
                     "Veto, DNU, reforma, reelección y balotaje, con la regla tal como está escrita."),
     "grafo": ("Qué artículo <em>cita a cuál</em>.",
               "El mapa de remisiones de la Constitución, con lo vigente y lo que ya no rige."),
-    "como-funciona": ("Cada dato, <em>demostrado</em>.",
+    "como-funciona": ("Cada cita y cada cuenta, <em>comprobadas</em>.",
                       "La Constitución cargada en Lean 4 y revisada por computadora."),
 }
 

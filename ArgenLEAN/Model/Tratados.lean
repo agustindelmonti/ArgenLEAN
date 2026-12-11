@@ -34,12 +34,14 @@ theorem ley_comun : votos diputados .presentesConQuorum = 65 ∧ votos senadores
 theorem jerarquia : votos diputados .dosTerciosTotalidad = 172 ∧ votos senadores .dosTerciosTotalidad = 48 := by
   decide
 
-/-- Aprobar un tratado de derechos humanos (65 diputados, 19 senadores) cuesta menos
-    de la mitad de votos que denunciarlo una vez que tiene jerarquía (172 y 48). -/
+/-- Aprobar un tratado como ley común (65 diputados, 19 senadores con quórum justo)
+    cuesta menos de la mitad de votos que denunciar uno con jerarquía constitucional
+    (172 y 48). Ojo: darle jerarquía a un tratado posterior a 1994 cuesta lo mismo
+    que denunciarlo; la asimetría es plena para los once que la recibieron en 1994. -/
 theorem trinquete : 2 * votos diputados .presentesConQuorum < votos diputados .dosTerciosTotalidad ∧
     2 * votos senadores .presentesConQuorum < votos senadores .dosTerciosTotalidad := by decide
 
-/-- Una minoría de 86 diputados o 25 senadores impide la denuncia para siempre. -/
+/-- Con las Cámaras completas, 86 diputados o 25 senadores impiden la denuncia. -/
 theorem minoria_de_bloqueo :
     diputados - votos diputados .dosTerciosTotalidad + 1 = 86 ∧
     senadores - votos senadores .dosTerciosTotalidad + 1 = 25 := by decide

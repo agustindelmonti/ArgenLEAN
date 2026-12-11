@@ -2,7 +2,7 @@
 
 ## Qué es
 
-La Constitución de la Nación Argentina (texto oficial de 1994, Ley 24.430) cargada letra por letra en un sistema que comprueba cada cita y demuestra cada cuenta. El sitio público (https://argenlean.vercel.app) muestra lo que aparece al hacerlo: partes que ya no rigen, mayorías escritas de 18 maneras, números que no cierran, frases repetidas y erratas.
+La Constitución de la Nación Argentina (texto oficial de 1994, Ley 24.430) cargada letra por letra en un sistema que comprueba cada cita y demuestra cada cuenta. Las clasificaciones (qué ya no rige, qué es una errata) y las lecturas jurídicas son nuestras, y se marcan así. El sitio público (https://argenlean.vercel.app) muestra lo que aparece al hacerlo: partes que ya no rigen, mayorías escritas de 18 maneras, números que no cierran, frases repetidas y erratas.
 
 ## Para quién
 
@@ -22,5 +22,5 @@ La Constitución de la Nación Argentina (texto oficial de 1994, Ley 24.430) car
 - Sitio estático: `tools/build_site.py` arma `site/dist/` desde `site/pages/*.html`, `site/common.css` y `data/*.json`. Sin frameworks ni build de JS.
 - Anclas públicas estables: `constitucion.html#art-<id>`, `hallazgos.html#kpi-<id>` (antes `index.html#kpi-<id>`, que redirige), `simuladores.html#<sim>`, `grafo.html#art-<id>`.
 - La palabra «Lean», nombres de teoremas, rutas de archivos y vocabulario de programación solo aparecen en `como-funciona.html` y `estudiante.html`.
-- No es una edición oficial ni asesoramiento legal; las lecturas jurídicas se marcan como interpretación.
+- No es una edición oficial ni asesoramiento legal. Tres sellos: «Comprobado» (la frase es el enunciado de un teorema), «Cuenta con supuestos» (resultado de un modelo con datos o supuestos externos) e «Interpretación» (lectura o selección nuestra).
 - Reglas de redacción y diseño: `.claude/skills/argenlean-redaccion/SKILL.md`. Sistema visual: `DESIGN.md`.

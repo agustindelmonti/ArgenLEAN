@@ -50,14 +50,19 @@ theorem bytes_fragmentos : (fragmentosMuertos.map (·.2.len)).sum = 1339 := by d
 
 /-! ## Disposiciones transitorias agotadas -/
 
-def transitoriasAgotadas : List Article := [t3, t4, t5, t6, t8, t9, t10, t11, t12, t13, t14, t15, t16, t17]
+def transitoriasAgotadas : List Article := [t3, t4, t5, t8, t9, t10, t11, t12, t13, t14, t15, t16, t17]
 
-theorem bytes_transitorias : (transitoriasAgotadas.map (·.text.len)).sum = 7127 := by decide +kernel
+theorem bytes_transitorias : (transitoriasAgotadas.map (·.text.len)).sum = 6304 := by decide +kernel
 
 theorem total_texto : (constitution.map (·.text.len)).sum = 79367 := total_bytes
 
-/-- Derecho muerto: 10.7 % de los bytes del texto. -/
-theorem por_mil_muerto : (1339 + 7127) * 1000 / 79367 = 106 := by decide
+/-- Fragmentos que ya no rigen más transitorias agotadas: 9,6 % de los bytes del texto
+    (por mil, truncado). Usa las sumas de arriba: si cambia la selección, cambia el número. La
+    selección es nuestra; la T6 (incumplida) no se cuenta. -/
+theorem por_mil_muerto :
+    ((fragmentosMuertos.map (·.2.len)).sum + (transitoriasAgotadas.map (·.text.len)).sum) * 1000
+      / (constitution.map (·.text.len)).sum = 96 := by
+  rw [bytes_fragmentos, bytes_transitorias, total_bytes]
 
 /-! ## Redundancias -/
 
@@ -182,10 +187,14 @@ absent art30_sin_totalidad : a30 lacks "totalidad"
 /-- El art. 126 no prohíbe a las provincias un código del trabajo. -/
 absent art126_sin_trabajo : a126 lacks "Trabajo"
 
-/-- Ninguna disposición sobre estado de sitio fija días. -/
+/-- Los arts. 23 y 61 no dicen «días». Los arts. 75 y 99 también tratan el estado de sitio, pero
+    dicen «días» en otros incisos: hasta que el texto se divida en incisos no se pueden chequear. -/
 theorem sitio_sin_dias : a23.speaks law!"días" = false ∧ a61.speaks law!"días" = false := by decide +kernel
 
-/-! ## Mayorías: 23 umbrales, 18 redacciones distintas -/
+/-! ## Mayorías especiales: 23 relevadas (selección nuestra, no exhaustiva)
+
+Cada cita prueba que la frase está en el artículo, no en el inciso que dice el comentario:
+el texto todavía no está dividido en incisos. -/
 
 /-- Declarar la necesidad de reforma (base: miembros (sin calificar)). -/
 cite mayoria0 : a30 says "dos terceras partes, al menos, de sus miembros"
@@ -259,12 +268,12 @@ cite mayoria22 : a114 says "mayoría absoluta de la totalidad de los miembros de
 /-! ## Erratas -/
 
 /-- Las otras 16 transitorias usan el femenino (Primera, Segunda...). La undécima dice 'Undécimo'. -/
-theorem errata0 : Says t11 (law!"Undécimo.") ∧ t11.speaks (law!"Undécima.") = false :=
-  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩
+theorem errata0 : Says t11 (law!"Undécimo.") ∧ t11.speaks (law!"Undécima.") = false ∧ Says t12 (law!"Duodécima.") :=
+  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel, Article.speaks_iff.mp (by decide +kernel)⟩
 
-/-- Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA) que usan los 130 encabezados. -/
-theorem errata1 : Says a123 (law!"Artículo 5° ") ∧ a123.speaks (law!"Artículo 5º ") = false :=
-  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩
+/-- Usa el signo de grado (°, U+00B0) en vez del ordinal (º, U+00BA), que es el que usan la remisión del art. 17 («Artículo 4º») y los encabezados de los arts. 1 a 9. -/
+theorem errata1 : Says a123 (law!"Artículo 5° ") ∧ a123.speaks (law!"Artículo 5º ") = false ∧ Says a17 (law!"Artículo 4º") :=
+  ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel, Article.speaks_iff.mp (by decide +kernel)⟩
 
 /-- Falta el punto final del tercer párrafo. -/
 theorem errata2 : Says t15 (law!"de esta Constitución\nHasta tanto") ∧ t15.speaks (law!"de esta Constitución.\nHasta tanto") = false :=
@@ -273,6 +282,10 @@ theorem errata2 : Says t15 (law!"de esta Constitución\nHasta tanto") ∧ t15.sp
 /-- Falta puntuación entre dos oraciones. -/
 theorem errata3 : Says t12 (law!"el 8 de julio de 1995 hasta esa fecha") ∧ t12.speaks (law!"el 8 de julio de 1995; hasta esa fecha") = false :=
   ⟨Article.speaks_iff.mp (by decide +kernel), by decide +kernel⟩
+
+/-- Inc. 24, denuncia de tratados de integración: «da» en lugar de «de». Las otras seis veces el art. 75 dice «de los miembros». -/
+theorem errata4 : Says a75 (law!"la totalidad da los miembros") ∧ Says a75 (law!"la totalidad de los miembros") :=
+  ⟨Article.speaks_iff.mp (by decide +kernel), Article.speaks_iff.mp (by decide +kernel)⟩
 
 /-- La transitoria decimosexta termina sin punto final. -/
 theorem errata_t16_sin_punto : t16.text.slice (t16.text.len - 1) 1 ≠ law!"." := by decide +kernel

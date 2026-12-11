@@ -7,8 +7,10 @@ Si han sido reelectos o se han sucedido recíprocamente no pueden ser elegidos
 para ninguno de ambos cargos, sino con el intervalo de un período."
 
 Una carrera es una lista de períodos: `true` si la persona ejerce la presidencia
-o la vicepresidencia. La regla prohíbe tres períodos consecutivos y nada más: no
-hay tope total.
+o la vicepresidencia. Que la vicepresidencia cuente igual que la presidencia
+("sucederse recíprocamente") es una decisión de modelado, no algo que se
+deduzca: el modelo no distingue los dos cargos. La regla prohíbe tres períodos
+consecutivos y nada más: no hay tope total.
 -/
 
 namespace Argen.Reeleccion
@@ -40,17 +42,14 @@ theorem dos_y_vuelve : legal [true, true, false, true, true] = true := by decide
 /-- En 40 años (10 períodos) se pueden ejercer 7 períodos: 28 años. -/
 theorem diez_periodos_siete : maximo 10 = 7 := by decide +kernel
 
-/-- La cota exacta es `n - n / 3`: verificada por búsqueda exhaustiva sobre las
-    2¹⁰ carreras posibles para cada `n ≤ 10`. -/
+/-- La cota exacta es `n - n / 3`, verificada por búsqueda exhaustiva sobre todas
+    las carreras posibles para cada `n ≤ 10`. No está probada para todo `n`. -/
 theorem cota_exhaustiva : (List.range 11).all (fun n => maximo n == n - n / 3) = true := by
   decide +kernel
 
-/-- El patrón "dos y descanso" es legal y alcanza la cota para todo horizonte probado. -/
+/-- El patrón "dos y descanso" es legal y alcanza la cota, comprobado para `n ≤ 30`. -/
 theorem patron_optimo : (List.range 31).all
     (fun n => legal (patron n) && periodos (patron n) == n - n / 3) = true := by
   decide +kernel
-
-/-- La vicepresidencia cuenta: presidente → vice → presidente es tres períodos consecutivos. -/
-theorem vice_cuenta : legal [true, true, true] = false := by decide
 
 end Argen.Reeleccion

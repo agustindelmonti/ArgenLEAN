@@ -3,9 +3,13 @@
 
 El estado de sitio se declara "por un término limitado" (art. 99 inc. 16) y lo
 declara o aprueba el Congreso. La Constitución no fija ningún número: ni días
-por declaración, ni cantidad de prórrogas, ni duración total. El modelo lo
-muestra: cualquier horizonte se alcanza con declaraciones sucesivas de término
-finito, cada una legal por separado.
+por declaración, ni cantidad de prórrogas, ni duración total (esto es lectura del
+texto; el kernel solo comprueba que los arts. 23 y 61 no dicen «días»).
+
+El modelo no tiene ninguna restricción, porque la letra no da una cota numérica:
+el teorema muestra que, así, cualquier horizonte se cubre con declaraciones
+finitas. Si «término limitado» tiene un límite, viene de la interpretación
+(razonabilidad, control judicial), que el modelo no representa.
 -/
 
 namespace Argen.EstadoSitio

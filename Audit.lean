@@ -98,6 +98,7 @@ import ArgenLEAN
 #print axioms Argen.Hallazgos.errata1
 #print axioms Argen.Hallazgos.errata2
 #print axioms Argen.Hallazgos.errata3
+#print axioms Argen.Hallazgos.errata4
 #print axioms Argen.Hallazgos.errata_t16_sin_punto
 #print axioms Argen.Referencias.a17_a4
 #print axioms Argen.Referencias.a36_a29
@@ -185,13 +186,13 @@ import ArgenLEAN
 #print axioms Argen.Mayorias.dos_tercios_dip_spec
 #print axioms Argen.Mayorias.dos_tercios_sen_spec
 #print axioms Argen.Mayorias.presentes_mitad
+#print axioms Argen.Mayorias.congreso_unido_min
 #print axioms Argen.Mayorias.diputados_solos_alcanzan
 #print axioms Argen.Reeleccion.tres_seguidos_prohibido
 #print axioms Argen.Reeleccion.dos_y_vuelve
 #print axioms Argen.Reeleccion.diez_periodos_siete
 #print axioms Argen.Reeleccion.cota_exhaustiva
 #print axioms Argen.Reeleccion.patron_optimo
-#print axioms Argen.Reeleccion.vice_cuenta
 #print axioms Argen.Senado.total_bancas
 #print axioms Argen.Senado.barrida_es_dos_tercios
 #print axioms Argen.Senado.barrida_spec

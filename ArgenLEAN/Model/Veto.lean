@@ -7,6 +7,10 @@ Cámaras lo sancionan" por "mayoría de dos tercios de votos". Dos tercios de
 *votos*, no de miembros. Art. 64: cada Cámara sesiona con la mayoría absoluta de
 sus miembros.
 
+Supuesto del modelo: todos los presentes votan (sin abstenciones), así que «votos»
+se cuenta como «presentes». Si las abstenciones no cuentan como votos, el umbral
+puede ser todavía menor.
+
 El kernel verifica que con quórum justo alcanzan 86 diputados (33 % de la Cámara)
 y 25 senadores (35 % del Senado) para insistir contra el veto, la misma cantidad
 que con el cuerpo completo alcanza para **bloquear** la insistencia.

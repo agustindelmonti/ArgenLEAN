@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cómo funciona · ArgenLEAN</title>
-<meta name="description" content="Cómo ArgenLEAN comprueba cada dato: la Constitución argentina cargada en Lean 4, citas y cuentas demostradas, auditoría y límites.">
+<meta name="description" content="Cómo ArgenLEAN comprueba citas y cuentas: la Constitución argentina cargada en Lean 4, qué prueba la computadora y qué no, auditoría y límites.">
 <style>__CSS__
 .doc{display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;align-items:start}
 .doc aside{position:sticky;top:84px;font-size:.9rem}
@@ -41,36 +41,42 @@
 __NAV__
 <main>
 <h1>Cómo funciona</h1>
-<p class="entrada">Cada dato de ArgenLEAN tiene una demostración que revisó una computadora. Así se hace.</p>
+<p class="entrada">Cada cita y cada cuenta de ArgenLEAN las revisa una computadora. Las clasificaciones y las lecturas jurídicas, no. Así se hace.</p>
 <div class="cifras" id="cifras"></div>
 <div class="doc">
 <aside aria-label="En esta página"><b>En esta página</b>
-<a href="#lean">Qué es Lean</a><a href="#texto">El texto como dato</a><a href="#citas">Citas que no pueden estar mal</a><a href="#modelos">Modelos de las reglas</a><a href="#simuladores">Simuladores</a><a href="#auditoria">Auditoría</a><a href="#circuito">El circuito completo</a><a href="#limites">Límites</a><a href="#colabora">Colaborá</a></aside>
+<a href="#lean">Qué es Lean</a><a href="#texto">El texto como dato</a><a href="#citas">Citas que no pueden estar mal copiadas</a><a href="#modelos">Modelos de las reglas</a><a href="#sellos">Qué prueba y qué no</a><a href="#simuladores">Simuladores</a><a href="#auditoria">Auditoría</a><a href="#circuito">El circuito completo</a><a href="#limites">Límites</a><a href="#colabora">Colaborá</a></aside>
 <article>
 <h2 id="lean">Qué es Lean</h2>
 <p><a href="https://lean-lang.org">Lean 4</a> es un lenguaje de programación y, a la vez, un asistente de pruebas: se le escribe una afirmación junto con su demostración, y un programa chico y muy revisado, el <i>kernel</i>, chequea que la demostración sea correcta. Si no lo es, el proyecto no compila. Se usa para formalizar matemática y para verificar software crítico.</p>
-<p>ArgenLEAN usa Lean para que cada dato del sitio tenga una demostración que una computadora revisó. Cuando el resto del sitio dice <span class="badge b-lean">Comprobado</span>, quiere decir que detrás hay un teorema de Lean.</p>
+<p>ArgenLEAN usa Lean para dos cosas: comprobar que cada cita está, letra por letra, en el texto, y demostrar las cuentas de algunas reglas con números. Lo que Lean prueba y lo que no está explicado en <a href="#sellos">Qué prueba y qué no</a>.</p>
 
 <h2 id="texto">El texto como dato</h2>
 <p>La Constitución se baja de InfoLEG (Ley 24.430) y se separa en 148 disposiciones: el Preámbulo, 129 artículos (con el 14 bis) y 17 transitorias. Solo se normalizan espacios y saltos de línea del HTML. Cada disposición queda en Lean como un número natural enorme: sus bytes UTF-8 en base 256. Así, preguntar si una frase está en un artículo es una cuenta que el kernel puede hacer y verificar.</p>
 
-<h2 id="citas">Citas que no pueden estar mal</h2>
+<h2 id="citas">Citas que no pueden estar mal copiadas</h2>
 <p>Dos comandos propios convierten una cita en un teorema. <code>cite</code> prueba que una frase está, byte por byte, en un artículo; <code>absent</code> prueba que no está.</p>
 <div class="ejemplo">
  <div class="lado"><div class="rot">En Lean</div><pre>cite necesidad_reforma : a30 says "dos terceras partes, al menos, de sus miembros"
 absent sin_plazo : a23 lacks "días"</pre></div>
  <div class="lado"><div class="rot">En castellano</div><p class="letra" style="margin:0">El artículo 30 dice «dos terceras partes, al menos, de sus miembros». El artículo 23 no dice «días» en ninguna parte.</p></div>
 </div>
-<p>Si alguien cambia una tilde de la cita, el archivo no compila y el error muestra el texto real del artículo. Por eso las citas del sitio no pueden estar mal copiadas.</p>
+<p>Si alguien cambia una tilde de la cita, el archivo no compila y el error muestra el texto real del artículo. Por eso las citas del sitio no pueden estar mal copiadas. Es una comparación literal: una frase que diga lo mismo con otras palabras no coincide, y una cita prueba que la frase está en el artículo, no en qué inciso.</p>
 
 <h2 id="modelos">Modelos de las reglas</h2>
-<p>Las reglas con números (mayorías, quórum, veto, reparto de bancas, reelección) se escriben como funciones de Lean, y los teoremas prueban qué pasa con ellas: a veces para los números de hoy, a veces para todos los casos posibles. Por ejemplo, este teorema dice que, con la Ley 26.122, un bloque de 36 senadores alcanza para que un DNU siga vigente:</p>
+<p>Las reglas con números (mayorías, quórum, veto, reparto de bancas, reelección) se escriben como funciones de Lean, y los teoremas prueban qué pasa con ellas: casi siempre para los números de hoy (257 diputados, 72 senadores) y en unos pocos casos para cualquier número. Cada modelo tiene supuestos escritos en su archivo: una ley que no está en la Constitución, un censo, cómo vota cada bloque. Por ejemplo, este teorema dice que, con la Ley 26.122, un bloque de 36 senadores alcanza para que un DNU siga vigente:</p>
 <div class="ejemplo"><div class="lado"><pre>theorem treinta_y_seis_senadores : subsiste .ambas 0 36 = true := by decide</pre></div></div>
 <ul class="mods" id="mods"></ul>
 <div class="ir-est"><p><b>Modo estudiante.</b> Cada artículo al lado de su formalización en Lean, con cada teorema explicado en castellano.</p><a class="btn" href="estudiante.html">Abrir el modo estudiante</a></div>
 
+<h2 id="sellos">Qué prueba y qué no</h2>
+<p><span class="badge b-lean">Comprobado</span> La frase publicada es, tal cual, lo que dice un teorema: que una cita está en un artículo, que una palabra no aparece, en qué artículos aparece una frase, cuánto suman ciertos fragmentos.</p>
+<p><span class="badge b-sup">Cuenta con supuestos</span> La cuenta está demostrada, pero dentro de un modelo: depende de datos que no salen del texto (la Ley 26.122, el censo, las 257 bancas) o de cómo se supone que vota cada uno.</p>
+<p><span class="badge b-read">Interpretación</span> La cita es exacta; la lectura jurídica o histórica es nuestra.</p>
+<p>Lo que ninguna de las tres cosas cubre: qué fragmentos cuentan como «ya no rige», qué pasajes son repeticiones, qué es una errata y qué mayorías hay. Esas listas las armamos leyendo el texto; Lean comprueba cada cita y hace las sumas. Los modelos tampoco se deducen del texto: están escritos a mano a partir de él, y si un artículo cambiara, el modelo no se enteraría. Conectar los modelos con las citas es el próximo paso.</p>
+
 <h2 id="simuladores">Simuladores</h2>
-<p>Los <a href="simuladores.html">simuladores</a> son JavaScript, no Lean, pero aplican la misma regla: las funciones están traducidas una a una de <code>ArgenLEAN/Model/*.lean</code>, con enteros y las mismas comparaciones. Un test (<code>tools/test_simuladores.mjs</code>) corre en cada cambio y verifica que el JavaScript reproduce cada teorema. Los botones «Casos demostrados» cargan exactamente esos casos.</p>
+<p>Los <a href="simuladores.html">simuladores</a> son JavaScript, no Lean, pero aplican la misma regla: las funciones están traducidas una a una de <code>ArgenLEAN/Model/*.lean</code>, con enteros y las mismas comparaciones. Un test (<code>tools/test_simuladores.mjs</code>) corre en cada cambio y verifica que el JavaScript reproduce cada teorema. Los botones «Casos demostrados» cargan exactamente esos casos. El test compara resultados en rangos acotados; no es una demostración de que el JavaScript y Lean sean equivalentes.</p>
 
 <h2 id="auditoria">Auditoría</h2>
 <p>Una demostración en Lean puede hacer trampa de tres maneras: dejar un hueco (<code>sorry</code>), confiar en código compilado sin que el kernel lo revise (<code>native_decide</code>) o agregar axiomas propios. <code>tools/audit.sh</code> revisa que no haya ninguna de las tres y lista los axiomas de cada teorema (<code>#print axioms</code>). Corre en cada cambio, junto con la compilación.</p>
@@ -87,7 +93,7 @@ absent sin_plazo : a23 lacks "días"</pre></div>
 <p id="huella" class="mut"></p>
 
 <h2 id="limites">Límites</h2>
-<p>Es un modelo de la <b>letra</b>. No sabe de jurisprudencia, de reglamentos de las Cámaras ni de cómo se resolvieron en los hechos los choques que encuentra. Donde la letra admite varias lecturas, el modelo las separa (el art. 30 tiene tres). Las interpretaciones marcadas como tales no fueron revisadas por abogados. No es una edición oficial ni asesoramiento legal.</p>
+<p>Es una revisión de la <b>letra</b>, tal como la publica InfoLEG. No sabe de jurisprudencia, de reglamentos de las Cámaras ni de cómo se resolvieron en los hechos los choques que encuentra. Donde la letra admite varias lecturas, el modelo las separa (el art. 30 tiene tres). Las interpretaciones marcadas como tales no fueron revisadas por abogados. No es una edición oficial ni asesoramiento legal.</p>
 
 <h2 id="colabora">Colaborá</h2>
 <p>Todo el código está en <a href="https://github.com/agustindelmonti/ArgenLEAN">GitHub</a>, bajo licencia Apache 2.0. Si una lectura te parece floja, un simulador no cierra o encontraste otra errata, abrí un <a href="https://github.com/agustindelmonti/ArgenLEAN/issues/new">issue</a>. Si sabés derecho, las interpretaciones son lo que más necesita revisión. Si programás, la <a href="https://github.com/agustindelmonti/ArgenLEAN/blob/main/CONTRIBUTING.md">guía para colaborar</a> explica cómo correrlo y qué falta.</p>
