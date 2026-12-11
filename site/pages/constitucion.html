@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Constitución, artículo por artículo · ArgenLEAN</title>
+<meta name="description" content="El texto oficial de la Constitución Nacional (1994) para leer y buscar artículo por artículo, con lo que sigue vigente, lo agotado, lo repetido y las erratas marcados.">
+<style>__CSS__</style>
+<style>
+.nv{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
+@media (max-width:820px){.nv{grid-template-columns:1fr}.nv-side{position:static!important;max-height:none!important;order:2;border-top:1px solid var(--line);padding-top:12px}}
+.nv-side{position:sticky;top:56px;max-height:calc(100vh - 72px);overflow:auto;font-size:.9rem;padding-right:6px}
+.nv-side details{margin:0 0 6px}.nv-side summary{cursor:pointer;color:var(--mut);font-weight:600;font-size:.82rem;padding:4px 0;list-style:none}
+.nv-side summary::-webkit-details-marker{display:none}.nv-side summary::before{content:"▸ ";}.nv-side details[open]>summary::before{content:"▾ "}
+.nv-side ul{list-style:none;margin:2px 0 6px;padding:0 0 0 10px;display:flex;flex-wrap:wrap;gap:3px}
+.nv-side li a{display:inline-flex;align-items:center;gap:3px;min-width:2.4em;justify-content:center;padding:1px 6px;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--fg);background:var(--card);font-variant-numeric:tabular-nums}
+.nv-side li a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.nv-side li a i,.dot{display:inline-block;width:6px;height:6px;border-radius:50%}
+.v-vigente{background:var(--lean)}.v-parcial{background:var(--read)}.v-agotada{background:var(--dead)}.v-incumplida{background:#8a5cc7}
+.nv-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.nv-top input[type=search]{flex:1;min-width:220px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)}
+.nv-top select{font:inherit;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)}
+.nv-res{color:var(--mut);font-size:.9rem;margin:0 0 10px}
+.hit{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 16px;margin:0 0 10px}
+.hit h4{margin:0 0 4px;font-size:1rem}.hit h4 a{text-decoration:none}.hit .snip{font-family:Georgia,"Times New Roman",serif;font-size:.95rem;margin:4px 0 0}
+.hit .meta{font-size:.8rem;color:var(--mut)}
+.ar{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:22px 26px}
+.ar .crumb{font-size:.82rem;color:var(--mut)}.ar h1{font-size:1.8rem;margin:.15em 0 .3em}
+.texto{font-family:Georgia,"Times New Roman",serif;font-size:1.06rem;line-height:1.7;white-space:pre-line;max-width:72ch;margin:14px 0}
+.texto mark,.leyenda mark{background:none;color:inherit;border-radius:3px;padding:0 1px;cursor:help}
+mark.m-muerto{background:color-mix(in srgb,var(--dead) 14%,transparent);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--dead) 55%,transparent)}
+mark.m-repetido{background:color-mix(in srgb,var(--acc) 14%,transparent);border-bottom:2px dotted var(--acc)}
+mark.m-errata{background:color-mix(in srgb,#e0a000 30%,transparent);outline:1px dashed #b07800}
+mark.m-mayoria{border-bottom:2px solid var(--lean)}
+mark.m-lectura{border-bottom:2px dashed var(--read)}
+mark.m-busca{background:#ffe066;color:#000}
+.texto a.ref{text-decoration:underline;text-decoration-thickness:1px}
+.vig{display:flex;gap:10px;align-items:flex-start;border-radius:10px;padding:10px 14px;margin:8px 0 0;background:var(--soft);font-size:.92rem}
+.vig b{white-space:nowrap}
+.leyenda{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;color:var(--mut);margin:6px 0 0}
+.leyenda span{display:inline-flex;gap:5px;align-items:center}.leyenda mark{font-family:Georgia,serif;padding:0 4px}
+.pan{margin:22px 0 0}.pan h3{font-size:1rem;margin:0 0 8px}
+.pan ul{margin:0;padding-left:18px}.pan li{margin:0 0 6px}
+.pan .q{font-family:Georgia,serif}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.tools a,.tools button{font:inherit;font-size:.88rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);text-decoration:none;cursor:pointer}
+.pn{display:flex;justify-content:space-between;gap:10px;margin:16px 0 0;font-size:.92rem}
+.lean-slot{margin:22px 0 0}
+kbd{font-size:.78rem;border:1px solid var(--line);border-radius:4px;padding:0 4px;background:var(--soft)}
+</style>
+</head>
+<body>
+__NAV__
+<main>
+<p class="mut" style="margin-top:0">Constitución de la Nación Argentina · texto oficial de 1994 (Ley 24.430)</p>
+<h1 style="margin-bottom:.2em">La Constitución, artículo por artículo</h1>
+<p class="mut" style="margin-top:0">El texto oficial completo. Cada artículo muestra si sigue vigente, qué partes ya no rigen, qué frases se repiten en otros artículos y las erratas del texto. Buscá una palabra o elegí un artículo. Atajos: <kbd>/</kbd> buscar, <kbd>←</kbd> <kbd>→</kbd> artículo anterior y siguiente.</p>
+<div class="nv">
+  <aside class="nv-side" id="side"></aside>
+  <section>
+    <div class="nv-top">
+      <input type="search" id="q" placeholder="Buscar: «jurados», «estado de sitio», «art 75»…" autocomplete="off">
+      <select id="fv" title="Filtrar por vigencia">
+        <option value="">Toda la Constitución</option>
+        <option value="vigente">Vigentes</option>
+        <option value="parcial">Con partes que ya no rigen</option>
+        <option value="agotada">Agotadas</option>
+        <option value="incumplida">Incumplidas</option>
+        <option value="hallazgos">Con hallazgos</option>
+      </select>
+    </div>
+    <div id="view"></div>
+  </section>
+</div>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(()=>{
+const D=JSON.parse(document.getElementById('data').textContent);
+const C=D.constitucion,H=D.hallazgos;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const byId=Object.fromEntries(C.map((d,i)=>[d.id,Object.assign(d,{i})]));
+const nombre=i=>i==='Preambulo'?'Preámbulo':i.startsWith('T')?'Transitoria '+i.slice(1):'Art. '+i.replace('bis',' bis');
+const href=i=>'#art-'+i;
+const link=i=>byId[i]?`<a href="${href(i)}">${nombre(i)}</a>`:esc(i);
+
+// ---------- vigencia ----------
+const TR=Object.fromEntries((H.muerto.transitorias||[]).map(t=>[t.id,t]));
+const FR={};(H.muerto.fragmentos||[]).forEach(f=>(FR[f.id]=FR[f.id]||[]).push(f));
+const VIG={
+ vigente:['Vigente','Rige hoy en su totalidad.'],
+ parcial:['Vigente, con partes que ya no rigen','Algunas frases regulan algo que ya ocurrió o ya no puede ocurrir. Están tachadas en el texto.'],
+ agotada:['Agotada','Disposición transitoria que ya cumplió su función: lo que ordenaba ya pasó.'],
+ incumplida:['Incumplida','Disposición transitoria con un plazo vencido sin que se haya cumplido lo que ordena.'],
+};
+const vig=d=>{const t=TR[d.id];if(t)return t.estado in VIG?t.estado:'vigente';return FR[d.id]?'parcial':'vigente'};
+
+// ---------- hallazgos por artículo ----------
+const HX={};const add=(id,k,v)=>{(HX[id]=HX[id]||{});(HX[id][k]=HX[id][k]||[]).push(v)};
+(H.erratas||[]).forEach(e=>add(e.id,'erratas',e));
+(H.redundancias||[]).forEach(r=>r.ids.forEach(id=>add(id,'redundancias',r)));
+(H.apariciones||[]).forEach(a=>a.ids.forEach(id=>add(id,'apariciones',a)));
+(H.mayorias||[]).forEach(m=>add(m.art,'mayorias',m));
+(H.citas||[]).forEach(c=>add(c.id,'citas',c));
+Object.keys(FR).forEach(id=>FR[id].forEach(f=>add(id,'muerto',f)));
+const conHallazgos=d=>!!HX[d.id]||vig(d)!=='vigente';
+
+// ---------- referencias entre artículos ----------
+const REF_RE=/Art[íi]culo\s+(\d+)(\s+bis)?/g;
+function refsDe(d){const out=[];const head=(d.text.match(/^Art[íi]culo\s+\d+(\s+bis)?/)||[''])[0].length;
+ for(const m of d.text.matchAll(REF_RE)){if(m.index<head)continue;const id=m[1]+(m[2]?'bis':'');if(byId[id]&&id!==d.id)out.push({id,start:m.index,end:m.index+m[0].length})}return out}
+const CITA={},CITADO={};
+if(D.referencias&&D.referencias.aristas){D.referencias.aristas.forEach(a=>{(CITA[a.de]=CITA[a.de]||new Set).add(a.a);(CITADO[a.a]=CITADO[a.a]||new Set).add(a.de)})}
+else C.forEach(d=>refsDe(d).forEach(r=>{(CITA[d.id]=CITA[d.id]||new Set).add(r.id);(CITADO[r.id]=CITADO[r.id]||new Set).add(d.id)}));
+const ord=s=>[...(s||[])].filter(i=>byId[i]).sort((a,b)=>byId[a].i-byId[b].i);
+
+// ---------- normalización para búsqueda (sin tildes ni mayúsculas) ----------
+const nc=c=>c.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const norm=s=>{let o='';for(const ch of s){const n=nc(ch);o+=n.length===1?n:ch.toLowerCase().slice(0,1)||' '}return o};
+// norm() preserva la longitud en unidades UTF-16 para todo el texto (sin astrales)
+C.forEach(d=>{d.n=norm(d.text)});
+function hits(d,qn){const r=[];if(!qn)return r;let k=d.n.indexOf(qn);while(k>=0&&r.length<500){r.push(k);k=d.n.indexOf(qn,k+qn.length)}return r}
+
+// ---------- marcas sobre el texto (rangos anidables) ----------
+function rangos(d,qn){const R=[],t=d.text;
+ const put=(cita,kind,attrs,all)=>{if(!cita)return;let k=t.indexOf(cita);while(k>=0){R.push({s:k,e:k+cita.length,kind,attrs});if(!all)break;k=t.indexOf(cita,k+cita.length)}};
+ (HX[d.id]?.erratas||[]).forEach(e=>put(e.dice,'errata',{title:`Errata. Dice «${e.dice.trim()}», debería decir «${e.deberia.trim()}». ${e.nota}`}));
+ (FR[d.id]||[]).forEach(f=>put(f.cita,'muerto',{title:`Ya no rige (desde ${f.desde}). ${f.motivo}`}));
+ (HX[d.id]?.redundancias||[]).forEach(r=>put(r.cita,'repetido',{title:`Esta frase aparece igual en ${r.ids.filter(x=>x!==d.id).map(nombre).join(', ')}. ${r.nota}`}));
+ (HX[d.id]?.mayorias||[]).forEach(m=>put(m.cita,'mayoria',{title:`Mayoría especial: ${m.que}. Base: ${m.base}.`}));
+ (HX[d.id]?.citas||[]).filter(c=>c.nivel==='Leído').forEach(c=>put(c.cita,'lectura',{title:c.nota}));
+ refsDe(d).forEach(r=>R.push({s:r.start,e:r.end,kind:'ref',id:r.id}));
+ if(qn)hits(d,qn).forEach(k=>R.push({s:k,e:k+qn.length,kind:'busca'}));
+ return R}
+function pintar(t,R){
+ R=R.filter(r=>r.e>r.s).sort((a,b)=>a.s-b.s||(b.e-b.s)-(a.e-a.s));
+ const root={s:0,e:t.length,kids:[]},stack=[root];
+ for(const r of R){while(stack.length>1&&r.s>=stack[stack.length-1].e)stack.pop();const top=stack[stack.length-1];
+  if(r.e>top.e)continue; // solapamiento parcial: se descarta
+  r.kids=[];top.kids.push(r);stack.push(r)}
+ const html=(n)=>{let o='',p=n.s;for(const k of n.kids){o+=esc(t.slice(p,k.s))+open(k)+html(k)+close(k);p=k.e}return o+esc(t.slice(p,n.e))};
+ const open=k=>k.kind==='ref'?`<a class="ref" href="${href(k.id)}" title="Ir a ${nombre(k.id)}">`:`<mark class="m-${k.kind}"${k.attrs?.title?` title="${esc(k.attrs.title)}"`:''}>`;
+ const close=k=>k.kind==='ref'?'</a>':'</mark>';
+ return html(root)}
+
+// ---------- índice lateral ----------
+const SECS=[];C.forEach(d=>{let s=SECS[SECS.length-1];if(!s||s.nombre!==d.seccion)SECS.push(s={nombre:d.seccion,ids:[]});s.ids.push(d.id)});
+const rotulo=s=>{const m=s.match(/^(Poder \S+) · .*?: (.*)$/);return m?m[1]+': '+m[2]:s.replace(/^.*?: /,'')};
+const corto=i=>i==='Preambulo'?'Preámbulo':i.startsWith('T')?i.slice(1):i.replace('bis',' bis');
+function side(cur){const fv=$('fv').value;
+ $('side').innerHTML=SECS.map((s,k)=>{const ids=s.ids.filter(i=>pasa(byId[i],fv));if(!ids.length)return'';
+  const open=!cur||s.ids.includes(cur)||fv;
+  return `<details${open?' open':''}><summary>${esc(rotulo(s.nombre))}</summary><ul>${ids.map(i=>`<li><a href="${href(i)}" class="${i===cur?'on':''}" title="${esc(byId[i].title)} · ${VIG[vig(byId[i])][0]}">${vig(byId[i])!=='vigente'?`<i class="v-${vig(byId[i])}"></i>`:''}${corto(i)}</a></li>`).join('')}</ul></details>`}).join('')}
+const pasa=(d,fv)=>!fv||(fv==='hallazgos'?conHallazgos(d):vig(d)===fv);
+
+// ---------- vistas ----------
+function snippet(d,k,len){const a=Math.max(0,k-70),b=Math.min(d.text.length,k+len+90);
+ return (a?'…':'')+pintar(d.text.slice(a,b),[{s:k-a,e:k-a+len,kind:'busca'}])+(b<d.text.length?'…':'')}
+function vistaLista(q){const fv=$('fv').value,qn=norm(q.trim());
+ let L=C.filter(d=>pasa(d,fv));let H2=[];
+ const directo=q.trim().match(/^(?:art(?:[íi]culo|\.)?\s*)?(\d{1,3})(?:\s*bis)?$/i)||q.trim().match(/^(?:transitoria|t)\s*(\d{1,2})$/i);
+ let ir='';if(directo){const id=/^(transitoria|t)/i.test(q.trim())?'T'+directo[1]:directo[1]+(/bis/i.test(q)?'bis':'');if(byId[id])ir=`<div class="hit"><h4><a href="${href(id)}">Ir a ${esc(byId[id].title)} →</a></h4></div>`}
+ if(qn){L=L.map(d=>({d,h:hits(d,qn)})).filter(x=>x.h.length);const tot=L.reduce((a,x)=>a+x.h.length,0);
+  $('view').innerHTML=ir+`<p class="nv-res">${tot} coincidencia${tot===1?'':'s'} en ${L.length} disposicion${L.length===1?'':'es'}.</p>`+L.map(({d,h})=>`<div class="hit"><h4><a href="${href(d.id)}${'?q='+encodeURIComponent(q.trim())}" data-id="${d.id}">${esc(d.title)}</a> <span class="meta">· ${h.length} vez${h.length===1?'':'es'}</span></h4><div class="meta">${esc(d.seccion)}</div><div class="snip">${snippet(d,h[0],qn.length)}</div></div>`).join('');
+ }else{
+  $('view').innerHTML=`<p class="nv-res">${L.length} disposiciones${fv?' con este filtro':''}. Elegí una en el índice o buscá una palabra.</p>`+L.map(d=>{const v=vig(d);return `<div class="hit"><h4><a href="${href(d.id)}">${esc(d.title)}</a> ${v!=='vigente'?`<span class="meta"><i class="dot v-${v}"></i> ${VIG[v][0]}</span>`:''}</h4><div class="meta">${esc(d.seccion)}</div><div class="snip">${esc(d.text.replace(/^Art[íi]culo\s+\d+(\s+bis)?[º°]?\s*\.?\s*-?\s*/,'').slice(0,180))}…</div></div>`}).join('')}
+ side(null)}
+
+function panel(d){const h=HX[d.id]||{},o=[];
+ if(h.muerto)o.push(`<div class="pan"><h3>Partes que ya no rigen</h3><ul>${h.muerto.map(f=>`<li><span class="q">«${esc(f.cita.length>160?f.cita.slice(0,160)+'…':f.cita)}»</span><br>${esc(f.motivo)} <span class="mut">(desde ${esc(f.desde)})</span></li>`).join('')}</ul></div>`);
+ if(TR[d.id])o.push(`<div class="pan"><h3>Qué pasó con esta disposición</h3><p>${esc(TR[d.id].nota)}</p></div>`);
+ if(h.erratas)o.push(`<div class="pan"><h3>Erratas</h3><ul>${h.erratas.map(e=>`<li>Dice <code>${esc(e.dice).replace(/\n/g,'⏎')}</code> y debería decir <code>${esc(e.deberia).replace(/\n/g,'⏎')}</code><br>${esc(e.nota)}</li>`).join('')}</ul></div>`);
+ if(h.redundancias)o.push(`<div class="pan"><h3>Frases repetidas en otros artículos</h3><ul>${h.redundancias.map(r=>`<li><span class="q">«${esc(r.cita)}»</span> también en ${r.ids.filter(x=>x!==d.id).map(link).join(', ')}. ${esc(r.nota)}</li>`).join('')}</ul></div>`);
+ if(h.mayorias)o.push(`<div class="pan"><h3>Mayorías especiales</h3><ul>${h.mayorias.map(m=>`<li>${esc(m.que)}: <span class="q">«${esc(m.cita)}»</span> <span class="mut">(base: ${esc(m.base)})</span></li>`).join('')}</ul></div>`);
+ if(h.citas){const c=h.citas.filter(c=>c.nivel==='Leído');if(c.length)o.push(`<div class="pan"><h3>Lecturas</h3><ul>${c.map(c=>`<li><span class="q">«${esc(c.cita)}»</span>: ${esc(c.nota)}</li>`).join('')}</ul><p class="mut" style="font-size:.85rem">La cita está verificada por Lean; la interpretación no fue revisada por abogados.</p></div>`)}
+ if(h.apariciones)o.push(`<div class="pan"><h3>Palabras que aparecen en pocos artículos</h3><ul>${h.apariciones.map(a=>`<li><span class="q">«${esc(a.frase)}»</span> aparece en ${a.ids.map(i=>i===d.id?`<b>${nombre(i)}</b>`:link(i)).join(', ')}. ${esc(a.nota)}</li>`).join('')}</ul></div>`);
+ const ca=ord(CITA[d.id]),cb=ord(CITADO[d.id]);
+ if(ca.length||cb.length)o.push(`<div class="pan"><h3>Relación con otros artículos</h3><ul>${ca.length?`<li>Menciona a ${ca.map(link).join(', ')}.</li>`:''}${cb.length?`<li>Lo mencionan ${cb.map(link).join(', ')}.</li>`:''}</ul></div>`);
+ return o.join('')}
+
+function vistaArticulo(id,q){const d=byId[id];if(!d)return vistaLista('');const v=vig(d),qn=q?norm(q):'';
+ const prev=C[d.i-1],next=C[d.i+1];const R=rangos(d,qn);const kinds=new Set(R.map(r=>r.kind));
+ const ley=[['muerto','Ya no rige'],['repetido','Repetido en otro artículo'],['errata','Errata'],['mayoria','Mayoría especial'],['lectura','Ambigüedad'],['busca','Tu búsqueda']].filter(([k])=>kinds.has(k));
+ const tachada=v==='agotada'||v==='incumplida';
+ $('view').innerHTML=`<article class="ar">
+  <div class="crumb">${esc(d.seccion)}</div>
+  <h1>${esc(d.title)}</h1>
+  <div class="vig"><i class="dot v-${v}" style="margin-top:7px"></i><div><b>${VIG[v][0]}.</b> ${VIG[v][1]}</div></div>
+  <div class="texto"${tachada?' style="color:var(--mut)"':''}>${pintar(d.text,R)}</div>
+  ${ley.length?`<div class="leyenda">${ley.map(([k,t])=>`<span><mark class="m-${k}" style="font-family:inherit">${t}</mark></span>`).join('')}<span>Pasá el cursor sobre lo marcado para ver la explicación.</span></div>`:''}
+  ${panel(d)}
+  <section class="lean-slot" data-lean-for="${esc(d.id)}"></section>
+  <div class="tools"><button id="copiar">Copiar enlace</button><button id="copiartxt">Copiar texto</button>${q?`<a href="#q=${encodeURIComponent(q)}">← Volver a la búsqueda</a>`:''}</div>
+  <div class="pn"><span>${prev?`<a href="${href(prev.id)}">← ${esc(prev.title)}</a>`:''}</span><span>${next?`<a href="${href(next.id)}">${esc(next.title)} →</a>`:''}</span></div>
+ </article>`;
+ $('copiar').onclick=e=>{navigator.clipboard?.writeText(location.href.split('#')[0]+href(d.id));e.target.textContent='Enlace copiado'};
+ $('copiartxt').onclick=e=>{navigator.clipboard?.writeText(d.text+'\n\n— Constitución de la Nación Argentina, '+d.title);e.target.textContent='Texto copiado'};
+ document.title=d.title+' · Constitución Nacional · ArgenLEAN';
+ side(d.id);const on=$('side').querySelector('a.on');on&&on.scrollIntoView({block:'nearest'});
+ const first=$('view').querySelector('.m-busca');first&&first.scrollIntoView({block:'center'})}
+
+// ---------- ruteo por hash ----------
+// #art-<id>[?q=texto]  ·  #q=<texto>  ·  #f=<vigencia|hallazgos>
+let cur=null;
+function ruta(){const h=decodeURIComponent(location.hash.slice(1));
+ let m=h.match(/^art-([^?]+)(?:\?q=(.*))?$/);
+ if(m){cur=m[1];$('q').value=m[2]||'';vistaArticulo(cur,m[2]||'');if(!m[2])window.scrollTo({top:0});return}
+ cur=null;m=h.match(/^q=(.*)$/);if(m){$('q').value=m[1]}
+ m=h.match(/^f=(.*)$/);if(m){$('fv').value=m[1]}
+ document.title='La Constitución, artículo por artículo · ArgenLEAN';vistaLista($('q').value)}
+let tmr;$('q').addEventListener('input',()=>{clearTimeout(tmr);tmr=setTimeout(()=>{const q=$('q').value.trim();history.replaceState(null,'',q?'#q='+encodeURIComponent(q):location.pathname);cur=null;vistaLista(q)},120)});
+$('fv').addEventListener('change',()=>{const f=$('fv').value;if(cur){side(cur)}else{if(!$('q').value)history.replaceState(null,'',f?'#f='+f:location.pathname);vistaLista($('q').value)}});
+window.addEventListener('hashchange',ruta);
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea'))return;
+ if(e.key==='/'){e.preventDefault();$('q').focus();$('q').select()}
+ if(cur&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){const d=byId[cur],n=C[d.i+(e.key==='ArrowLeft'?-1:1)];if(n)location.hash='art-'+n.id}});
+ruta();
+})();
+</script>
+<script src="estudiante.js" defer></script>
+</body>
+</html>
