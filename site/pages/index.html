@@ -14,13 +14,14 @@ if(/^#kpi-/.test(location.hash))location.replace('hallazgos.html'+location.hash)
 <style>__CSS__
 main{padding-top:0}
 /* portada */
-.portada{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch;min-height:min(640px,calc(100svh - 60px));margin:0 -24px;position:relative}
-.portada-txt{padding:72px 40px 64px 24px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
-.portada h1{font-size:clamp(2.5rem,5.6vw,4.4rem);font-stretch:118%;line-height:.98;letter-spacing:-.035em;margin:0 0 .4em;max-width:11ch}
+body{overflow-x:clip}
+.portada{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch;min-height:min(660px,calc(100svh - 60px));margin:0 calc(50% - 50vw);position:relative}
+.portada-txt{padding:72px 48px 64px max(24px,calc((100vw - var(--ancho))/2 + 24px));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.portada h1{font-size:clamp(2.5rem,4.3vw,4.2rem);font-stretch:116%;line-height:.98;letter-spacing:-.035em;margin:0 0 .4em;max-width:12.5ch}
 .portada h1 em{font-style:normal;color:var(--celeste-osc)}
 .portada .entrada{font-size:clamp(1.05rem,1.5vw,1.22rem)}
 .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.campo{position:relative;background:var(--celeste);overflow:hidden;margin-right:calc(50% - 50vw);display:grid;place-items:center;isolation:isolate}
+.campo{position:relative;background:var(--celeste);overflow:hidden;display:grid;place-items:center;isolation:isolate}
 .campo::before{content:"";position:absolute;inset:33.3% 0;background:#fff;z-index:-1}
 .sticker-wrap{width:min(500px,86%);aspect-ratio:1;position:relative;rotate:-9deg;animation:pegar .9s var(--salida) both .1s;filter:drop-shadow(0 2px 1px rgb(19 41 75/.18)) drop-shadow(0 14px 22px rgb(19 41 75/.28));cursor:grab;transition:rotate .5s var(--salida),scale .5s var(--salida)}
 .sticker-wrap:hover{rotate:-4deg;scale:1.03}
@@ -32,9 +33,9 @@ main{padding-top:0}
 @keyframes girar{to{transform:rotate(360deg)}}
 @media (max-width:860px){
  .portada{grid-template-columns:1fr;min-height:0}
- .campo{order:-1;margin:0;height:min(78vw,420px)}
- .sticker-wrap{width:min(340px,72%)}
- .etiqueta{right:5%;bottom:6%;font-size:.8rem}
+ .campo{order:-1;height:min(100vw,460px)}
+ .sticker-wrap{width:min(300px,64%);translate:0 -6%}
+ .etiqueta{right:6%;bottom:7%;font-size:.78rem;padding:9px 12px 8px}
  .portada-txt{padding:36px 24px 20px}
 }
 

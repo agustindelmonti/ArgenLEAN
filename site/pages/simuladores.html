@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Simuladores · ArgenLEAN</title>
-<meta name="description" content="Mové bancas y votos y mirá si alcanza: reforma constitucional, veto, formación de leyes, DNU, reelección, quórum, Senado y balotaje, con la misma regla que verifica Lean.">
+<meta name="description" content="Mové bancas y votos y mirá si alcanza: reforma constitucional, veto, formación de leyes, DNU, reelección, quórum, Senado y balotaje, con la regla tal como está escrita.">
 <style>__CSS__</style>
 <style>
 .sim-intro{max-width:72ch}
-.sim{background:var(--card,#fff);border:1px solid var(--line,#e4e1da);border-radius:12px;padding:20px 22px;margin:28px 0;scroll-margin-top:64px}
-.sim h2{margin:0 0 .2em;border:0;padding:0;font-size:1.35rem}
+.sim{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--r-lg);padding:28px 30px;margin:28px 0;scroll-margin-top:80px}
+@media (max-width:600px){.sim{padding:20px 16px;margin:20px -8px}}
+.sim h2{margin:0 0 .3em;font-size:1.4rem}
 .sim .cita{font-size:.85rem;color:var(--mut,#6b6b70);margin:0 0 12px}
 .sim .cita a{color:inherit}
 .sim .lede{margin:.2em 0 1em}
@@ -17,48 +18,54 @@
 .ctrl label{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;color:var(--mut,#6b6b70)}
 .ctrl input[type=number]{width:6.5em;font:inherit;font-variant-numeric:tabular-nums;padding:2px 6px;border:1px solid var(--line,#e4e1da);border-radius:6px;background:var(--bg,#fbfaf7);color:var(--fg,#1d1d1f);text-align:right}
 .ctrl input[type=range]{width:100%;accent-color:var(--acc,#2b6cb0)}
-.seg{display:inline-flex;border:1px solid var(--line,#e4e1da);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg{display:inline-flex;border:1.5px solid var(--tinta);border-radius:var(--r);overflow:hidden;flex-wrap:wrap}
 .seg button{font:inherit;font-size:.88rem;border:0;background:transparent;color:var(--fg,#1d1d1f);padding:6px 12px;cursor:pointer;border-right:1px solid var(--line,#e4e1da)}
 .seg button:last-child{border-right:0}
-.seg button[aria-pressed=true]{background:var(--acc,#2b6cb0);color:#fff}
-.verdict{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;margin:14px 0 8px;font-weight:600;border:1px solid}
-.verdict .ico{font-size:1.4rem;line-height:1}
+.seg button[aria-pressed=true]{background:var(--tinta);color:var(--papel)}
+.verdict{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--r);margin:16px 0 10px;font-weight:700;font-size:1.05rem;border:1.5px solid}
+.verdict .ico{width:26px;height:26px;flex:none}
 .verdict.ok{color:var(--lean,#1f7a4d);border-color:var(--lean,#1f7a4d);background:color-mix(in srgb,var(--lean,#1f7a4d) 8%,transparent)}
 .verdict.no{color:var(--dead,#b03a2e);border-color:var(--dead,#b03a2e);background:color-mix(in srgb,var(--dead,#b03a2e) 8%,transparent)}
 .verdict.mid{color:var(--read,#9a6b00);border-color:var(--read,#9a6b00);background:color-mix(in srgb,var(--read,#9a6b00) 8%,transparent)}
 .verdict span.sub{display:block;font-weight:400;color:var(--fg,#1d1d1f);font-size:.92rem}
 .why{font-size:.93rem;margin:6px 0}
-.why li{margin:2px 0}
+.why{list-style:none;padding:0}.why li{margin:4px 0;padding-left:1.5em;position:relative}
+.why li::before{content:"";position:absolute;left:0;top:.3em;width:1em;height:1em;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.why li.si::before{color:var(--celeste-osc);--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.why li.no::before{color:var(--lacre);--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
 .chamber{margin:10px 0 4px}
 .chamber .lbl{font-size:.85rem;color:var(--mut,#6b6b70);display:flex;justify-content:space-between}
-.cbar{position:relative;height:26px;border-radius:6px;overflow:visible;border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);margin:4px 0 18px}
+.cbar{position:relative;height:26px;border-radius:3px;overflow:visible;border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);margin:4px 0 18px}
 .cbar .fill{position:absolute;top:0;bottom:0;border-radius:5px 0 0 5px}
 .cbar .f-si{background:var(--lean,#1f7a4d)}
 .cbar .f-no{background:var(--dead,#b03a2e);opacity:.75}
 .cbar .mk{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--fg,#1d1d1f)}
 .cbar .mk i{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-style:normal;font-size:.7rem;color:var(--mut,#6b6b70);white-space:nowrap;margin-top:1px}
-.thm{margin-top:12px;font-size:.88rem;border-top:1px dashed var(--line,#e4e1da);padding-top:10px}
+.thm{margin-top:16px;font-size:.9rem;border-top:1px solid var(--linea);padding-top:14px}
+.thm .casos b{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2)}
+.thm .prueba{margin:10px 0 0;color:var(--tinta-2);font-size:.86rem}
 .thm b{color:var(--lean,#1f7a4d)}
 .thm .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.chip{font:inherit;font-size:.82rem;border:1px solid var(--line,#e4e1da);background:var(--bg,#fbfaf7);color:var(--fg,#1d1d1f);border-radius:999px;padding:3px 10px;cursor:pointer}
+.chip{font:600 .84rem var(--ui);border:1px solid var(--linea-2);background:var(--papel);color:var(--tinta);border-radius:var(--r);padding:7px 11px;cursor:pointer}
 .chip:hover{border-color:var(--acc,#2b6cb0)}
 .thm a.lean{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem}
 .cells{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}
-.cell{width:58px;height:58px;border-radius:8px;border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);color:var(--mut,#6b6b70);font:inherit;font-size:.72rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+.cell{width:58px;height:58px;border-radius:var(--r);border:1px solid var(--line,#e4e1da);background:var(--soft,#f1eee7);color:var(--mut,#6b6b70);font:inherit;font-size:.72rem;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
 .cell b{font-size:1rem}
 .cell.on{background:var(--acc,#2b6cb0);color:#fff;border-color:var(--acc,#2b6cb0)}
 .cell.bad{outline:3px solid var(--dead,#b03a2e);outline-offset:1px}
 .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
-.kv div{background:var(--soft,#f1eee7);border-radius:8px;padding:10px 12px}
+.kv div{background:var(--celeste-claro);border-radius:var(--r);padding:10px 12px}
 .kv b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums;line-height:1.15}
 .kv span{font-size:.82rem;color:var(--mut,#6b6b70)}
 table.maj td.r{white-space:nowrap;font-weight:600}
 table.maj td.r.ok{color:var(--lean,#1f7a4d)}table.maj td.r.no{color:var(--dead,#b03a2e)}
-.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.toc a{font-size:.88rem;text-decoration:none;border:1px solid var(--line,#e4e1da);border-radius:999px;padding:4px 12px;color:var(--fg,#1d1d1f);background:var(--card,#fff)}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0;position:static;background:none;backdrop-filter:none;border:0}
+.toc::before{display:none}
+.toc a{font:600 .88rem var(--ui);text-decoration:none;border:1px solid var(--linea-2);border-radius:var(--r);padding:7px 12px;color:var(--tinta);background:var(--hoja)}
 .toc a:hover{border-color:var(--acc,#2b6cb0)}
 .flow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0;font-size:.88rem}
-.flow .st{border:1px solid var(--line,#e4e1da);border-radius:8px;padding:6px 10px;background:var(--soft,#f1eee7)}
+.flow .st{border:1px solid var(--line,#e4e1da);border-radius:var(--r);padding:6px 10px;background:var(--soft,#f1eee7)}
 .flow .st.win{border-color:var(--lean,#1f7a4d);color:var(--lean,#1f7a4d);font-weight:600}
 .flow .ar{color:var(--mut,#6b6b70)}
 .note{font-size:.85rem;color:var(--mut,#6b6b70)}
@@ -67,12 +74,11 @@ table.maj td.r.ok{color:var(--lean,#1f7a4d)}table.maj td.r.no{color:var(--dead,#
 <body>
 __NAV__
 <main>
-<p class="mut" style="margin-top:0">Simuladores · la misma regla que verifica el kernel de Lean</p>
 <h1>¿Alcanza?</h1>
-<p class="sim-intro">Mové bancas y votos y mirá qué pasa. Cada simulador aplica exactamente la regla del modelo en Lean que está linkeado abajo (los mismos números enteros, las mismas comparaciones), y los botones «Probado» cargan los casos que el kernel verificó. Son modelos de la <b>letra</b> de la Constitución: no incluyen reglamentos de las Cámaras ni jurisprudencia.</p>
-<nav class="toc" aria-label="Simuladores">
+<p class="entrada">Mové bancas y votos y mirá qué pasa. Cada simulador aplica la regla tal como está escrita en la Constitución, con las mismas cuentas que demostramos para todos los casos. Los botones de cada simulador cargan esos casos demostrados. Ojo: siguen la <b>letra</b>, no los reglamentos de las Cámaras ni los fallos judiciales.</p>
+<div class="toc" role="navigation" aria-label="Simuladores">
 <a href="#mayorias">Reforma (art. 30)</a><a href="#veto">Veto (art. 83)</a><a href="#leyes">Formación de leyes (art. 81)</a><a href="#dnu">DNU</a><a href="#reeleccion">Reelección (art. 90)</a><a href="#quorum">Quórum y mayorías</a><a href="#senado">Senado (art. 54)</a><a href="#diputados">Diputados (art. 45)</a><a href="#balotaje">Balotaje (arts. 97-98)</a>
-</nav>
+</div>
 
 <section class="sim" id="mayorias">
 <h2>Reforma constitucional: ¿cuántos votos son «dos terceras partes»?</h2>
@@ -161,7 +167,8 @@ __NAV__
 <div class="thm" data-thm="bal"></div>
 </section>
 
-<p class="note">Los porcentajes y las reglas se calculan con enteros, igual que en Lean (por ejemplo, dos tercios de <i>n</i> es ⌈2n/3⌉ y mayoría absoluta es ⌊n/2⌋ + 1). Si algo de lo que ves acá contradice un teorema, es un error del simulador: <a href="https://github.com/agustindelmonti/argenlean/issues">avisanos</a>.</p>
+<p class="note">Las cuentas se hacen con números enteros, como en la votación real (por ejemplo, dos tercios de <i>n</i> es ⌈2n/3⌉ y mayoría absoluta es ⌊n/2⌋ + 1). Si algo de lo que ves acá no coincide con lo demostrado, es un error del simulador: <a href="https://github.com/agustindelmonti/argenlean/issues">avisanos</a>.</p>
+__PIE__
 </main>
 
 <script id="data" type="application/json">__DATA__</script>
@@ -261,21 +268,19 @@ const SG = {};
 function load(vals) { for (const [k, v] of Object.entries(vals)) { if (k in SG) { S[k] = v; SG[k](); } else if (CT[k]) CT[k].set(v); else S[k] = Array.isArray(v) ? v.slice() : v; } render(); }
 
 /* ---------- piezas visuales ---------- */
-const verdict = (cls, title, sub) => `<div class="verdict ${cls}" role="status"><span class="ico">${cls === "ok" ? "✓" : cls === "no" ? "✗" : "≈"}</span><div>${title}${sub ? `<span class="sub">${sub}</span>` : ""}</div></div>`;
+const ICO = {ok:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',mid:'<path d="M5 9h14M5 15h14"/>'};
+const verdict = (cls, title, sub) => `<div class="verdict ${cls}" role="status"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[cls]}</svg><div>${title}${sub ? `<span class="sub">${sub}</span>` : ""}</div></div>`;
 function bar(name, n, si, no, marks) {
   const w = x => (100 * Math.min(x, n) / n) + "%";
   return `<div class="chamber"><div class="lbl"><span>${name}</span><span>${fmt(si)} sí · ${fmt(no)} no · ${fmt(n - si - no)} ausentes</span></div>
   <div class="cbar"><div class="fill f-si" style="left:0;width:${w(si)}"></div><div class="fill f-no" style="left:${w(si)};width:${w(no)};border-radius:0"></div>
   ${marks.map(([x, t]) => `<div class="mk" style="left:calc(${w(x)} - 1px)" title="${t}"><i>${t}</i></div>`).join("")}</div></div>`;
 }
-const li = (ok, txt) => `<li>${ok ? "✓" : "✗"} ${txt}</li>`;
+const li = (ok, txt) => `<li class="${ok ? "si" : "no"}">${txt}</li>`;
 function thm(group, intro, refs, presets) {
   const el = document.querySelector(`[data-thm="${group}"]`);
-  const link = r => { const loc = LOC[r]; const short = r.replace(/^Argen\./, "");
-    const file = loc || `ArgenLEAN/Model/${short.split(".")[0]}.lean`;
-    return `<a class="lean" href="${REPO}${file.replace("#", "#")}" target="_blank" rel="noopener">${short}</a>`; };
-  el.innerHTML = `<div>${intro} ${refs.map(link).join(", ")}</div>` +
-    (presets.length ? `<div class="chips">${presets.map((p, i) => `<button class="chip" data-i="${i}" title="Cargar este caso">${p[0]}</button>`).join("")}</div>` : "");
+  el.innerHTML = (presets.length ? `<div class="casos"><b>Casos demostrados</b><div class="chips">${presets.map((p, i) => `<button class="chip" data-i="${i}">${p[0]}</button>`).join("")}</div></div>` : "") +
+    `<p class="prueba">Esta regla y sus resultados están demostrados para todos los casos. <a href="como-funciona.html#simuladores">Cómo lo sabemos</a></p>`;
   el.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => load(presets[+b.dataset.i][1])));
 }
 
@@ -306,7 +311,7 @@ function rM30() {
   else { mD = [[220, "220 de 329"]]; mS = [];
     why = li(dv + sv >= 220, `Congreso reunido: ${dv} + ${sv} = ${dv + sv} de 220 (2/3 de 329). Los diputados solos pueden alcanzarlo.`); }
   $("m30-out").innerHTML = verdict(ok ? "ok" : "no", ok ? "Se declara la necesidad de reforma" : "No alcanza para declarar la reforma",
-      `Con estos mismos votos: ${all.map(([x, v]) => `${name[x]} ${v ? "✓" : "✗"}`).join(" · ")}`) +
+      `Con estos mismos votos: ${all.map(([x, v]) => `${name[x]}: ${v ? "sí" : "no"}`).join(" · ")}`) +
     bar("Diputados (257)", 257, dv, dp - dv, mD) + bar("Senado (72)", 72, sv, sp - sv, mS) + `<ul class="why">${why}</ul>`;
 }
 
@@ -382,7 +387,7 @@ function rDnu() {
     bar("Diputados (257)", 257, b1, 0, [[257 - 129 + 1, "bloque que impide el rechazo: 129"]]) +
     bar("Senado (72)", 72, b2, 0, [[72 - 37 + 1, "36"]]) +
     `<ul class="why">${li(!rd, `Diputados ${rd ? "puede" : "no puede"} rechazarlo: quedan ${257 - b1} fuera del bloque, hacen falta 129`)}${li(!rs, `El Senado ${rs ? "puede" : "no puede"} rechazarlo: quedan ${72 - b2} fuera del bloque, hacen falta 37`)}</ul>` +
-    `<p class="note">Con la regla de ${r === "ambas" ? "ambas Cámaras, al decreto le alcanza con bloquear <b>una</b>" : "una sola Cámara, el decreto necesita bloquear <b>las dos</b>"}. La barra verde es el bloque que lo defiende.</p>`;
+    `<p class="note">Con la regla de ${r === "ambas" ? "ambas Cámaras, al decreto le alcanza con bloquear <b>una</b>" : "una sola Cámara, el decreto necesita bloquear <b>las dos</b>"}. La barra azul es el bloque que lo defiende.</p>`;
 }
 
 /* ---------- 5. Reelección ---------- */
@@ -428,7 +433,7 @@ function rQ() {
   $("q-out").innerHTML = verdict(q ? "ok" : "no", q ? `Hay quórum: ${p} de ${R.absoluta(n)} necesarios` : `Sin quórum: faltan ${R.absoluta(n) - p} para sesionar`, q ? "" : "Sin quórum no se vota nada, sea cual sea la mayoría.") +
     bar(S["q-cam"] === "dip" ? "Diputados (257)" : "Senado (72)", n, v, p - v, [[R.absoluta(n), `quórum ${R.absoluta(n)}`], [R.atLeast(n, 2, 3), `2/3 total ${R.atLeast(n, 2, 3)}`]]) +
     `<table class="maj"><thead><tr><th>Mayoría</th><th class="n">Necesarios</th><th>¿Alcanza?</th><th>Dónde la pide la Constitución</th></tr></thead><tbody>${rows.map(([t, ok, nec, uso]) => {
-      const r = q && ok; return `<tr><td>${t}</td><td class="n">${nec}</td><td class="r ${r ? "ok" : "no"}">${r ? "✓ sí" : "✗ no"}</td><td>${uso}</td></tr>`; }).join("")}</tbody></table>`;
+      const r = q && ok; return `<tr><td>${t}</td><td class="n">${nec}</td><td class="r ${r ? "ok" : "no"}">${r ? "Sí" : "No"}</td><td>${uso}</td></tr>`; }).join("")}</tbody></table>`;
 }
 
 /* ---------- 7. Senado ---------- */
