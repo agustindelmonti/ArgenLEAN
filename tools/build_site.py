@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Arma site/dist/index.html (autocontenido) desde data/*.json."""
+"""Arma site/dist/*.html (páginas autocontenidas) desde site/pages, site/common.css y data/*.json."""
 import json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 rd = lambda p: json.loads((ROOT / "data" / p).read_text())
@@ -20,9 +20,34 @@ data = {"hallazgos": rd("hallazgos.json"), "estadisticas": rd("estadisticas.json
         "constitucion": rd("constitucion.json"), "manifest": rd("MANIFEST.json"),
         "teoremas": len(re.findall(r"^#print axioms", audit, re.M)),
         "modelos": [{"titulo": t, "texto": x, "archivo": a} for t, x, a in MODELOS]}
-tpl = (ROOT / "site" / "template.html").read_text()
+# Páginas del sitio: (slug, etiqueta en la barra). Cada una vive en
+# site/pages/<slug>.html y sale a site/dist/<slug>.html. Las que todavía no
+# tienen archivo se omiten (ni se generan ni aparecen en la barra).
+PAGES = [
+    ("index", "Inicio"),
+    ("constitucion", "Constitución"),
+    ("hallazgos", "Hallazgos"),
+    ("simuladores", "Simuladores"),
+    ("grafo", "Grafo"),
+    ("estudiante", "Modo estudiante"),
+]
+SITE = ROOT / "site"
+css = (SITE / "common.css").read_text()
+present = [(s, l) for s, l in PAGES if (SITE / "pages" / f"{s}.html").exists()]
+extra = sorted(p.stem for p in (SITE / "pages").glob("*.html") if p.stem not in dict(PAGES))
+assert not extra, f"páginas sin entrada en PAGES: {extra}"
+data["paginas"] = [s for s, _ in present]
 blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-out = ROOT / "site" / "dist" / "index.html"
-out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text(tpl.replace("__DATA__", blob))
-print(out, out.stat().st_size, "bytes,", data["teoremas"], "teoremas")
+def nav(active):
+    links = "".join(f'<a href="{s}.html"{" class=on" if s == active else ""}>{l}</a>'
+                    for s, l in present if s != "index")
+    return f'<nav><div><a href="index.html" class="brand"><b>ArgenLEAN</b></a>{links}</div></nav>'
+dist = SITE / "dist"
+dist.mkdir(parents=True, exist_ok=True)
+for slug, _ in present:
+    tpl = (SITE / "pages" / f"{slug}.html").read_text()
+    html = (tpl.replace("__CSS__", css).replace("__NAV__", nav(slug))
+               .replace("__PAGE__", slug).replace("__DATA__", blob))
+    (dist / f"{slug}.html").write_text(html)
+    print(dist / f"{slug}.html", len(html.encode()), "bytes")
+print(len(present), "páginas,", data["teoremas"], "teoremas")
